@@ -1,3 +1,5 @@
+app.blubank.com
+baam.bmi.ir
 bitpin.ir
 filimo.com
 my.gov.ir

@@ -2,6 +2,38 @@
   "schema_version": 1,
   "entries": [
     {
+      "value": "adliran.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Judiciary electronic services",
+      "name_fa": "درگاه خدمات الکترونیک قضایی",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "The judiciary's published entry point for electronic case services and public legal portals.",
+      "reason_fa": "درگاه معرفی‌شدهٔ قوهٔ قضاییه برای خدمات الکترونیک پرونده و دسترسی به سامانه‌های عمومی قضایی.",
+      "references": [
+        "https://adliran.ir/",
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=5"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "amlak.mrud.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Housing and Residence Registry",
+      "name_fa": "سامانه ملی املاک و اسکان",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public government system for reporting and checking the address of a residence in Iran.",
+      "reason_fa": "سامانهٔ عمومی دولت برای ثبت و بررسی نشانی محل سکونت در ایران.",
+      "references": [
+        "https://amlak.mrud.ir/",
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=4"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "anten.ir",
       "type": "domain",
       "match": "exact",
@@ -28,6 +60,23 @@
       "reason_fa": "سرویس عمومی ایرانی اشتراک و پخش ویدئو. مزیت مسیر خروجی ایران اندازه‌گیری نشده است.",
       "references": [
         "https://www.aparat.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "app.blubank.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "blu web app",
+      "name_fa": "وب‌اپ حساب و کارت بلو",
+      "category": "banking",
+      "necessity": "recommended",
+      "reason": "blu links to this exact hostname for its account and card web app. Prefer Iranian egress for these functions if a foreign VPN exit cannot reach them.",
+      "reason_fa": "بلو این میزبان را برای وب‌اپ حساب و کارت معرفی کرده است. اگر خروجی وی‌پی‌ان خارجی به این خدمات دسترسی نداشت، مسیر ایران ترجیح دارد.",
+      "references": [
+        "https://app.blubank.com/",
+        "https://blubank.com/",
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions"
       ],
       "last_verified": "2026-12-08"
     },
@@ -59,6 +108,23 @@
       "references": [
         "https://static.digiato.com/digiato/2023/08/Asiatech-1401.pdf",
         "https://www.asiatech.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "baam.bmi.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Melli Baam",
+      "name_fa": "وب‌اپ بام بانک ملی",
+      "category": "banking",
+      "necessity": "recommended",
+      "reason": "Bank Melli publishes this exact hostname for Baam internet banking. Prefer Iranian egress if the web app is inaccessible over a foreign VPN.",
+      "reason_fa": "بانک ملی این نام میزبان را برای وب‌اپ اینترنت‌بانک بام معرفی کرده است. اگر وب‌اپ با خروجی خارجی در دسترس نباشد، مسیر ایران ترجیح دارد.",
+      "references": [
+        "https://baam.bmi.ir/landing",
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions",
+        "https://t.me/s/bankmelli_ir/7906"
       ],
       "last_verified": "2026-12-08"
     },
@@ -203,6 +269,21 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "bpm.shaparak.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Behpardakht Mellat merchant gateway",
+      "name_fa": "درگاه مستقیم پذیرندگان به‌پرداخت ملت",
+      "category": "payment",
+      "necessity": "required",
+      "reason": "For the documented direct merchant connection, this hostname responded in the Iranian datacentre tests and did not respond from the German test site. The requirement concerns the tested server-to-server path.",
+      "reason_fa": "در آزمون منتشرشده، این میزبان برای اتصال مستقیم پذیرنده در آزمون دیتاسنترهای ایران پاسخ داد و از نقطهٔ آزمایش در آلمان بی‌پاسخ ماند. ضرورت خروجی ایران به همان مسیر آزمایش‌شدهٔ سرور‌به‌سرور مربوط است.",
+      "references": [
+        "https://www.mehranhost.cloud/blog/payment-gateway-foreign-host"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "bsi.ir",
       "type": "domain",
       "match": "exact",
@@ -311,6 +392,38 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "eservices.ihio.gov.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Health insurance electronic prescriptions",
+      "name_fa": "درگاه خدمات الکترونیک بیمه سلامت",
+      "category": "healthcare",
+      "necessity": "unknown",
+      "reason": "The official electronic prescription hostname provides access for users of Iran Health Insurance services.",
+      "reason_fa": "میزبان رسمی نسخه‌نویسی الکترونیکی و خدمات برخط بیمهٔ سلامت ایران.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=27",
+        "https://eservices.ihio.gov.ir/erx/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "eservices.tamin.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Social Security electronic services",
+      "name_fa": "سامانه خدمات غیرحضوری تأمین اجتماعی",
+      "category": "insurance",
+      "necessity": "unknown",
+      "reason": "Public portal for social insurance accounts and electronic services, including benefits inquiries.",
+      "reason_fa": "درگاه عمومی خدمات غیرحضوری بیمهٔ تأمین اجتماعی، از جمله خدمات حساب و استعلام.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=5",
+        "https://eservices.tamin.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "farsnews.ir",
       "type": "domain",
       "match": "exact",
@@ -370,6 +483,22 @@
       "references": [
         "https://github.com/idpay",
         "https://idpay.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "ihio.gov.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Iran Health Insurance Organization",
+      "name_fa": "سازمان بیمه سلامت ایران",
+      "category": "insurance",
+      "necessity": "unknown",
+      "reason": "Public entry point for national health insurance information and health service portals.",
+      "reason_fa": "درگاه عمومی اطلاعات بیمهٔ سلامت و دسترسی به سامانه‌های خدمات سلامت ایران.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=10",
+        "https://ihio.gov.ir/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -548,6 +677,38 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "my.medu.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Ministry of Education services portal",
+      "name_fa": "پنجره واحد خدمات الکترونیک آموزش و پرورش",
+      "category": "education",
+      "necessity": "unknown",
+      "reason": "Single window for Iranian school and education services, including access for students and families.",
+      "reason_fa": "پنجرهٔ خدمات الکترونیک مدارس و وزارت آموزش و پرورش برای دانش‌آموزان و خانواده‌ها.",
+      "references": [
+        "https://my.medu.ir/",
+        "https://newsmedia.tasnimnews.com/Tasnim/Uploaded/Document/1402/08/24/140208241531467712877476.pdf#page=2"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "my.tax.gov.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Tax Administration account",
+      "name_fa": "درگاه ملی خدمات الکترونیک مالیاتی",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "The exact hostname published for taxpayer accounts and electronic tax services.",
+      "reason_fa": "نام میزبان رسمی حساب مؤدیان و خدمات الکترونیک مالیاتی.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=5",
+        "https://my.tax.gov.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "mydigipay.com",
       "type": "domain",
       "match": "exact",
@@ -637,6 +798,36 @@
       "reason_fa": "فروشگاه و مستندات عمومی خدمات ابری و میزبانی پارس‌پک در ایران.",
       "references": [
         "https://parspack.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "pec.shaparak.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Parsian E-Commerce merchant gateway",
+      "name_fa": "درگاه مستقیم پذیرندگان تجارت الکترونیک پارسیان",
+      "category": "payment",
+      "necessity": "required",
+      "reason": "For the documented direct merchant connection, this hostname responded in the Iranian datacentre tests and did not respond from the German test site. The requirement concerns the tested server-to-server path.",
+      "reason_fa": "در آزمون منتشرشده، این میزبان برای اتصال مستقیم پذیرنده در آزمون دیتاسنترهای ایران پاسخ داد و از نقطهٔ آزمایش در آلمان بی‌پاسخ ماند. ضرورت خروجی ایران به همان مسیر آزمایش‌شدهٔ سرور‌به‌سرور مربوط است.",
+      "references": [
+        "https://www.mehranhost.cloud/blog/payment-gateway-foreign-host"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "pep.shaparak.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Pasargad Electronic Payment merchant gateway",
+      "name_fa": "درگاه مستقیم پذیرندگان پرداخت الکترونیک پاسارگاد",
+      "category": "payment",
+      "necessity": "required",
+      "reason": "For the documented direct merchant connection, this hostname responded in the Iranian datacentre tests and did not respond from the German test site. The requirement concerns the tested server-to-server path.",
+      "reason_fa": "در آزمون منتشرشده، این میزبان برای اتصال مستقیم پذیرنده در آزمون دیتاسنترهای ایران پاسخ داد و از نقطهٔ آزمایش در آلمان بی‌پاسخ ماند. ضرورت خروجی ایران به همان مسیر آزمایش‌شدهٔ سرور‌به‌سرور مربوط است.",
+      "references": [
+        "https://www.mehranhost.cloud/blog/payment-gateway-foreign-host"
       ],
       "last_verified": "2026-12-08"
     },
@@ -751,6 +942,37 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "sadad.shaparak.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Sadad merchant gateway",
+      "name_fa": "درگاه مستقیم پذیرندگان سداد",
+      "category": "payment",
+      "necessity": "required",
+      "reason": "For the documented direct merchant connection, this hostname responded in the Iranian datacentre tests and did not respond from the German test site. The requirement concerns the tested server-to-server path.",
+      "reason_fa": "در آزمون منتشرشده، این میزبان برای اتصال مستقیم پذیرنده در آزمون دیتاسنترهای ایران پاسخ داد و از نقطهٔ آزمایش در آلمان بی‌پاسخ ماند. ضرورت خروجی ایران به همان مسیر آزمایش‌شدهٔ سرور‌به‌سرور مربوط است.",
+      "references": [
+        "https://www.mehranhost.cloud/blog/payment-gateway-foreign-host"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "saman.mrud.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National housing applications",
+      "name_fa": "سامانه جامع طرح‌های حمایتی مسکن",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Ministry portal for housing applicants documented in the national electronic services survey.",
+      "reason_fa": "درگاه وزارت راه و شهرسازی برای متقاضیان مسکن که در گزارش ملی خدمات الکترونیک معرفی شده است.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=36",
+        "https://saman.mrud.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "samandehi.ir",
       "type": "domain",
       "match": "exact",
@@ -763,6 +985,22 @@
       "references": [
         "https://samandehi.ir/",
         "https://www.mobinhost.com/mag/how-to-get-samandehi-license-for-website/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "sana.adliran.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Sana judicial registration",
+      "name_fa": "ثبت‌نام و احراز هویت ثنا",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public electronic registration portal for people using the judiciary's online services.",
+      "reason_fa": "درگاه عمومی ثبت‌نام و احراز هویت برای استفاده از خدمات الکترونیک قضایی.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=11",
+        "https://sana.adliran.ir/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -999,6 +1237,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "tracking.post.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Iran Post parcel tracking",
+      "name_fa": "رهگیری مرسولات شرکت ملی پست",
+      "category": "delivery",
+      "necessity": "unknown",
+      "reason": "Exact public hostname for checking the delivery status of parcels sent through Iran Post.",
+      "reason_fa": "نام میزبان دقیق سامانهٔ عمومی رهگیری مرسولات شرکت ملی پست ایران.",
+      "references": [
+        "https://tracking.post.ir/",
+        "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/irnEn.pdf#page=2"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "trustseal.enamad.ir",
       "type": "domain",
       "match": "exact",
@@ -1026,6 +1280,22 @@
       "reason_fa": "درگاه عمومی یک صرافی ایرانی دارایی دیجیتال. نیاز مسیریابی تأیید نشده است.",
       "references": [
         "https://wallex.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "www.sanjesh.org",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Education Assessment Organization",
+      "name_fa": "سازمان سنجش آموزش کشور",
+      "category": "education",
+      "necessity": "unknown",
+      "reason": "Published destination for Iranian exam registrations, admission information, and results.",
+      "reason_fa": "نشانی رسمی اطلاعیه، ثبت‌نام و نتایج آزمون‌ها و پذیرش در ایران.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=6",
+        "https://www.sanjesh.org/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -1588,6 +1858,24 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "158.255.78.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Webdade public hosting",
+      "name_fa": "میزبانی عمومی وب‌داده",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this public hosting block to the Iranian operator, and active routes originated by AS49556 cover it in full. An Iranian ISP path can avoid sending traffic to shared hosting through a foreign VPN.",
+      "reason_fa": "رایپ این بازهٔ میزبانی عمومی را به نام اپراتور ایرانی ثبت کرده و اعلان‌های جاری AS49556 کل آن را پوشش می‌دهند. مسیر مستقیم اپراتور ایرانی می‌تواند ترافیک میزبانی اشتراکی را از عبور از وی‌پی‌ان خارجی بی‌نیاز کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=158.255.78.0%2F24&source=RIPE",
+        "https://rdap.db.ripe.net/ip/158.255.78.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS49556",
+        "https://www.peeringdb.com/asn/49556"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "171.22.24.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2064,6 +2352,24 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "188.212.22.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netmihan public hosting",
+      "name_fa": "میزبانی عمومی نت‌میهن",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this public hosting block to the Iranian operator, and active routes originated by AS204213 cover it in full. An Iranian ISP path can avoid sending traffic to shared hosting through a foreign VPN.",
+      "reason_fa": "رایپ این بازهٔ میزبانی عمومی را به نام اپراتور ایرانی ثبت کرده و اعلان‌های جاری AS204213 کل آن را پوشش می‌دهند. مسیر مستقیم اپراتور ایرانی می‌تواند ترافیک میزبانی اشتراکی را از عبور از وی‌پی‌ان خارجی بی‌نیاز کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=188.212.22.0%2F24&source=RIPE",
+        "https://mihanwebhost.com/",
+        "https://rdap.db.ripe.net/ip/188.212.22.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "195.28.10.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2523,6 +2829,60 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "86.106.142.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netmihan public hosting",
+      "name_fa": "میزبانی عمومی نت‌میهن",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this public hosting block to the Iranian operator, and active routes originated by AS204213 cover it in full. An Iranian ISP path can avoid sending traffic to shared hosting through a foreign VPN.",
+      "reason_fa": "رایپ این بازهٔ میزبانی عمومی را به نام اپراتور ایرانی ثبت کرده و اعلان‌های جاری AS204213 کل آن را پوشش می‌دهند. مسیر مستقیم اپراتور ایرانی می‌تواند ترافیک میزبانی اشتراکی را از عبور از وی‌پی‌ان خارجی بی‌نیاز کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=86.106.142.0%2F24&source=RIPE",
+        "https://mihanwebhost.com/",
+        "https://rdap.db.ripe.net/ip/86.106.142.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "86.107.47.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netmihan public hosting",
+      "name_fa": "میزبانی عمومی نت‌میهن",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this public hosting block to the Iranian operator, and active routes originated by AS204213 cover it in full. An Iranian ISP path can avoid sending traffic to shared hosting through a foreign VPN.",
+      "reason_fa": "رایپ این بازهٔ میزبانی عمومی را به نام اپراتور ایرانی ثبت کرده و اعلان‌های جاری AS204213 کل آن را پوشش می‌دهند. مسیر مستقیم اپراتور ایرانی می‌تواند ترافیک میزبانی اشتراکی را از عبور از وی‌پی‌ان خارجی بی‌نیاز کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=86.107.47.0%2F24&source=RIPE",
+        "https://mihanwebhost.com/",
+        "https://rdap.db.ripe.net/ip/86.107.47.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "89.39.208.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netmihan public hosting",
+      "name_fa": "میزبانی عمومی نت‌میهن",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this public hosting block to the Iranian operator, and active routes originated by AS204213 cover it in full. An Iranian ISP path can avoid sending traffic to shared hosting through a foreign VPN.",
+      "reason_fa": "رایپ این بازهٔ میزبانی عمومی را به نام اپراتور ایرانی ثبت کرده و اعلان‌های جاری AS204213 کل آن را پوشش می‌دهند. مسیر مستقیم اپراتور ایرانی می‌تواند ترافیک میزبانی اشتراکی را از عبور از وی‌پی‌ان خارجی بی‌نیاز کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=89.39.208.0%2F24&source=RIPE",
+        "https://mihanwebhost.com/",
+        "https://rdap.db.ripe.net/ip/89.39.208.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "89.42.44.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2536,6 +2896,24 @@
         "https://rdap.db.ripe.net/ip/89.42.44.0/24",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
         "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "89.45.89.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netmihan public hosting",
+      "name_fa": "میزبانی عمومی نت‌میهن",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this public hosting block to the Iranian operator, and active routes originated by AS204213 cover it in full. An Iranian ISP path can avoid sending traffic to shared hosting through a foreign VPN.",
+      "reason_fa": "رایپ این بازهٔ میزبانی عمومی را به نام اپراتور ایرانی ثبت کرده و اعلان‌های جاری AS204213 کل آن را پوشش می‌دهند. مسیر مستقیم اپراتور ایرانی می‌تواند ترافیک میزبانی اشتراکی را از عبور از وی‌پی‌ان خارجی بی‌نیاز کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=89.45.89.0%2F24&source=RIPE",
+        "https://mihanwebhost.com/",
+        "https://rdap.db.ripe.net/ip/89.45.89.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
       ],
       "last_verified": "2026-12-08"
     },
