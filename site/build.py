@@ -94,6 +94,11 @@ HOME = (
     "جست‌وجو و دانلود لیست دامنه‌های ایرانی برای اسپلیت تانل، میکروتیک و VPN. دامنه‌های بانکی، درگاه‌های پرداخت و خدمات دولتی همراه با JSON و منابع عمومی.",
     "دامنه، آی‌پی یا نام سرویس را جست‌وجو کنید و قواعد مسیریابی از خروجی ایران را ببینید.",
 )
+GUIDE = (
+    "آموزش اسپلیت تانل در WireGuard، MikroTik و سایر ابزارها",
+    "راهنمای فارسی اسپلیت تانل برای وایرگارد، میکروتیک RouterOS 7، ویندوز، لینوکس، اندروید، آیفون، OpenVPN و OpenWrt با نمونه تنظیمات و روش آزمون.",
+)
+SCRIPTS_AND_STYLES = ("site.css", "theme.js", "search.js", "guide.js")
 
 
 def persian_number(count):
@@ -181,7 +186,31 @@ def dataset_jsonld(description, stats):
     return f'<script type="application/ld+json">{contents}</script>'
 
 
-def render_page(template, data, asset_version, category=None):
+def render_head(template, prefix, title, description, canonical, crawl, asset_version, script, structured=""):
+    page_script = f'<script defer src="{prefix}{script}?v={asset_version}"></script>'
+    return template.substitute(
+        prefix=prefix,
+        asset_version=asset_version,
+        title=escape(title),
+        description=escape(description),
+        canonical=canonical,
+        robots=crawl,
+        structured=structured,
+        page_script=page_script,
+    )
+
+
+def render_header(template, prefix, guide=False):
+    return template.substitute(
+        prefix=prefix,
+        catalog_link="../#catalog" if guide else "#catalog",
+        contribute_link="../#contribute" if guide else "#contribute",
+        guide_link="./" if guide else prefix + "guide/",
+        guide_current=' aria-current="page"' if guide else "",
+    )
+
+
+def render_page(template, head, header, data, asset_version, category=None):
     entries = data["entries"]
     if category:
         label, title, description, intro = PAGES[category]
@@ -208,14 +237,10 @@ def render_page(template, data, asset_version, category=None):
     addresses = len(shown) - exact - wild
     return template.substitute(
         prefix=prefix,
-        asset_version=asset_version,
-        title=escape(title),
-        description=escape(description),
+        head=render_head(head, prefix, title, description, canonical, crawl, asset_version, "search.js", structured),
+        header=render_header(header, prefix),
         heading=heading,
         intro=escape(intro),
-        canonical=canonical,
-        robots=crawl,
-        structured=structured,
         repo=REPO,
         current_category=category or "",
         all_link=(
@@ -237,27 +262,46 @@ def render_page(template, data, asset_version, category=None):
 
 def main():
     template = Template((SOURCE / "index.html").read_text(encoding="utf-8"))
+    head = Template((SOURCE / "head.html").read_text(encoding="utf-8"))
+    header = Template((SOURCE / "header.html").read_text(encoding="utf-8"))
+    guide = Template((SOURCE / "guide.html").read_text(encoding="utf-8"))
     asset_version = hashlib.sha256(
-        (SOURCE / "site.css").read_bytes() + (SOURCE / "search.js").read_bytes()
+        b"".join((SOURCE / path).read_bytes() for path in SCRIPTS_AND_STYLES)
     ).hexdigest()[:12]
     dataset_path = ROOT / "dist/iran.json"
     data = json.loads(dataset_path.read_text(encoding="utf-8"))
     OUTPUT.mkdir(exist_ok=True)
-    (OUTPUT / "index.html").write_text(render_page(template, data, asset_version), encoding="utf-8", newline="\n")
+    (OUTPUT / "index.html").write_text(
+        render_page(template, head, header, data, asset_version), encoding="utf-8", newline="\n"
+    )
     for category in PAGES:
         directory = OUTPUT / category
         directory.mkdir(exist_ok=True)
-        (directory / "index.html").write_text(render_page(template, data, asset_version, category), encoding="utf-8", newline="\n")
+        (directory / "index.html").write_text(
+            render_page(template, head, header, data, asset_version, category), encoding="utf-8", newline="\n"
+        )
+
+    guide_url = SITE + "guide/"
+    guide_dir = OUTPUT / "guide"
+    guide_dir.mkdir(exist_ok=True)
+    (guide_dir / "index.html").write_text(
+        guide.substitute(
+            head=render_head(head, "../", *GUIDE, guide_url, "index,follow", asset_version, "guide.js"),
+            header=render_header(header, "../", guide=True),
+        ),
+        encoding="utf-8",
+        newline="\n",
+    )
 
     found = {entry["category"] for entry in data["entries"]}
-    links = [SITE] + [f"{SITE}{category}/" for category in PAGES if category in found]
+    links = [SITE, guide_url] + [f"{SITE}{category}/" for category in PAGES if category in found]
     locations = "\n".join(f"  <url><loc>{escape(link)}</loc></url>" for link in links)
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
-    for filename in ("iran.json", "domains.txt", "wildcards.txt", "ip-ranges.txt"):
+    for filename in ("iran.json", "domains.txt", "wildcards.txt", "ip-ranges.txt", "ipv4-cidrs.txt", "ipv6-cidrs.txt"):
         shutil.copyfile(dataset_path.with_name(filename), OUTPUT / filename)
     (OUTPUT / "fonts").mkdir(exist_ok=True)
-    for asset in ("site.css", "search.js", "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):
+    for asset in (*SCRIPTS_AND_STYLES, "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):
         shutil.copyfile(SOURCE / asset, OUTPUT / asset)
     print(f"Built {len(links)} indexable Persian pages from {len(data['entries'])} rules.")
 

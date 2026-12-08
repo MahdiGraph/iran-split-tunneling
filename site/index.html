@@ -1,41 +1,10 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-    <meta charset="utf-8">
-    <meta name="google-site-verification" content="ldW4rFqDgbdR46jFqGJREjSHYkQdgPwjdxbTS6_ZxFs" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0d2820">
-    <meta name="description" content="$description">
-    <meta name="robots" content="$robots">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="fa_IR">
-    <meta property="og:site_name" content="Iran Split Tunneling">
-    <meta property="og:title" content="$title">
-    <meta property="og:description" content="$description">
-    <meta property="og:url" content="$canonical">
-    <title>$title | Iran Split Tunneling</title>
-    <link rel="canonical" href="$canonical">
-    <link rel="alternate" type="application/json" href="${prefix}iran.json" title="دادهٔ مسیریابی ایران">
-    <link rel="sitemap" type="application/xml" href="${prefix}sitemap.xml">
-    <link rel="stylesheet" href="${prefix}site.css?v=$asset_version">
-    <script defer src="${prefix}search.js?v=$asset_version"></script>
-    $structured
-</head>
+$head
 <body data-category="$current_category" data-dataset="${prefix}iran.json">
     <a class="skip-link" href="#catalog">رفتن به فهرست</a>
     <div class="masthead">
-        <header class="shell site-header">
-            <a href="$prefix" class="brand">
-                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-                <span>اسپلیت تانل ایران</span>
-            </a>
-            <nav aria-label="پیمایش اصلی">
-                <a href="#catalog">فهرست مقصدها</a>
-                <a href="#contribute">افزودن سایت</a>
-                <a href="#routing">راهنما</a>
-                <a href="$repo" class="github-link" lang="en">GitHub</a>
-            </nav>
-        </header>
+$header
         <section class="shell hero" aria-labelledby="heading">
             <div class="hero-copy">
                 <h1 id="heading">$heading</h1>
@@ -157,6 +126,7 @@
         </section>
         <section id="routing" class="routing" aria-labelledby="routing-title">
             <h2 id="routing-title">راهنمای اسپلیت تانل ایران</h2>
+            <p class="routing-intro"><a href="${prefix}guide/">راهنمای کامل WireGuard، MikroTik و سایر ابزارها</a></p>
             <div class="faq">
                 <details><summary>اسپلیت تانل چیست؟</summary><p>اسپلیت تانلینگ یعنی ترافیک مقصدهای مشخص را از مسیری جداگانه بفرستید. برای دسترسی به سایت‌های ایرانی با VPN، آن مسیر می‌تواند اتصال مستقیم به اپراتور ایرانی یا تونلی با نقطهٔ خروج در ایران باشد.</p></details>
                 <details><summary>فرق دامنهٔ دقیق با wildcard چیست؟</summary><p>دامنهٔ دقیق فقط همان نام را پوشش می‌دهد. قاعدهٔ <bdi><code>*.example.com</code></bdi> برای زیردامنه‌هاست و برای خود <bdi><code>example.com</code></bdi> قاعدهٔ جداگانه لازم است.</p></details>
@@ -170,6 +140,7 @@
         <div class="shell">
             <span>Iran Split Tunneling</span>
             <nav aria-label="داده و مشارکت">
+                <a href="$repo" lang="en">GitHub</a>
                 <a href="$repo/blob/main/data/entries.json">دادهٔ اصلی</a>
                 <a href="#contribute">مشارکت</a>
                 <a href="${prefix}sitemap.xml">نقشهٔ سایت</a>

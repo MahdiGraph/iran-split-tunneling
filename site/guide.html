@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+$head
+<body class="guide-page">
+    <a class="skip-link" href="#guide-content">رفتن به آموزش</a>
+    <div class="masthead">
+$header
+        <section class="shell guide-hero" aria-labelledby="guide-title">
+            <h1 id="guide-title">آموزش اسپلیت تانل</h1>
+            <p>انتخاب مسیر اینترنت برای مقصدهای مشخص، با نمونه تنظیمات WireGuard، میکروتیک و سایر ابزارها.</p>
+            <div class="hero-actions">
+                <a class="primary" href="#choose-route">انتخاب روش تنظیم</a>
+                <a class="guide-catalog-link" href="../#catalog">جست‌وجوی مقصدها</a>
+            </div>
+        </section>
+    </div>
+    <main id="guide-content" class="shell guide-layout">
+        <aside class="guide-sidebar">
+            <nav aria-label="بخش‌های آموزش">
+                <h2>بخش‌های آموزش</h2>
+                <a href="#choose-route">انتخاب سناریو و فایل</a>
+                <a href="#wireguard">WireGuard و لینوکس</a>
+                <a href="#mikrotik">میکروتیک RouterOS 7</a>
+                <a href="#systems">ویندوز، مک و موبایل</a>
+                <a href="#other-tools">OpenVPN، OpenWrt و قواعد دامنه</a>
+                <a href="#verify">آزمون و عیب‌یابی</a>
+            </nav>
+        </aside>
+        <div class="guide-content">
+            <section id="choose-route" class="guide-section" aria-labelledby="choose-route-title">
+                <h2 id="choose-route-title">کدام ترافیک باید از کدام مسیر برود؟</h2>
+                <p>اسپلیت تانل یعنی انتخاب مسیر برای بخشی از ترافیک. خروجی مستقیم، همان اینترنت دستگاه یا روتر شماست. اگر بیرون از ایران هستید و سرویس به آی‌پی ایران نیاز دارد، برای آن سرویس یک تونل با خروجی ایران لازم است.</p>
+                <div class="guide-choices">
+                    <div>
+                        <h3>فقط مقصدهای منتخب از تونل</h3>
+                        <p>مسیر پیش‌فرض از اینترنت معمولی می‌گذرد. برای چند مقصد مشخص، مسیر جداگانه به تونل اضافه می‌کنید.</p>
+                        <a href="#wg-selected">نمونه در WireGuard</a>
+                        <a href="#mt-selected">نمونه در میکروتیک</a>
+                    </div>
+                    <div>
+                        <h3>تونل پیش‌فرض با چند استثنا</h3>
+                        <p>بیشتر ترافیک از تونل عبور می‌کند. مقصدهای منتخب از اینترنت مستقیم یا تونل دیگری با خروجی ایران می‌روند.</p>
+                        <a href="#wg-exclude">نمونه در لینوکس</a>
+                        <a href="#mt-exclude">نمونه در میکروتیک</a>
+                    </div>
+                </div>
+                <h3>فایل مناسب را بردارید</h3>
+                <ul class="guide-downloads" aria-label="فایل‌های مقصد">
+                    <li><a href="../ipv4-cidrs.txt" download>بازه‌های IPv4</a></li>
+                    <li><a href="../ipv6-cidrs.txt" download>بازه‌های IPv6</a></li>
+                    <li><a href="../domains.txt" download>دامنه‌های دقیق</a></li>
+                    <li><a href="../wildcards.txt" download>وایلدکارت‌ها</a></li>
+                    <li><a href="../iran.json" download>فهرست کامل JSON</a></li>
+                </ul>
+                <ul>
+                    <li><strong>مسیریابی سیستم‌عامل و روتر</strong> با آی‌پی و پیشوند CIDR کار می‌کند. برای یک نشانی منفرد، <bdi><code>/32</code></bdi> در IPv4 یا <bdi><code>/128</code></bdi> در IPv6 بنویسید.</li>
+                    <li><strong>مسیریابی بر اساس دامنه</strong> به ابزار دارای قواعد دامنه یا مجموعهٔ آی‌پی به‌روزشونده با DNS نیاز دارد. <bdi><code>*.example.com</code></bdi> در این فهرست فقط زیردامنه‌ها را شامل می‌شود. در کلاینت مقصد، معنای قاعدهٔ پسوند را جداگانه بررسی کنید.</li>
+                    <li><strong>مسیریابی برنامه</strong> کل ترافیک برنامهٔ انتخابی را جابه‌جا می‌کند. برای مثال، مستثنا کردن مرورگر همهٔ سایت‌های آن مرورگر را تحت تأثیر قرار می‌دهد.</li>
+                </ul>
+                <p class="guide-note">آدرس‌های <bdi><code>203.0.113.0/24</code></bdi> و <bdi><code>2001:db8::/32</code></bdi> مخصوص مستندات‌اند. در نمونه‌ها آن‌ها و نام رابط و دروازه را با مقادیر شبکهٔ خودتان جایگزین کنید. برای شروع یک مقصد واقعی را از فهرست بردارید. بازه‌های اشتراکی میزبانی یا CDN می‌توانند چندین سایت را با هم جابه‌جا کنند.</p>
+            </section>
+            <section id="wireguard" class="guide-section" aria-labelledby="wireguard-title">
+                <h2 id="wireguard-title">WireGuard و لینوکس</h2>
+                <p><bdi><code>AllowedIPs</code></bdi> تعیین می‌کند کدام مقصدها به هر همتا فرستاده شوند و کدام آی‌پی‌های مبدأ از آن همتا پذیرفته شوند. ایجاد مسیر در سیستم‌عامل وظیفهٔ کلاینت است. مثلاً <bdi><code>wg-quick</code></bdi> به طور پیش‌فرض مسیرها را از روی این فیلد می‌سازد، اما فرمان <bdi><code>wg</code></bdi> به‌تنهایی جدول مسیریابی سیستم را تنظیم نمی‌کند.</p>
+                <h3 id="wg-selected">فقط مقصدهای منتخب را وارد تونل کنید</h3>
+                <ol>
+                    <li>از پیکربندی فعلی پشتیبان بگیرید. در فایل تونل موجود، خط <bdi><code>AllowedIPs</code></bdi> زیر <bdi><code>[Peer]</code></bdi> سرور را ویرایش کنید. مسیرهای خصوصی یا DNS مورد نیاز همان همتا را در صورت نیاز نگه دارید.</li>
+                    <li>پیشوندهای مقصد را با ویرگول جدا کنید. برای نمونه، یک بازهٔ IPv4 و یک بازهٔ IPv6 به این شکل نوشته می‌شوند.</li>
+                </ol>
+                <div class="guide-example">
+                    <div><span>در بخش همتای سرور</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>AllowedIPs = 203.0.113.0/24, 2001:db8:1234::/48</code></pre>
+                </div>
+                <p>تونل را دوباره وصل کنید. در سرور خروجی، ارسال بسته باید فعال باشد و فایروال باید عبور ترافیک مجاز را بپذیرد. اگر شبکهٔ بالادست به شبکهٔ خصوصی کلاینت مسیر برگشت ندارد، معمولاً ترجمهٔ نشانی IPv4 روی خروجی سرور لازم است. برای IPv6، خروجی و مسیر برگشت معتبر را جداگانه بررسی کنید. در سمت سرور، <bdi><code>AllowedIPs</code></bdi> همتای کلاینت را به نشانی تونل کلاینت و شبکه‌های واقعاً پشت آن محدود کنید.</p>
+                <h3 id="wg-exclude">با wg-quick و تونل پیش‌فرض، یک بازه را مستقیم بفرستید</h3>
+                <p>این نمونه برای لینوکس با <bdi><code>wg-quick</code></bdi>، حالت پیش‌فرض <bdi><code>Table = auto</code></bdi> و همتایی است که <bdi><code>0.0.0.0/0</code></bdi> دارد. قاعدهٔ <bdi><code>main suppress_prefixlength 0</code></bdi> اجازه می‌دهد مسیر دقیق‌تر در جدول اصلی پیش از مسیر پیش‌فرض تونل بررسی شود. پیش از تغییر، دروازه و نام رابط اینترنت معمولی را از مسیر فعال خودتان پیدا کنید.</p>
+                <div class="guide-example">
+                    <div><span>استثنای موقت IPv4</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>ip -4 route show table main default
+ip -4 rule show
+sudo ip -4 route add 203.0.113.0/24 via 192.168.1.1 dev enp3s0
+ip -4 route get 203.0.113.10</code></pre>
+                </div>
+                <p>برای برگشت، همان مسیر افزوده‌شده را با <bdi><code>ip -4 route del</code></bdi> و همان پیشوند، دروازه و رابط حذف کنید. برای تنظیم ماندگار از مدیریت شبکهٔ دستگاه استفاده کنید. برای IPv6 مسیر مستقیم مستقل لازم است. اگر برای تونل قانون مسدودسازی ترافیک خارج از تونل دارید یا جدول‌ها را دستی تنظیم کرده‌اید، سیاست فایروال و ترتیب <bdi><code>ip rule</code></bdi> را هم بررسی کنید.</p>
+                <p><bdi><code>Table = off</code></bdi> فقط ساخت خودکار مسیرها را در <bdi><code>wg-quick</code></bdi> خاموش می‌کند. اگر دو تونل دارید، برای هر مقصد یک خروجی مشخص انتخاب کنید و مسیر رسیدن به نشانی سرور هر تونل را از اینترنت بالادست نگه دارید. در NetworkManager گزینهٔ <bdi><code>wireguard.peer-routes</code></bdi> رفتار افزودن مسیرهای همتا را کنترل می‌کند.</p>
+                <p class="guide-sources"><a href="https://www.wireguard.com/#cryptokey-routing">مسیریابی WireGuard</a><a href="https://git.zx2c4.com/wireguard-tools/tree/src/man/wg-quick.8">راهنمای wg-quick</a><a href="https://git.zx2c4.com/wireguard-tools/tree/src/wg-quick/linux.bash">ترتیب قواعد در لینوکس</a><a href="https://networkmanager.pages.freedesktop.org/NetworkManager/NetworkManager/nm-settings-nmcli.html">مستندات NetworkManager</a></p>
+            </section>
+            <section id="mikrotik" class="guide-section" aria-labelledby="mikrotik-title">
+                <h2 id="mikrotik-title">میکروتیک RouterOS 7</h2>
+                <p>این نمونه‌ها برای روتری هستند که WAN و LAN فعال دارد و، در سناریوی اول، تونل WireGuard از قبل برقرار است. قبل از تغییر مسیر، تنظیمات را ذخیره کنید و تغییر را با دسترسی محلی یا <a href="https://manual.mikrotik.com/docs/getting-started/configuration-management/">Safe Mode</a> و یک کلاینت LAN آزمایش کنید. مسیر رسیدن به خودِ سرور تونل باید از WAN قابل دسترسی بماند.</p>
+                <h3 id="mt-selected">بازهٔ مشخص از تونل عبور کند</h3>
+                <ol>
+                    <li>در <bdi><code>WireGuard → Peers</code></bdi> بررسی کنید که <bdi><code>Allowed Address</code></bdi> همتای خروجی، بازهٔ مقصد را پوشش می‌دهد.</li>
+                    <li>در <bdi><code>IP → Routes</code></bdi> برای بازهٔ هدف یک مسیر مشخص در جدول <bdi><code>main</code></bdi> بسازید. برای IPv6 از <bdi><code>IPv6 → Routes</code></bdi> استفاده کنید. اگر LAN پشت روتر به تونل می‌رود، مسیر برگشت LAN یا NAT سازگار با سمت مقابل را بررسی کنید.</li>
+                </ol>
+                <div class="guide-example">
+                    <div><span>مسیر انتخابی به تونل</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>/ip route add dst-address=203.0.113.0/24 gateway=wg-ir routing-table=main comment=ir-split-demo
+/ip route print detail where comment=ir-split-demo</code></pre>
+                </div>
+                <h3 id="mt-exclude">یک مقصد از مسیر WAN مستقیم خارج شود</h3>
+                <p>اگر همهٔ کلاینت‌ها باید همان استثنا را داشته باشند و مسیر پیش‌فرض تونل در جدول اصلی است، افزودن یک مسیر دقیق‌تر در <bdi><code>main</code></bdi> به سمت دروازهٔ WAN ساده‌ترین گزینه است. برای اینکه استثنا فقط روی یک شبکهٔ مبدأ اعمال شود، جدول و قاعدهٔ جداگانه بسازید.</p>
+                <div class="guide-example">
+                    <div><span>جدول خروجی و قاعدهٔ IPv4 مخصوص LAN</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>/routing table add name=ir-wan fib
+/ip route add dst-address=0.0.0.0/0 gateway=192.168.1.1@main routing-table=ir-wan comment=ir-split-demo
+/routing rule add src-address=192.168.88.0/24 dst-address=203.0.113.0/24 action=lookup-only-in-table table=ir-wan comment=ir-split-demo</code></pre>
+                </div>
+                <p>در این نمونه <bdi><code>192.168.1.1</code></bdi> دروازهٔ واقعی WAN است و باید در جدول اصلی قابل دسترسی باشد. در WinBox جدول را در <bdi><code>Routing → Tables</code></bdi>، مسیر را در <bdi><code>IP → Routes</code></bdi> و قاعده را در <bdi><code>Routing → Rules</code></bdi> تنظیم کنید. <bdi><code>lookup-only-in-table</code></bdi> به جدول دیگر برنمی‌گردد. <bdi><code>lookup</code></bdi> وقتی مسیر قابل‌استفاده در جدول پیدا نشود می‌تواند بررسی قواعد بعدی را ادامه دهد. وجود مسیر فعال به‌تنهایی سلامت اینترنت را تضمین نمی‌کند.</p>
+                <h3>فهرست چند مقصد با Address List</h3>
+                <p>برای تعداد زیادی مقصد از <bdi><code>IP → Firewall → Address Lists</code></bdi> و یک قاعدهٔ Mangle استفاده کنید. این نمونه جایگزین قاعدهٔ <bdi><code>/routing rule</code></bdi> برای همان ترافیک است و از جدول <bdi><code>ir-wan</code></bdi> بالا استفاده می‌کند. پیش از آزمون، مطمئن شوید ترافیک این جدول وارد FastTrack نمی‌شود. FastTrack فقط با جدول <bdi><code>main</code></bdi> کار می‌کند و قاعدهٔ علامت‌گذاری باید قبل از قواعدی قرار بگیرد که همین ترافیک را می‌گیرند.</p>
+                <div class="guide-example">
+                    <div><span>Address List و Mangle برای کلاینت‌های LAN</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>/ip firewall address-list add list=ir-direct address=203.0.113.0/24 comment=ir-split-demo
+/ip firewall address-list add list=ir-direct address=example.com comment=ir-split-demo
+/ip firewall mangle add chain=prerouting in-interface-list=LAN dst-address-type=!local dst-address-list=ir-direct action=mark-routing new-routing-mark=ir-wan passthrough=no comment=ir-split-demo</code></pre>
+                </div>
+                <p>اگر رابط LAN عضو لیست <bdi><code>LAN</code></bdi> نیست، شرط ورودی را مطابق تنظیم روتر تغییر دهید. <bdi><code>prerouting</code></bdi> در این نمونه ترافیک کلاینت‌ها را می‌گیرد. ترافیک تولیدشده روی خود روتر به قاعده‌ای جداگانه در <bdi><code>output</code></bdi> نیاز دارد. Mangle می‌تواند پیش از <bdi><code>Routing Rules</code></bdi> مسیر را تعیین کند. IPv6 را جداگانه با مسیر و فایروال IPv6 تنظیم کنید.</p>
+                <p>وقتی نام دقیق در Address List وارد می‌کنید، تطبیق بسته همچنان با آی‌پی‌های حاصل از DNS انجام می‌شود. برای <bdi><code>*.example.com</code></bdi> همان رشته را در Address List نگذارید. برای دامنه‌های پویا می‌توانید DNS روتر با قابلیت درج پاسخ DNS در Address List یا یک کلاینت دارای قواعد دامنه را به کار بگیرید. اگر کلاینت از DNS دیگری یا DoH مستقل استفاده کند، مجموعهٔ روتر ممکن است همهٔ مقصدهای مشاهده‌شده توسط کلاینت را نداشته باشد.</p>
+                <p class="guide-note">بعد از تغییر، فعال بودن مسیر و شمارندهٔ Mangle را بررسی کنید و یک اتصال تازه از دستگاه LAN باز کنید. اگر WAN خصوصی یا پویا است، NAT و نحوهٔ به‌روزرسانی دروازه را مطابق تنظیم واقعی روتر بررسی کنید. برای برگشت، ابتدا قاعدهٔ علامت‌گذاری یا Routing Rule آزمایشی و سپس مسیر آزمایشی با توضیح <bdi><code>ir-split-demo</code></bdi> را غیرفعال کنید.</p>
+                <p class="guide-sources"><a href="https://manual.mikrotik.com/docs/virtual-private-networks/wireguard/">WireGuard در RouterOS</a><a href="https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/routing-decision/">ترتیب انتخاب مسیر</a><a href="https://manual.mikrotik.com/docs/firewall-and-quality-of-service/packet-flow-in-routeros/">FastTrack و مسیر بسته</a><a href="https://manual.mikrotik.com/docs/firewall-and-quality-of-service/firewall/address-lists/">Address List</a><a href="https://manual.mikrotik.com/docs/network-management/dns/">DNS روتر</a></p>
+            </section>
+            <section id="systems" class="guide-section" aria-labelledby="systems-title">
+                <h2 id="systems-title">ویندوز، مک، اندروید و آیفون</h2>
+                <div class="guide-platforms">
+                    <section>
+                        <h3>ویندوز</h3>
+                        <p>در WireGuard تونل را ویرایش کنید، <bdi><code>AllowedIPs</code></bdi> را به CIDRهای دلخواه محدود کنید و دوباره وصل شوید. در کلاینت رسمی، وجود مسیر <bdi><code>/0</code></bdi> در تونل تک‌همتا می‌تواند مسدودسازی ترافیک خارج از تونل را فعال کند. اگر استثنای مستقیم لازم دارید، رفتار فایروال، مسیرهای ویندوز و کلاینت را با هم بررسی کنید.</p>
+                        <p class="guide-sources"><a href="https://git.zx2c4.com/wireguard-windows/tree/docs/netquirk.md">رفتار مسیریابی WireGuard ویندوز</a></p>
+                    </section>
+                    <section>
+                        <h3>macOS و iOS</h3>
+                        <p>در تنظیمات همتای تونل، <bdi><code>Allowed IPs</code></bdi> را ویرایش کنید و روی Wi‑Fi و در صورت نیاز اینترنت همراه آزمایش کنید. گزینهٔ On-Demand زمان اتصال تونل را تعیین می‌کند. برای VPN مجزا به‌ازای یک برنامه در iOS، وضعیت مدیریت دستگاه و برنامه را طبق مستندات اپل بررسی کنید.</p>
+                        <p class="guide-sources"><a href="https://git.zx2c4.com/wireguard-apple/tree/Sources/WireGuardKit/PacketTunnelSettingsGenerator.swift">مسیریابی در WireGuard اپل</a><a href="https://support.apple.com/guide/deployment/applayervpn-payload-settings-dep0323d652d/web">راهنمای VPN به‌ازای برنامه در اپل</a></p>
+                    </section>
+                    <section>
+                        <h3>اندروید</h3>
+                        <p>برای مسیر بر اساس مقصد، فیلد <bdi><code>Allowed IPs</code></bdi> را تغییر دهید. برای مسیر بر اساس برنامه، در ویرایش تونل از فهرست برنامه‌های مشمول یا مستثنا استفاده کنید، اگر کلاینت این گزینه را دارد. تنظیم «مسدود کردن اتصال بدون VPN» می‌تواند مانع کار برنامه‌های مستثنا شود.</p>
+                        <p class="guide-sources"><a href="https://git.zx2c4.com/wireguard-android/commit/?id=7db0fa915ef909ad33b9b29754e1fd1e7ed260a9">انتخاب برنامه در WireGuard اندروید</a><a href="https://developer.android.com/develop/connectivity/vpn">تنظیمات VPN اندروید</a></p>
+                    </section>
+                </div>
+            </section>
+            <section id="other-tools" class="guide-section" aria-labelledby="other-tools-title">
+                <h2 id="other-tools-title">OpenVPN، OpenWrt و مسیریابی دامنه</h2>
+                <h3>OpenVPN 2.6 روی دسکتاپ</h3>
+                <p>در نسخه‌ای از فایل پیکربندی، گزینه‌های فعلی مربوط به مسیر پیش‌فرض را بررسی کنید. برای عبور فقط یک بازه از تونل، مسیرهای ارسالی سرور را کنار بگذارید و مسیر منتخب را خودتان مشخص کنید. <bdi><code>route-nopull</code></bdi> برخی تنظیمات DNS ارسالی سرور را هم کنار می‌گذارد.</p>
+                <div class="guide-example">
+                    <div><span>OpenVPN با مقصد IPv4 منتخب</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>route-nopull
+route 203.0.113.0 255.255.255.0 vpn_gateway</code></pre>
+                </div>
+                <p>اگر مسیر پیش‌فرض VPN را می‌خواهید و فقط همین بازه باید مستقیم برود، در پروفایلی که مسیر پیش‌فرض تونل را دارد از <bdi><code>route 203.0.113.0 255.255.255.0 net_gateway</code></bdi> استفاده کنید. پشتیبانی کلاینت و نتیجهٔ جدول مسیریابی را بررسی کنید. برای IPv6، گزینهٔ <bdi><code>route-ipv6</code></bdi> را طبق مستندات کلاینت جداگانه تنظیم کنید.</p>
+                <p class="guide-sources"><a href="https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/">راهنمای رسمی OpenVPN 2.6</a></p>
+                <h3>OpenWrt و LuCI</h3>
+                <ol>
+                    <li>ابتدا رابط WAN و رابط VPN را در <bdi><code>Network → Interfaces</code></bdi> آزمایش کنید. بسته‌های <bdi><code>pbr</code></bdi> و <bdi><code>luci-app-pbr</code></bdi> سازگار با نسخهٔ دستگاه را نصب کنید.</li>
+                    <li>در تنظیمات <bdi>Policy Based Routing</bdi>، یک policy با بازهٔ مقصد بسازید. برای مسیر مستقیم، رابط WAN و برای خروجی تونل، رابط VPN را انتخاب کنید. سیاست خاص را بالاتر از قواعد عمومی قرار دهید و سرویس را فعال کنید.</li>
+                    <li>اگر نام دامنه وارد می‌کنید، پشتیبانی resolver و مجموعه‌های <bdi><code>nftset</code></bdi> را طبق نسخهٔ PBR و DNS دستگاه بررسی کنید. برای IPv6 نیز پوشش رابط و policy را جداگانه آزمایش کنید.</li>
+                </ol>
+                <p class="guide-sources"><a href="https://openwrt.org/packages/pkgdata/pbr">بستهٔ PBR در OpenWrt</a><a href="https://docs.mossdef.org/pbr/1.2.4/">راهنمای نویسندهٔ PBR</a></p>
+                <h3>کلاینت دارای قواعد دامنه، مانند sing-box</h3>
+                <p>وقتی مقصد با دامنه تعریف می‌شود، ابتدا یک قاعدهٔ دقیق و در صورت نیاز قاعدهٔ جداگانه‌ای برای زیردامنه‌ها اضافه کنید. این قطعه برای بخش <bdi><code>route</code></bdi> یک پیکربندی فعال sing-box است. نام‌های <bdi><code>direct</code></bdi> و <bdi><code>vpn</code></bdi> باید تگ خروجی‌هایی باشند که از قبل تعریف کرده‌اید.</p>
+                <div class="guide-example">
+                    <div><span>نمونهٔ بخش route در sing-box</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>{
+  "rules": [
+    { "domain": ["example.com"], "action": "route", "outbound": "direct" },
+    { "domain_suffix": [".example.com"], "action": "route", "outbound": "direct" }
+  ],
+  "final": "vpn"
+}</code></pre>
+                </div>
+                <p>قاعده را پیش از قواعد عمومی بگذارید. در حالت TUN، تطبیق دامنه زمانی ممکن است که کلاینت بتواند نام مقصد را از درخواست یا از سازوکار DNS و تشخیص ترافیک خودش به دست آورد. اتصال به آی‌پی بدون نام یا DNS مستقل برنامه می‌تواند به انتخاب قاعدهٔ دیگری منجر شود. قبل از اعمال، پیکربندی نهایی را با <bdi><code>sing-box check -c config.json</code></bdi> بررسی کنید.</p>
+                <p class="guide-sources"><a href="https://sing-box.sagernet.org/configuration/route/rule/">قواعد دامنه در sing-box</a><a href="https://sing-box.sagernet.org/configuration/route/rule_action/">عملیات مسیریابی</a></p>
+                <h3>Mihomo و کلاینت‌های مبتنی بر Clash Meta</h3>
+                <p>در حالت Rule، قاعدهٔ دامنه را بالاتر از قاعده‌های عمومی در بخش <bdi><code>rules</code></bdi> بگذارید. <bdi><code>DOMAIN</code></bdi> فقط نام دقیق را می‌گیرد. نمونهٔ زیر با <bdi><code>DOMAIN-SUFFIX</code></bdi> دامنهٔ اصلی و زیردامنه‌ها را مستقیم می‌فرستد. نام <bdi><code>VPN</code></bdi> را با نام گروه یا خروجی فعال خود جایگزین کنید.</p>
+                <div class="guide-example">
+                    <div><span>نمونهٔ بخش rules در Mihomo</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>rules:
+  - DOMAIN-SUFFIX,example.com,DIRECT
+  - MATCH,VPN</code></pre>
+                </div>
+                <p class="guide-sources"><a href="https://wiki.metacubex.one/en/config/rules/">قواعد مسیریابی Mihomo</a></p>
+            </section>
+            <section id="verify" class="guide-section" aria-labelledby="verify-title">
+                <h2 id="verify-title">آزمون مسیر و عیب‌یابی</h2>
+                <ol>
+                    <li><strong>دو مقصد مقایسه کنید.</strong> یک مقصد منتخب و یک مقصد عادی را پیش و پس از اتصال بررسی کنید. در هر بار آزمون، اتصال تازه باز کنید تا نتیجه تحت تأثیر نشست قبلی، کش یا FastTrack قبلی نباشد.</li>
+                    <li><strong>DNS، IPv4 و IPv6 را جدا بررسی کنید.</strong> پاسخ‌های A و AAAA دامنه را روی همان دستگاه پیدا کنید و مسیر هر پاسخ فعال را بررسی کنید. مسیر درخواست DNS می‌تواند با مسیر اتصال به سرویس فرق کند.</li>
+                    <li><strong>نتیجه را با خروجی مورد انتظار تطبیق دهید.</strong> اگر سرویس را مدیریت می‌کنید، آی‌پی مبدأ را در سمت سرور بررسی کنید. صفحهٔ نمایش آی‌پی فقط خروجی اتصال به همان صفحه را نشان می‌دهد.</li>
+                </ol>
+                <div class="guide-example">
+                    <div><span>لینوکس</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>sudo wg show
+ip -4 route get 203.0.113.10
+ip -6 route get 2001:db8:1234::10</code></pre>
+                </div>
+                <div class="guide-example">
+                    <div><span>PowerShell ویندوز</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>Find-NetRoute -RemoteIPAddress 203.0.113.10</code></pre>
+                </div>
+                <div class="guide-example">
+                    <div><span>ترمینال مک</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>route -n get 203.0.113.10</code></pre>
+                </div>
+                <dl class="guide-troubleshooting">
+                    <div><dt>تونل وصل است ولی مقصد باز نمی‌شود</dt><dd>Handshake، انتخاب مسیر، AllowedIPs هر دو طرف، Forward، فایروال و مسیر برگشت یا NAT را بررسی کنید.</dd></div>
+                    <div><dt>دامنه به مسیر اشتباه می‌رود</dt><dd>A و AAAA و پاسخ DNS همان دستگاه را با بازه‌ها مقایسه کنید و قواعد پسوند، اولویت و پوشش زیردامنه را بررسی کنید.</dd></div>
+                    <div><dt>بخشی از سایت کار می‌کند</dt><dd>صفحهٔ اصلی، ورود، API، فایل‌های ثابت و پرداخت ممکن است مقصدهای جداگانه داشته باشند. درخواست‌های مرتبط را در ابزار شبکهٔ مرورگر بررسی کنید.</dd></div>
+                    <div><dt>میکروتیک فقط در بعضی اتصال‌ها درست کار می‌کند</dt><dd>FastTrack، ترتیب Mangle، جدول فعال، IPv6 و تفاوت ترافیک LAN با ترافیک خود روتر را بررسی کنید.</dd></div>
+                </dl>
+                <p class="guide-sources"><a href="https://man7.org/linux/man-pages/man8/ip-route.8.html">فرمان ip route در لینوکس</a><a href="https://learn.microsoft.com/powershell/module/nettcpip/find-netroute">Find-NetRoute در ویندوز</a></p>
+            </section>
+        </div>
+        <p id="guide-copy-status" class="sr-only" role="status"></p>
+    </main>
+    <footer class="site-footer">
+        <div class="shell">
+            <span>Iran Split Tunneling</span>
+            <nav aria-label="داده و مشارکت">
+                <a href="../#catalog">فهرست مقصدها</a>
+                <a href="../#contribute">افزودن سایت</a>
+                <a href="../sitemap.xml">نقشهٔ سایت</a>
+                <a href="https://github.com/MahdiGraph/iran-split-tunneling" lang="en">GitHub</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
