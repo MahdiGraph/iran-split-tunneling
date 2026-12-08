@@ -18,7 +18,7 @@ Conventional Iran GeoIP datasets organize address space by geography. This proje
 | [IPv4 CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4-cidrs.txt) · [IPv6 CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6-cidrs.txt) · [All CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ip-ranges.txt) | Verified service-specific prefixes |
 | [Statistics](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [SHA-256](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/SHA256SUMS) | Totals by type, category, and necessity, plus output checksums |
 
-The text files are also available for the [required](dist/required), [recommended](dist/recommended), and [unknown](dist/unknown) subsets. Text files contain one rule per line. Empty files are zero bytes. The initial dataset contains no approved IP address or CIDR entries. Edit the [canonical dataset](data/entries.json) to change rules. Published outputs are generated from it.
+The text files are also available for the [required](dist/required), [recommended](dist/recommended), and [unknown](dist/unknown) subsets. Text files contain one rule per line. Empty files are zero bytes. [Public hosting prefixes](https://mahdigraph.github.io/iran-split-tunneling/hosting/) are checked against operator registration and BGP announcements. Edit the [canonical dataset](data/entries.json) to change rules. Published outputs are generated from it.
 
 | Necessity | Meaning |
 | --- | --- |

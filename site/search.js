@@ -5,6 +5,8 @@ const controls = form.querySelector("fieldset");
 const count = document.querySelector("#result-count");
 const empty = document.querySelector("#empty-results");
 const reset = document.querySelector("#reset-filters");
+const wildcards = form.elements.namedItem("wildcards");
+const wildcardOption = form.querySelector('[name="type"] option[value="wildcard"]');
 const copyStatus = document.querySelector("#copy-status");
 const results = document.querySelector(".results");
 const fields = ["q", "category", "type", "necessity"].filter((name) => form.elements.namedItem(name));
@@ -48,6 +50,7 @@ async function activateSearch() {
     }
 
     const filterUrl = new URL(location.href);
+    wildcards.checked = filterUrl.searchParams.get("wildcards") !== "hide";
     for (const name of fields) {
         const field = form.elements.namedItem(name);
         const value = filterUrl.searchParams.get(name);
@@ -57,12 +60,16 @@ async function activateSearch() {
     }
 
     function render(updateUrl = false) {
+        const type = form.elements.namedItem("type");
+        if (wildcardOption) wildcardOption.disabled = !wildcards.checked;
+        if (!wildcards.checked && type.value === "wildcard") type.value = "";
         const values = Object.fromEntries(fields.map((name) => [name, form.elements.namedItem(name).value.trim()]));
         const terms = normalized(values.q).split(/\s+/).filter(Boolean);
         let shown = 0;
         for (const { entry, row, text } of index) {
             const matches = (!values.category || values.category === entry.category)
                 && (!values.type || values.type === entry.type)
+                && (wildcards.checked || entry.type !== "wildcard")
                 && (!values.necessity || values.necessity === entry.necessity)
                 && terms.every((term) => text.includes(term));
             row.hidden = !matches;
@@ -70,12 +77,14 @@ async function activateSearch() {
         }
         count.textContent = formatNumber.format(shown) + " نتیجه";
         empty.hidden = shown !== 0;
-        reset.hidden = !Object.values(values).some(Boolean);
+        reset.hidden = wildcards.checked && !Object.values(values).some(Boolean);
         if (updateUrl) {
             for (const [name, value] of Object.entries(values)) {
                 if (value) filterUrl.searchParams.set(name, value);
                 else filterUrl.searchParams.delete(name);
             }
+            if (wildcards.checked) filterUrl.searchParams.delete("wildcards");
+            else filterUrl.searchParams.set("wildcards", "hide");
             filterUrl.hash = location.hash;
             if (filterUrl.href !== location.href) history.replaceState(null, "", filterUrl);
         }
@@ -83,6 +92,7 @@ async function activateSearch() {
 
     let updateTimer;
     controls.disabled = false;
+    wildcards.disabled = false;
     form.addEventListener("input", () => {
         window.clearTimeout(updateTimer);
         render();
@@ -94,7 +104,7 @@ async function activateSearch() {
         render(true);
         form.elements.namedItem("q").focus();
     });
-    render();
+    render(true);
 }
 
 if (navigator.clipboard) {

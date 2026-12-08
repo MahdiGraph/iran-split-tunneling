@@ -1,1 +1,10 @@
+*.bankmellat.ir
+*.bitpin.ir
+*.blubank.com
+*.bmi.ir
+*.bpi.ir
+*.digikala.com
 *.filimo.com
+*.my.gov.ir
+*.rb24.ir
+*.sb24.ir

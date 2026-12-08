@@ -284,9 +284,26 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-inline: 1.45rem;
+    gap: .5rem;
+    flex-wrap: wrap;
     color: var(--muted);
     font-size: .9rem;
+}
+.wildcard-toggle, .result-actions {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+}
+.wildcard-toggle {
+    min-height: 2.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--text);
+}
+.wildcard-toggle input {
+    inline-size: 1.05rem;
+    block-size: 1.05rem;
+    margin: 0;
 }
 #reset-filters {
     border: 0;
@@ -386,7 +403,7 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     .filters { padding-inline: .8rem; }
     .filter { flex: 1 1 30%; min-width: 5.2rem; }
     .filter select { font-size: .83rem; }
-    .results-bar, .entry-detail { padding-inline: .8rem; }
+    .entry-detail { padding-inline: .8rem; }
     .result-head { display: none; }
     .entry summary {
         grid-template-columns: minmax(0, 1fr) max-content 1rem;

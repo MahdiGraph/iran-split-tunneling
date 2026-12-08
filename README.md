@@ -20,7 +20,7 @@
 | [بازه‌های IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4-cidrs.txt) · [بازه‌های IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6-cidrs.txt) · [همهٔ بازه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ip-ranges.txt) | بازه‌های CIDR تأییدشده |
 | [آمار](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [SHA-256](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/SHA256SUMS) | تعداد قواعد بر اساس نوع، دسته و ضرورت، و جمع‌های کنترلی |
 
-فایل‌های متنی در پوشه‌های [ضروری](dist/required)، [توصیه‌شده](dist/recommended) و [نامشخص](dist/unknown) نیز در دسترس‌اند. هر فایل متنی یک مقصد در هر خط دارد. فایل خالی یعنی هیچ مقصد تأییدشده‌ای در آن گروه وجود ندارد. نسخهٔ اولیه برای آدرس یا بازهٔ IP ورودی تأییدشده ندارد. [فایل دادهٔ اصلی](data/entries.json) قابل ویرایش است و فایل‌های انتشار از روی آن تولید می‌شوند.
+فایل‌های متنی در پوشه‌های [ضروری](dist/required)، [توصیه‌شده](dist/recommended) و [نامشخص](dist/unknown) نیز در دسترس‌اند. هر فایل متنی یک مقصد در هر خط دارد. فایل خالی یعنی هیچ مقصد تأییدشده‌ای در آن گروه وجود ندارد. [بازه‌های عمومی میزبانی](https://mahdigraph.github.io/iran-split-tunneling/hosting/) بر اساس ثبت عمومی اپراتور و اعلان BGP بررسی می‌شوند. [فایل دادهٔ اصلی](data/entries.json) قابل ویرایش است و فایل‌های انتشار از روی آن تولید می‌شوند.
 
 | ضرورت | کاربرد |
 | --- | --- |

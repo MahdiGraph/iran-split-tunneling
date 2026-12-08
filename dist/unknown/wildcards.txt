@@ -1,10 +1,4 @@
 *.aparat.com
-*.bankmellat.ir
-*.bitpin.ir
-*.blubank.com
-*.bmi.ir
-*.bpi.ir
-*.digikala.com
 *.divar.ir
 *.enamad.ir
 *.filimo.school
@@ -13,13 +7,9 @@
 *.irannsr.org
 *.mci.ir
 *.mrud.ir
-*.my.gov.ir
 *.mydigipay.com
 *.nobitex.ir
 *.post.ir
-*.rb24.ir
-*.sb24.ir
-*.shaparak.ir
 *.shatel.ir
 *.shatelmobile.ir
 *.tamin.ir

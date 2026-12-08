@@ -7,7 +7,6 @@ bankmellat.ir
 banksepah.ir
 bargheman.com
 basalam.com
-bitpin.ir
 blubank.com
 bmi.ir
 bpi.ir
@@ -31,7 +30,6 @@ mci.ir
 middleeastbank.ir
 mojavez.ir
 mrud.ir
-my.gov.ir
 mydigipay.com
 namava.ir
 ncr.ir
@@ -55,7 +53,6 @@ shatelmobile.ir
 shecan.ir
 snapp.ir
 tamin.ir
-tapsi.ir
 tax.gov.ir
 technolife.com
 tejaratbank.ir

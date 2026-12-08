@@ -16,8 +16,8 @@
     <link rel="canonical" href="$canonical">
     <link rel="alternate" type="application/json" href="${prefix}iran.json" title="دادهٔ مسیریابی ایران">
     <link rel="sitemap" type="application/xml" href="${prefix}sitemap.xml">
-    <link rel="stylesheet" href="${prefix}site.css">
-    <script defer src="${prefix}search.js"></script>
+    <link rel="stylesheet" href="${prefix}site.css?v=$asset_version">
+    <script defer src="${prefix}search.js?v=$asset_version"></script>
     $structured
 </head>
 <body data-category="$current_category" data-dataset="${prefix}iran.json">
@@ -67,6 +67,7 @@
                 <div class="downloads" aria-label="دانلود فهرست متنی">
                     <a href="${raw}domains.txt">دامنه‌ها <bdi>TXT</bdi></a>
                     <a href="${raw}wildcards.txt">زیردامنه‌ها <bdi>TXT</bdi></a>
+                    <a href="${raw}ip-ranges.txt">بازه‌های IP <bdi>TXT</bdi></a>
                 </div>
             </div>
             <form class="filters" aria-label="جست‌وجو و فیلتر مقصدها">
@@ -95,11 +96,17 @@
                         </select>
                     </label>
                 </fieldset>
+                <div class="results-bar">
+                    <label class="wildcard-toggle">
+                        <input type="checkbox" name="wildcards" checked disabled>
+                        نمایش wildcardها
+                    </label>
+                    <div class="result-actions">
+                        <p id="result-count" role="status">$count نتیجه</p>
+                        <button type="button" id="reset-filters" hidden>پاک کردن فیلترها</button>
+                    </div>
+                </div>
             </form>
-            <div class="results-bar">
-                <p id="result-count" role="status">$count نتیجه</p>
-                <button type="button" id="reset-filters" hidden>پاک کردن فیلترها</button>
-            </div>
             <div class="results">
                 <div class="result-head" aria-hidden="true">
                     <span>سرویس</span>

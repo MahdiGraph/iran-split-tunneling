@@ -28,6 +28,11 @@ for public reports and the [security policy](SECURITY.md) for private reports.
   only when evidence establishes a service-specific, public routing use case.
   Registry allocation, geolocation, and DNS answers alone provide insufficient
   evidence. Use only public sources and factual identifiers that may be shared.
+- For public hosting prefixes, check the announced BGP origin, the provider's
+  registry assignment, and evidence that the operator serves the Iranian
+  hosting market. Document domestic routing benefits with their conditions.
+  Shared hosting prefixes can carry unrelated traffic. Keep individual servers,
+  tenant assignments, and unidentified suballocations out of the dataset.
 - Keep private and personal hosts, unpublished administration services,
   private resolver details, credentials, and raw diagnostics out of issues and
   contributions.

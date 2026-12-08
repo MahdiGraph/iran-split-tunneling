@@ -1,6 +1,7 @@
 """Build the Persian GitHub Pages site from the checked distribution JSON."""
 
 from html import escape
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -75,6 +76,12 @@ PAGES = {
         "دامنه‌ها و wildcardهای پخش آنلاین ایران برای تنظیم مسیر سرویس‌هایی مانند فیلیمو، آپارات و نماوا.",
         "تعرفهٔ ترافیک و کیفیت پخش می‌تواند به اپراتور و میزبان ویدئو وابسته باشد. طبقه‌بندی هر قاعده نشان می‌دهد برای انتخاب مسیر خروجی ایران چه شواهدی در دسترس است.",
     ),
+    "hosting": (
+        "بازه‌های IP میزبانی",
+        "لیست رنج آی‌پی دیتاسنتر و میزبانی ایران",
+        "جست‌وجو و دانلود بازه‌های IPv4 تأییدشدهٔ دیتاسنترها و شرکت‌های میزبانی ایران برای اسپلیت تانل و روترها.",
+        "بازه‌های این صفحه با ثبت عمومی و اعلان مسیریابی شرکت‌های میزبانی تطبیق داده شده‌اند. یک بازهٔ اشتراکی می‌تواند چندین سرویس را پوشش دهد. برای انتخاب تنها یک سرویس، قاعدهٔ دامنه دقیق‌تر است.",
+    ),
 }
 HOME = (
     "لیست دامنه‌های ایرانی برای اسپلیت تانل",
@@ -136,10 +143,18 @@ def category_links(prefix, category, entries):
 
 
 def dataset_jsonld(description, stats):
-    files = (
-        ("iran.json", "application/json"),
-        ("domains.txt", "text/plain"),
-        ("wildcards.txt", "text/plain"),
+    text_lists = {
+        "domain": "domains.txt", "wildcard": "wildcards.txt",
+        "ipv4_cidr": "ipv4-cidrs.txt", "ipv6_cidr": "ipv6-cidrs.txt",
+    }
+    distributions = [{
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": SITE + "iran.json",
+    }]
+    distributions.extend(
+        {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": RAW + name}
+        for kind, name in text_lists.items() if stats["by_type"][kind]
     )
     dataset = {
         "@context": "https://schema.org",
@@ -155,21 +170,13 @@ def dataset_jsonld(description, stats):
         "spatialCoverage": {"@type": "Country", "name": "Iran"},
         "keywords": ["اسپلیت تانل ایران", "لیست دامنه‌های ایرانی", "روتینگ سایت‌های ایرانی", "MikroTik", "VPN"],
         "variableMeasured": ["Domain", "Wildcard", "IPv4", "IPv6", "CIDR", "Routing necessity"],
-        "distribution": [
-            {
-                "@type": "DataDownload",
-                "encodingFormat": kind,
-                "contentUrl": SITE + name if kind == "application/json" else RAW + name,
-            }
-            for name, kind in files
-            if kind == "application/json" or stats["by_type"]["domain" if name == "domains.txt" else "wildcard"]
-        ],
+        "distribution": distributions,
     }
     contents = json.dumps(dataset, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{contents}</script>'
 
 
-def render_page(template, data, category=None):
+def render_page(template, data, asset_version, category=None):
     entries = data["entries"]
     if category:
         label, title, description, intro = PAGES[category]
@@ -196,6 +203,7 @@ def render_page(template, data, category=None):
     addresses = len(shown) - exact - wild
     return template.substitute(
         prefix=prefix,
+        asset_version=asset_version,
         title=escape(title),
         description=escape(description),
         heading=heading,
@@ -225,14 +233,17 @@ def render_page(template, data, category=None):
 
 def main():
     template = Template((SOURCE / "index.html").read_text(encoding="utf-8"))
+    asset_version = hashlib.sha256(
+        (SOURCE / "site.css").read_bytes() + (SOURCE / "search.js").read_bytes()
+    ).hexdigest()[:12]
     dataset_path = ROOT / "dist/iran.json"
     data = json.loads(dataset_path.read_text(encoding="utf-8"))
     OUTPUT.mkdir(exist_ok=True)
-    (OUTPUT / "index.html").write_text(render_page(template, data), encoding="utf-8", newline="\n")
+    (OUTPUT / "index.html").write_text(render_page(template, data, asset_version), encoding="utf-8", newline="\n")
     for category in PAGES:
         directory = OUTPUT / category
         directory.mkdir(exist_ok=True)
-        (directory / "index.html").write_text(render_page(template, data, category), encoding="utf-8", newline="\n")
+        (directory / "index.html").write_text(render_page(template, data, asset_version, category), encoding="utf-8", newline="\n")
 
     found = {entry["category"] for entry in data["entries"]}
     links = [SITE] + [f"{SITE}{category}/" for category in PAGES if category in found]

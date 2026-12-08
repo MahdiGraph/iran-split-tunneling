@@ -9,12 +9,12 @@
   "description": "Curated destination rules for routing selected public services through Iranian egress.",
   "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
   "stats": {
-    "total_entries": 100,
+    "total_entries": 161,
     "by_type": {
       "domain": 68,
       "wildcard": 32,
       "ipv4": 0,
-      "ipv4_cidr": 0,
+      "ipv4_cidr": 61,
       "ipv6": 0,
       "ipv6_cidr": 0
     },
@@ -33,7 +33,7 @@
       "telecommunications": 7,
       "isp": 4,
       "cdn": 0,
-      "hosting": 4,
+      "hosting": 65,
       "dns": 2,
       "media": 0,
       "streaming": 6,
@@ -44,9 +44,9 @@
       "other": 0
     },
     "by_necessity": {
-      "required": 0,
-      "recommended": 2,
-      "unknown": 98
+      "required": 1,
+      "recommended": 75,
+      "unknown": 85
     }
   },
   "entries": [
@@ -196,11 +196,12 @@
       "name": "Bitpin",
       "name_fa": "بیت‌پین",
       "category": "finance",
-      "necessity": "unknown",
-      "reason": "Public Iranian digital-asset exchange. Source-IP restrictions and account eligibility are separate questions.",
-      "reason_fa": "صرافی عمومی ایرانی دارایی دیجیتال. محدودیت آی‌پی مبدأ و شرایط مجاز بودن حساب جداگانه‌اند.",
+      "necessity": "recommended",
+      "reason": "Public monitoring recorded repeated web failures from its German point while Iranian points reached Bitpin. An Iranian route is a fallback for similarly affected foreign exits.",
+      "reason_fa": "پایش عمومی از نقطهٔ آلمان خطای مکرر دسترسی به وب‌سایت بیت‌پین ثبت کرد و نقاط داخل ایران دسترسی داشتند. برای خروجی‌های خارجی با همین مشکل، مسیر ایران توصیه می‌شود.",
       "references": [
-        "https://bitpin.ir/"
+        "https://bitpin.ir/",
+        "https://covered.ir/en/services/bitpin"
       ],
       "last_verified": "2026-12-08"
     },
@@ -585,11 +586,12 @@
       "name": "National Smart Government Services Portal",
       "name_fa": "پنجره ملی خدمات دولت هوشمند",
       "category": "government",
-      "necessity": "unknown",
-      "reason": "National portal for signing in to Iranian government services. Source-IP restrictions have not been verified.",
-      "reason_fa": "درگاه ملی ورود به خدمات دولت ایران. محدودیت بر اساس آی‌پی مبدأ تأیید نشده است.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress when a service opened through the national portal is inaccessible over a foreign VPN. Iran’s government service questionnaire documents domestic access restrictions on some of its public links; it does not identify a universal requirement for the portal homepage.",
+      "reason_fa": "اگر دسترسی به یکی از خدمات پنجرهٔ ملی از خروجی خارجی برقرار نشد، مسیر ایران ترجیح دارد. گزارش رسمی ایران محدودیت دسترسی به برخی پیوندهای خدمات دولتی را مستند کرده است. دامنهٔ اصلی پنجره و هر خدمت را باید جداگانه ارزیابی کرد.",
       "references": [
         "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=63",
         "https://my.gov.ir/"
       ],
       "last_verified": "2026-12-08"
@@ -959,10 +961,11 @@
       "name": "Tapsi",
       "name_fa": "تپسی",
       "category": "transportation",
-      "necessity": "unknown",
-      "reason": "Public service entry point for ride-hailing and courier services in Iran.",
-      "reason_fa": "درگاه عمومی تاکسی اینترنتی و خدمات پیک در ایران.",
+      "necessity": "recommended",
+      "reason": "Distributed monitoring recorded repeated HTTP 403 responses from its German point while Iranian points reached the public Tapsi site. Use an Iranian path when a foreign exit has the same access problem.",
+      "reason_fa": "پایش چندنقطه‌ای برای سایت تپسی از نقطهٔ آلمان خطای ۴۰۳ تکرارشونده ثبت کرد، در حالی که نقاط ایران به سایت دسترسی داشتند. اگر خروجی خارجی همین خطا را دارد، مسیر ایران توصیه می‌شود.",
       "references": [
+        "https://covered.ir/en/services/tapsi",
         "https://tapsi.ir/"
       ],
       "last_verified": "2026-12-08"
@@ -1128,11 +1131,12 @@
       "name": "Bank Mellat service subdomains",
       "name_fa": "زیردامنه‌های خدمات بانک ملت",
       "category": "banking",
-      "necessity": "unknown",
-      "reason": "Covers the public bank site and its separate retail internet banking service.",
-      "reason_fa": "وب‌سایت عمومی بانک ملت و سرویس جداگانهٔ اینترنت‌بانک مشتریان را پوشش می‌دهد.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress for Bank Mellat's online banking when using a foreign VPN. The communications ministry reported domestic-only access for much of the banking sector. The linked service documentation identifies the public banking functions below this domain.",
+      "reason_fa": "برای اینترنت‌بانک ملت هنگام استفاده از وی‌پی‌ان خارجی، مسیر ایران ترجیح دارد. وزارت ارتباطات دسترسی بخش عمدهٔ خدمات بانکی را داخلی اعلام کرده است. منابع این ورودی سرویس‌های عمومی بانکداری زیر این دامنه را مشخص می‌کنند.",
       "references": [
         "https://ebanking.bankmellat.ir/",
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions",
         "https://t.me/s/mellatbankiran/533",
         "https://www.bankmellat.ir/"
       ],
@@ -1145,10 +1149,11 @@
       "name": "Bitpin exchange subdomains",
       "name_fa": "زیردامنه‌های صرافی بیت‌پین",
       "category": "finance",
-      "necessity": "unknown",
-      "reason": "The official SDK lists separate hosts for API documentation, REST requests, and WebSocket access.",
-      "reason_fa": "کیت رسمی توسعه، میزبان‌های جداگانه‌ای برای مستندات، درخواست‌های REST و دسترسی WebSocket معرفی می‌کند.",
+      "necessity": "recommended",
+      "reason": "The operator documents service API hosts within this domain. Public monitoring recorded recurring API failures on its German route; using an Iranian exit can help for affected API requests.",
+      "reason_fa": "ارائه‌دهنده میزبان‌های رابط خدمات را زیر این دامنه مستند کرده است. پایش عمومی خطای تکرارشوندهٔ رابط را از مسیر آلمان ثبت کرد. مسیر ایران برای درخواست‌های تحت‌تأثیر توصیه می‌شود.",
       "references": [
+        "https://covered.ir/en/services/bitpin",
         "https://github.com/bitpin-dev/bitpin-sdk/blob/main/spec/bitpin.yaml"
       ],
       "last_verified": "2026-12-08"
@@ -1160,12 +1165,13 @@
       "name": "blu account and card services",
       "name_fa": "خدمات حساب و کارت بلو",
       "category": "banking",
-      "necessity": "unknown",
-      "reason": "The bank links to its public web app on a subdomain for account and card functions, including shipment tracking.",
-      "reason_fa": "بانک برای خدمات حساب، کارت و رهگیری تحویل کارت به وب‌اپ عمومی خود در یک زیردامنه پیوند می‌دهد.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress for blu's card and account web app when using a foreign VPN. The communications ministry reported domestic-only access for much of the banking sector. The linked service documentation identifies the public banking functions below this domain.",
+      "reason_fa": "برای وب‌اپ حساب و کارت بلو هنگام استفاده از وی‌پی‌ان خارجی، مسیر ایران ترجیح دارد. وزارت ارتباطات دسترسی بخش عمدهٔ خدمات بانکی را داخلی اعلام کرده است. منابع این ورودی سرویس‌های عمومی بانکداری زیر این دامنه را مشخص می‌کنند.",
       "references": [
         "https://app.blubank.com/",
-        "https://blubank.com/"
+        "https://blubank.com/",
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions"
       ],
       "last_verified": "2026-12-08"
     },
@@ -1176,10 +1182,11 @@
       "name": "Bank Melli Iran service subdomains",
       "name_fa": "زیردامنه‌های خدمات بانک ملی ایران",
       "category": "banking",
-      "necessity": "unknown",
-      "reason": "Covers Bank Melli's public website and Baam online banking hostname.",
-      "reason_fa": "وب‌سایت عمومی بانک ملی و میزبان اینترنت‌بانک بام را پوشش می‌دهد.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress for Bank Melli's Baam web app when using a foreign VPN. The communications ministry reported domestic-only access for much of the banking sector. The linked service documentation identifies the public banking functions below this domain.",
+      "reason_fa": "برای وب‌اپ بام بانک ملی هنگام استفاده از وی‌پی‌ان خارجی، مسیر ایران ترجیح دارد. وزارت ارتباطات دسترسی بخش عمدهٔ خدمات بانکی را داخلی اعلام کرده است. منابع این ورودی سرویس‌های عمومی بانکداری زیر این دامنه را مشخص می‌کنند.",
       "references": [
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions",
         "https://t.me/s/bankmelli_ir/7906",
         "https://www.bmi.ir/"
       ],
@@ -1192,10 +1199,11 @@
       "name": "Bank Pasargad service subdomains",
       "name_fa": "زیردامنه‌های خدمات بانک پاسارگاد",
       "category": "banking",
-      "necessity": "unknown",
-      "reason": "Covers the bank's public site and the hostnames used for internet banking.",
-      "reason_fa": "وب‌سایت عمومی بانک و میزبان‌های اینترنت‌بانک پاسارگاد را پوشش می‌دهد.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress for Bank Pasargad's internet banking when using a foreign VPN. The communications ministry reported domestic-only access for much of the banking sector. The linked service documentation identifies the public banking functions below this domain.",
+      "reason_fa": "برای اینترنت‌بانک پاسارگاد هنگام استفاده از وی‌پی‌ان خارجی، مسیر ایران ترجیح دارد. وزارت ارتباطات دسترسی بخش عمدهٔ خدمات بانکی را داخلی اعلام کرده است. منابع این ورودی سرویس‌های عمومی بانکداری زیر این دامنه را مشخص می‌کنند.",
       "references": [
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions",
         "https://ib.bpi.ir/",
         "https://vbank.bpi.ir/",
         "https://www.bpi.ir/"
@@ -1209,10 +1217,11 @@
       "name": "Digikala storefront and seller subdomains",
       "name_fa": "زیردامنه‌های فروشگاه و فروشندگان دیجی‌کالا",
       "category": "ecommerce",
-      "necessity": "unknown",
-      "reason": "Storefront and onboarding for Iranian marketplace sellers use separately documented public hostnames.",
-      "reason_fa": "فروشگاه و ثبت‌نام فروشندگان بازارگاه ایران از طریق میزبان‌های عمومی جداگانه ارائه می‌شود.",
+      "necessity": "recommended",
+      "reason": "The storefront and seller tools use this namespace. Monitoring recorded sustained failures for Digikala's public API from the German point despite accessible public web pages, so an Iranian route can help for affected API traffic.",
+      "reason_fa": "فروشگاه و ابزار فروشندگان از این دامنه استفاده می‌کنند. پایش عمومی با وجود دسترسی به صفحهٔ وب، خطای پایدار رابط عمومی دیجی‌کالا را از نقطهٔ آلمان نشان داده است. برای ترافیک رابط تحت‌تأثیر، مسیر ایران توصیه می‌شود.",
       "references": [
+        "https://covered.ir/en/services/digikala",
         "https://seller.digikala.com/",
         "https://www.digikala.com/"
       ],
@@ -1373,11 +1382,12 @@
       "name": "Smart Government service subdomains",
       "name_fa": "زیردامنه‌های پنجرهٔ ملی دولت هوشمند",
       "category": "government",
-      "necessity": "unknown",
-      "reason": "Covers the published e-participation site and official public documents dispatched through the government portal.",
-      "reason_fa": "سامانهٔ عمومی مشارکت الکترونیکی و میزبان اسناد عمومی معرفی‌شده در پنجرهٔ دولت را پوشش می‌دهد.",
+      "necessity": "recommended",
+      "reason": "This rule covers published public participation and government document hosts. The official e-government submission reports that some service links can be accessible only from within Iran, so an Iranian route is a useful fallback for affected subdomains.",
+      "reason_fa": "این قاعده سامانهٔ مشارکت و میزبان اسناد عمومی پنجرهٔ دولت را پوشش می‌دهد. گزارش رسمی دولت از محدودیت دسترسی به برخی پیوندهای خدمات خبر می‌دهد. برای زیردامنه‌هایی که از مسیر خارجی باز نمی‌شوند، مسیر ایران گزینهٔ مناسب‌تری است.",
       "references": [
-        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220"
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220#page=63"
       ],
       "last_verified": "2026-12-08"
     },
@@ -1437,11 +1447,12 @@
       "name": "Refah Bank digital banking subdomains",
       "name_fa": "زیردامنه‌های بانکداری دیجیتال بانک رفاه",
       "category": "banking",
-      "necessity": "unknown",
-      "reason": "The routing rule covers the published Refah internet banking and web-based mobile banking hostnames.",
-      "reason_fa": "میزبان‌های معرفی‌شده برای اینترنت‌بانک و موبایل‌بانک تحت وب بانک رفاه را پوشش می‌دهد.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress for Refah's internet and mobile banking when using a foreign VPN. The communications ministry reported domestic-only access for much of the banking sector. The linked service documentation identifies the public banking functions below this domain.",
+      "reason_fa": "برای اینترنت‌بانک و موبایل‌بانک تحت وب رفاه هنگام استفاده از وی‌پی‌ان خارجی، مسیر ایران ترجیح دارد. وزارت ارتباطات دسترسی بخش عمدهٔ خدمات بانکی را داخلی اعلام کرده است. منابع این ورودی سرویس‌های عمومی بانکداری زیر این دامنه را مشخص می‌کنند.",
       "references": [
         "https://armaneghtesadi.com/653202/",
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions",
         "https://www.tasnimnews.ir/fa/news/1405/06/03/3680032"
       ],
       "last_verified": "2026-12-08"
@@ -1453,11 +1464,12 @@
       "name": "Saman Bank service subdomains",
       "name_fa": "زیردامنه‌های خدمات بانک سامان",
       "category": "banking",
-      "necessity": "unknown",
-      "reason": "Covers Saman's public website and the separate NetBank login hostname.",
-      "reason_fa": "وب‌سایت عمومی بانک سامان و میزبان جداگانهٔ ورود به نت‌بانک را پوشش می‌دهد.",
+      "necessity": "recommended",
+      "reason": "Prefer Iranian egress for Saman NetBank when using a foreign VPN. The communications ministry reported domestic-only access for much of the banking sector. The linked service documentation identifies the public banking functions below this domain.",
+      "reason_fa": "برای نت‌بانک سامان هنگام استفاده از وی‌پی‌ان خارجی، مسیر ایران ترجیح دارد. وزارت ارتباطات دسترسی بخش عمدهٔ خدمات بانکی را داخلی اعلام کرده است. منابع این ورودی سرویس‌های عمومی بانکداری زیر این دامنه را مشخص می‌کنند.",
       "references": [
         "https://armaneghtesadi.com/515354/1399/04/22/",
+        "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions",
         "https://ib.sb24.ir/",
         "https://www.sb24.ir/"
       ],
@@ -1470,11 +1482,12 @@
       "name": "Shaparak payment gateways",
       "name_fa": "درگاه‌های پرداخت شاپرک",
       "category": "payment",
-      "necessity": "unknown",
-      "reason": "Merchant integration documentation identifies the shared Shaparak subdomain namespace for browser checkout. The egress requirement depends on the gateway and flow.",
-      "reason_fa": "راهنمای اتصال پذیرندگان، زیردامنه‌های مشترک شاپرک را برای پرداخت در مرورگر معرفی می‌کند. نیاز به خروجی ایران به درگاه و مرحلهٔ پرداخت بستگی دارد.",
+      "necessity": "required",
+      "reason": "Iranian egress is needed for the direct merchant gateway paths demonstrated in the published comparative tests. Mellat, Parsian, Sadad, and Pasargad answered from Iranian datacentres and timed out from the German test site. The evidence concerns server-to-server access and leaves browser checkout and untested subdomains unresolved.",
+      "reason_fa": "برای مسیرهای مستقیم پذیرندگان که در آزمون مقایسه‌ای بررسی شده‌اند، خروجی ایران لازم است. درگاه‌های ملت، پارسیان، سداد و پاسارگاد از دیتاسنترهای ایران پاسخ دادند و از مبدأ آزمایش در آلمان بی‌پاسخ ماندند. این شواهد مربوط به اتصال سرور به سرور است. وضعیت پرداخت در مرورگر و زیردامنه‌های آزمایش‌نشده جداگانه بررسی می‌شود.",
       "references": [
-        "https://nextpay.ir/docs/NextPay-WebService-Technical-Guid-V2.0.pdf#page=11"
+        "https://nextpay.ir/docs/NextPay-WebService-Technical-Guid-V2.0.pdf#page=11",
+        "https://www.mehranhost.cloud/blog/payment-gateway-foreign-host"
       ],
       "last_verified": "2026-12-08"
     },
@@ -1620,6 +1633,1043 @@
       "references": [
         "https://help.zibal.ir/",
         "https://zibal.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "171.22.24.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsPack public hosting",
+      "name_fa": "میزبانی عمومی پارس‌پک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS60631. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS60631 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://parspack.com/",
+        "https://rdap.db.ripe.net/ip/171.22.24.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60631"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "171.22.27.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsPack public hosting",
+      "name_fa": "میزبانی عمومی پارس‌پک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS60631. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS60631 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://parspack.com/",
+        "https://rdap.db.ripe.net/ip/171.22.27.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60631"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.106.200.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.106.200.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.106.201.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.106.201.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.206.92.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.206.92.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.220.224.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.220.224.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.220.227.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.220.227.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.223.160.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.223.160.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.226.116.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.226.116.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.228.236.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.228.236.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.228.237.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.228.237.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.228.238.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.228.238.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.231.180.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.231.180.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.239.104.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.239.104.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.239.105.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.239.105.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.239.106.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.239.106.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.73.226.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.73.226.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.97.116.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.97.116.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.100.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.100.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.104.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.104.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.108.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.108.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.112.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.112.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.116.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.116.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.120.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.120.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.124.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.124.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.126.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.126.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.127.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.127.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.121.96.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/188.121.96.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "195.28.10.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/195.28.10.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "195.28.168.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/195.28.168.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "195.28.169.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/195.28.169.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.152.176.0/21",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.152.176.0/21",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.152.184.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.152.184.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.152.185.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.152.185.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.152.186.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.152.186.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.152.188.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.152.188.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.1.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.1.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.12.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.12.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.16.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.16.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.17.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.17.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.18.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.18.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.19.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.19.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.2.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.2.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.20.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.20.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.24.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.24.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.28.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.28.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.4.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.4.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.32.8.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/37.32.8.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.149.76.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsPack public hosting",
+      "name_fa": "میزبانی عمومی پارس‌پک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS60631. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS60631 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.149.76.0%2F24&source=RIPE",
+        "https://parspack.com/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60631"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.149.77.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsPack public hosting",
+      "name_fa": "میزبانی عمومی پارس‌پک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS60631. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS60631 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.149.77.0%2F24&source=RIPE",
+        "https://parspack.com/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60631"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.149.78.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsPack public hosting",
+      "name_fa": "میزبانی عمومی پارس‌پک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS60631. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS60631 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.149.78.0%2F24&source=RIPE",
+        "https://parspack.com/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60631"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.82.136.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.82.136.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.82.138.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.82.138.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.253.24.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.253.24.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "80.249.115.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/80.249.115.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "89.42.44.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Netafraz public hosting",
+      "name_fa": "میزبانی عمومی نت‌افراز",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS212216. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS212216 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/89.42.44.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
+        "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "94.101.176.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/94.101.176.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "94.101.180.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/94.101.180.0/23",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "94.101.182.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/94.101.182.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "94.101.184.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/94.101.184.0/22",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "94.101.190.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ArvanCloud public hosting",
+      "name_fa": "میزبانی عمومی ابر آروان",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public provider prefix registered in Iran and announced by AS202468. For services reached over an Iranian ISP, direct routing can avoid sending shared hosting traffic through a foreign VPN. The rule covers the entire shared block.",
+      "reason_fa": "بازهٔ عمومی شرکت میزبانی در ایران ثبت و با AS202468 اعلان شده است. برای دسترسی از یک اپراتور ایرانی، خروج مستقیم می‌تواند ترافیک خدمات میزبانی را از دور زدن مسیر خارجی بی‌نیاز کند. قاعده کل بازهٔ اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/94.101.190.0/24",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
+        "https://www.arvancloud.ir/en/products/cloud-server"
       ],
       "last_verified": "2026-12-08"
     }

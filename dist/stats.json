@@ -1,10 +1,10 @@
 {
-  "total_entries": 100,
+  "total_entries": 161,
   "by_type": {
     "domain": 68,
     "wildcard": 32,
     "ipv4": 0,
-    "ipv4_cidr": 0,
+    "ipv4_cidr": 61,
     "ipv6": 0,
     "ipv6_cidr": 0
   },
@@ -23,7 +23,7 @@
     "telecommunications": 7,
     "isp": 4,
     "cdn": 0,
-    "hosting": 4,
+    "hosting": 65,
     "dns": 2,
     "media": 0,
     "streaming": 6,
@@ -34,8 +34,8 @@
     "other": 0
   },
   "by_necessity": {
-    "required": 0,
-    "recommended": 2,
-    "unknown": 98
+    "required": 1,
+    "recommended": 75,
+    "unknown": 85
   }
 }
