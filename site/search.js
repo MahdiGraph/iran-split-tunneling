@@ -120,7 +120,7 @@ async function activateSearch() {
         resultHead.hidden = shown === 0;
         empty.hidden = shown !== 0;
         const hasFilters = !wildcards.checked || Object.values(values).some(Boolean);
-        reset.hidden = !hasFilters;
+        reset.hidden = !hasFilters || shown === 0;
         emptyReset.hidden = !hasFilters;
         if (updateUrl) {
             for (const [name, value] of Object.entries(values)) {
