@@ -31,6 +31,7 @@
             </a>
             <nav aria-label="پیمایش اصلی">
                 <a href="#catalog">فهرست مقصدها</a>
+                <a href="#contribute">افزودن سایت</a>
                 <a href="#routing">راهنما</a>
                 <a href="$repo" class="github-link" lang="en">GitHub</a>
             </nav>
@@ -78,7 +79,7 @@
                         <span>جست‌وجو</span>
                         <span class="search-field">
                             <i aria-hidden="true"></i>
-                            <input type="search" name="q" dir="auto" placeholder="نام سرویس یا دامنه، مثلاً شاپرک" autocomplete="off">
+                            <input type="search" name="q" dir="auto" placeholder="نام سرویس، دامنه یا آی‌پی" autocomplete="off">
                         </span>
                     </label>
                     $category_filter
@@ -121,6 +122,29 @@
             <p class="notice" id="search-error" hidden>جست‌وجوی تعاملی در دسترس نیست. می‌توانید فهرست را در همین صفحه مرور کنید.</p>
             <p id="copy-status" class="sr-only" role="status"></p>
         </section>
+        <section id="contribute" class="contribute" aria-labelledby="contribute-title">
+            <h2 id="contribute-title">چطور سایت خودم را به فهرست اضافه کنم؟</h2>
+            <div class="contribute-options">
+                <div>
+                    <h3>ثبت درخواست در گیت‌هاب</h3>
+                    <ol>
+                        <li>دامنه یا آی‌پی عمومی سایت را در فهرست جست‌وجو کنید.</li>
+                        <li><a href="$repo/fork">مخزن را فورک کنید</a> و در نسخهٔ خودتان، یک ورودی به <bdi><code>data/entries.json</code></bdi> اضافه کنید. دامنه، نام سرویس، دسته، دلیل استفاده از مسیر ایران و یک منبع عمومی را وارد کنید.</li>
+                        <li>تغییر را ذخیره کنید و به مخزن اصلی <bdi>Pull Request</bdi> بفرستید.</li>
+                    </ol>
+                    <a href="$repo/blob/main/CONTRIBUTING.md">راهنمای فیلدها و معیارهای پذیرش</a>
+                </div>
+                <div>
+                    <h3>ارسال درخواست با ایمیل</h3>
+                    <p>اگر امکان ثبت <bdi>Pull Request</bdi> ندارید، درخواست را به <a dir="ltr" href="mailto:itsmetti@proton.me">itsmetti@proton.me</a> بفرستید. اگر آی‌پی عمومی سایت را می‌دانید، آن را هم بنویسید.</p>
+                    <figure class="email-example">
+                        <figcaption>نمونهٔ ایمیل</figcaption>
+                        <p>سلام، لطفاً سایت من را به مخزن <bdi>iran-split-tunneling</bdi> اضافه کنید.</p>
+                        <p><strong>آدرس سایت</strong> <bdi>example.com</bdi><br><strong>آی‌پی سایت</strong> <bdi>203.0.113.10</bdi></p>
+                    </figure>
+                </div>
+            </div>
+        </section>
         <section id="routing" class="routing" aria-labelledby="routing-title">
             <h2 id="routing-title">راهنمای اسپلیت تانل ایران</h2>
             <div class="faq">
@@ -137,7 +161,7 @@
             <span>Iran Split Tunneling</span>
             <nav aria-label="داده و مشارکت">
                 <a href="$repo/blob/main/data/entries.json">دادهٔ اصلی</a>
-                <a href="$repo/blob/main/CONTRIBUTING.md">مشارکت</a>
+                <a href="#contribute">مشارکت</a>
                 <a href="${prefix}sitemap.xml">نقشهٔ سایت</a>
                 <a href="$repo/blob/main/data/LICENSE"><bdi>CC BY 4.0</bdi></a>
             </nav>

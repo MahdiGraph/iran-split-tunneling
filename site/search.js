@@ -24,6 +24,37 @@ function normalized(text) {
         .trim();
 }
 
+function parseAddress(value) {
+    if (!value.includes(":")) {
+        if (!/^(?:0|[1-9][0-9]{0,2})(?:\.(?:0|[1-9][0-9]{0,2})){3}$/.test(value)) return null;
+        const octets = value.split(".").map(Number);
+        if (octets.some((octet) => octet > 255)) return null;
+        return { bits: 32, number: octets.reduce((number, octet) => (number << 8n) + BigInt(octet), 0n) };
+    }
+
+    if (!/^[0-9a-f:.]+$/.test(value)) return null;
+    let hostname;
+    try {
+        hostname = new URL("http://[" + value + "]/").hostname.slice(1, -1);
+    } catch {
+        return null;
+    }
+
+    const [head, tail] = hostname.split("::");
+    const left = head ? head.split(":") : [];
+    const right = tail ? tail.split(":") : [];
+    const parts = tail === undefined ? left : [...left, ...Array(8 - left.length - right.length).fill("0"), ...right];
+    return { bits: 128, number: parts.reduce((number, part) => (number << 16n) + BigInt("0x" + part), 0n) };
+}
+
+function indexedRange(entry) {
+    if (entry.type === "domain" || entry.type === "wildcard") return null;
+    const [value, prefix] = entry.value.split("/");
+    const address = parseAddress(value);
+    const shift = BigInt(address.bits - Number(prefix ?? address.bits));
+    return { bits: address.bits, shift, network: address.number >> shift };
+}
+
 function labelFor(field, value) {
     const options = form.elements.namedItem(field)?.options;
     return Array.from(options ?? []).find((option) => option.value === value)?.text ?? "";
@@ -38,6 +69,7 @@ async function activateSearch() {
     const index = entries.filter((entry) => !scope || entry.category === scope).map((entry) => ({
         entry,
         row: rows.get(entry.type + ":" + entry.value),
+        range: indexedRange(entry),
         text: normalized([
             entry.value, entry.name, entry.name_fa, entry.reason_fa,
             labelFor("category", entry.category),
@@ -64,14 +96,17 @@ async function activateSearch() {
         if (wildcardOption) wildcardOption.disabled = !wildcards.checked;
         if (!wildcards.checked && type.value === "wildcard") type.value = "";
         const values = Object.fromEntries(fields.map((name) => [name, form.elements.namedItem(name).value.trim()]));
-        const terms = normalized(values.q).split(/\s+/).filter(Boolean);
+        const terms = normalized(values.q).split(/\s+/).filter(Boolean)
+            .map((text) => ({ text, address: parseAddress(text) }));
         let shown = 0;
-        for (const { entry, row, text } of index) {
+        for (const { entry, row, text, range } of index) {
             const matches = (!values.category || values.category === entry.category)
                 && (!values.type || values.type === entry.type)
                 && (wildcards.checked || entry.type !== "wildcard")
                 && (!values.necessity || values.necessity === entry.necessity)
-                && terms.every((term) => text.includes(term));
+                && terms.every((term) => term.address
+                    ? range?.bits === term.address.bits && (term.address.number >> range.shift) === range.network
+                    : text.includes(term.text));
             row.hidden = !matches;
             if (matches) shown += 1;
         }
