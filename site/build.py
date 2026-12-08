@@ -92,7 +92,7 @@ PAGES = {
 HOME = (
     "لیست دامنه‌های ایرانی برای اسپلیت تانل",
     "جست‌وجو و دانلود لیست دامنه‌های ایرانی برای اسپلیت تانل، میکروتیک و VPN. دامنه‌های بانکی، درگاه‌های پرداخت و خدمات دولتی همراه با JSON و منابع عمومی.",
-    "دامنه‌های عمومی بانک‌ها، درگاه‌های پرداخت و سرویس‌های ایرانی را جست‌وجو کنید و برای هر مقصد مسیر خروجی ایران را انتخاب کنید.",
+    "دامنه، آی‌پی یا نام سرویس را جست‌وجو کنید و قواعد مسیریابی از خروجی ایران را ببینید.",
 )
 
 
@@ -121,22 +121,21 @@ def render_row(entry):
     )
     refs_markup = f'<ul class="entry-sources" aria-label="منابع عمومی">{refs}</ul>' if refs else ""
     return f"""
-        <details class="entry" data-entry="{kind}:{value}">
-            <summary>
-                <span class="entry-name">{name}<span class="entry-category">{group}</span></span>
-                <code dir="ltr">{value}</code>
-                <span class="badge {necessity}">{NECESSITY[necessity]}</span>
-                <span class="entry-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="entry-detail">
-                <div class="entry-detail-head">
-                    <span>{TYPES[kind]}</span>
-                    <button class="copy-link" type="button" data-copy="{value}" hidden>کپی قاعده</button>
+        <div class="entry" data-entry="{kind}:{value}">
+            <details>
+                <summary>
+                    <span class="entry-name">{name}<span class="entry-meta">{group}</span></span>
+                    <span class="entry-address"><code dir="ltr">{value}</code><span class="entry-meta">{TYPES[kind]}</span></span>
+                    <span class="badge {necessity}">{NECESSITY[necessity]}</span>
+                    <span class="entry-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="entry-detail">
+                    <p>{reason}</p>
+                    {refs_markup}
                 </div>
-                <p>{reason}</p>
-                {refs_markup}
-            </div>
-        </details>"""
+            </details>
+            <button class="copy-link catalog-button" type="button" data-copy="{value}" aria-label="کپی {value}" hidden>کپی</button>
+        </div>"""
 
 
 def category_links(prefix, category, entries):
@@ -218,7 +217,6 @@ def render_page(template, data, asset_version, category=None):
         robots=crawl,
         structured=structured,
         repo=REPO,
-        raw=RAW,
         current_category=category or "",
         all_link=(
             f'<a href="{prefix}" class="all-link">همهٔ مقصدها</a>'
@@ -256,7 +254,8 @@ def main():
     locations = "\n".join(f"  <url><loc>{escape(link)}</loc></url>" for link in links)
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
-    shutil.copyfile(dataset_path, OUTPUT / "iran.json")
+    for filename in ("iran.json", "domains.txt", "wildcards.txt", "ip-ranges.txt"):
+        shutil.copyfile(dataset_path.with_name(filename), OUTPUT / filename)
     (OUTPUT / "fonts").mkdir(exist_ok=True)
     for asset in ("site.css", "search.js", "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):
         shutil.copyfile(SOURCE / asset, OUTPUT / asset)

@@ -5,10 +5,13 @@ const controls = form.querySelector("fieldset");
 const count = document.querySelector("#result-count");
 const empty = document.querySelector("#empty-results");
 const reset = document.querySelector("#reset-filters");
+const emptyReset = document.querySelector("#empty-reset");
 const wildcards = form.elements.namedItem("wildcards");
 const wildcardOption = form.querySelector('[name="type"] option[value="wildcard"]');
 const copyStatus = document.querySelector("#copy-status");
 const results = document.querySelector(".results");
+const resultHead = results.querySelector(".result-head");
+const downloads = document.querySelector(".downloads");
 const fields = ["q", "category", "type", "necessity"].filter((name) => form.elements.namedItem(name));
 const formatNumber = new Intl.NumberFormat("fa-IR");
 
@@ -110,9 +113,15 @@ async function activateSearch() {
             row.hidden = !matches;
             if (matches) shown += 1;
         }
-        count.textContent = formatNumber.format(shown) + " نتیجه";
+        const shownCount = formatNumber.format(shown);
+        const totalCount = formatNumber.format(index.length);
+        const label = shown === index.length ? shownCount + " مقصد" : shownCount + " از " + totalCount + " مقصد";
+        if (count.textContent !== label) count.textContent = label;
+        resultHead.hidden = shown === 0;
         empty.hidden = shown !== 0;
-        reset.hidden = wildcards.checked && !Object.values(values).some(Boolean);
+        const hasFilters = !wildcards.checked || Object.values(values).some(Boolean);
+        reset.hidden = !hasFilters;
+        emptyReset.hidden = !hasFilters;
         if (updateUrl) {
             for (const [name, value] of Object.entries(values)) {
                 if (value) filterUrl.searchParams.set(name, value);
@@ -133,29 +142,56 @@ async function activateSearch() {
         render();
         updateTimer = window.setTimeout(() => render(true), 250);
     });
-    reset.addEventListener("click", () => {
+    function clearFilters() {
         window.clearTimeout(updateTimer);
         form.reset();
         render(true);
         form.elements.namedItem("q").focus();
-    });
+    }
+    reset.addEventListener("click", clearFilters);
+    emptyReset.addEventListener("click", clearFilters);
     render(true);
 }
 
-if (navigator.clipboard) {
+if (navigator.clipboard?.writeText) {
+    results.setAttribute("data-copy-ready", "");
     for (const button of results.querySelectorAll("[data-copy]")) button.hidden = false;
+    let copiedButton;
+    let copyTimer;
+    function clearCopyFeedback() {
+        if (!copiedButton) return;
+        copiedButton.textContent = "کپی";
+        copiedButton.removeAttribute("data-copied");
+    }
     results.addEventListener("click", async (event) => {
         const button = event.target.closest("[data-copy]");
         if (!button) return;
         try {
             await navigator.clipboard.writeText(button.dataset.copy);
+            window.clearTimeout(copyTimer);
+            clearCopyFeedback();
+            copiedButton = button;
             button.textContent = "کپی شد";
+            button.setAttribute("data-copied", "");
             copyStatus.textContent = "قاعده کپی شد.";
+            copyTimer = window.setTimeout(() => {
+                clearCopyFeedback();
+                copyStatus.textContent = "";
+            }, 1800);
         } catch {
             copyStatus.textContent = "کپی خودکار در این مرورگر در دسترس نیست.";
         }
     });
 }
+
+document.addEventListener("click", (event) => {
+    if (downloads.open && !downloads.contains(event.target)) downloads.open = false;
+});
+downloads.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !downloads.open) return;
+    downloads.open = false;
+    downloads.querySelector("summary").focus();
+});
 
 form.addEventListener("submit", (event) => event.preventDefault());
 activateSearch().catch(() => {

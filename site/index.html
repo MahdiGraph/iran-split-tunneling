@@ -41,8 +41,7 @@
                 <h1 id="heading">$heading</h1>
                 <p>$intro</p>
                 <div class="hero-actions">
-                    <a class="primary" href="#catalog">جست‌وجوی فهرست</a>
-                    <a class="secondary" href="${prefix}iran.json" download>دانلود <bdi>JSON</bdi></a>
+                    <a class="primary" href="#catalog-query">جست‌وجوی فهرست</a>
                 </div>
             </div>
             <aside class="overview" aria-label="آمار فهرست">
@@ -66,11 +65,15 @@
         <section id="catalog" class="catalog" aria-labelledby="catalog-title">
             <div class="catalog-heading">
                 <h2 id="catalog-title">فهرست مقصدها</h2>
-                <div class="downloads" aria-label="دانلود فهرست متنی">
-                    <a href="${raw}domains.txt">دامنه‌ها <bdi>TXT</bdi></a>
-                    <a href="${raw}wildcards.txt">زیردامنه‌ها <bdi>TXT</bdi></a>
-                    <a href="${raw}ip-ranges.txt">بازه‌های IP <bdi>TXT</bdi></a>
-                </div>
+                <details class="downloads">
+                    <summary>دانلود فایل‌ها</summary>
+                    <div class="download-panel">
+                        <a href="${prefix}iran.json" download>فهرست کامل <bdi>JSON</bdi></a>
+                        <a href="${prefix}domains.txt" download>دامنه‌ها <bdi>TXT</bdi></a>
+                        <a href="${prefix}wildcards.txt" download>وایلدکارت‌ها <bdi>TXT</bdi></a>
+                        <a href="${prefix}ip-ranges.txt" download>بازه‌های آی‌پی <bdi>TXT</bdi></a>
+                    </div>
+                </details>
             </div>
             <form class="filters" aria-label="جست‌وجو و فیلتر مقصدها">
                 <fieldset disabled>
@@ -79,7 +82,7 @@
                         <span>جست‌وجو</span>
                         <span class="search-field">
                             <i aria-hidden="true"></i>
-                            <input type="search" name="q" dir="auto" placeholder="نام سرویس، دامنه یا آی‌پی" autocomplete="off">
+                            <input id="catalog-query" type="search" name="q" dir="auto" placeholder="نام سرویس، دامنه یا آی‌پی" autocomplete="off">
                         </span>
                     </label>
                     $category_filter
@@ -101,10 +104,10 @@
                 <div class="results-bar">
                     <label class="wildcard-toggle">
                         <input type="checkbox" name="wildcards" checked disabled>
-                        نمایش wildcardها
+                        نمایش وایلدکارت‌ها
                     </label>
                     <div class="result-actions">
-                        <p id="result-count" role="status">$count نتیجه</p>
+                        <p id="result-count" role="status">$count مقصد</p>
                         <button type="button" id="reset-filters" hidden>پاک کردن فیلترها</button>
                     </div>
                 </div>
@@ -116,7 +119,14 @@
                     <span>ضرورت خروجی ایران</span>
                 </div>
                 $rows
-                <p class="empty" id="empty-results" $empty>مقصدی با این جست‌وجو و فیلترها پیدا نشد.</p>
+                <div class="empty" id="empty-results" $empty>
+                    <p><strong>مقصدی پیدا نشد</strong></p>
+                    <p>نام، دامنه یا آی‌پی دیگری را امتحان کنید یا فیلترها را پاک کنید.</p>
+                    <div class="empty-actions">
+                        <button class="catalog-button" id="empty-reset" type="button" hidden>پاک کردن فیلترها</button>
+                        <a href="#contribute">پیشنهاد افزودن سایت</a>
+                    </div>
+                </div>
             </div>
             <noscript><p class="notice">برای جست‌وجوی تعاملی جاوااسکریپت را فعال کنید. فهرست و پیوندهای دانلود در دسترس‌اند.</p></noscript>
             <p class="notice" id="search-error" hidden>جست‌وجوی تعاملی در دسترس نیست. می‌توانید فهرست را در همین صفحه مرور کنید.</p>
