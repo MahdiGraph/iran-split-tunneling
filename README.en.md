@@ -1,6 +1,6 @@
 # Iran Split Tunneling
 
-[فارسی](README.md) · [Dataset statistics](dist/stats.json) · [Contribute](CONTRIBUTING.md)
+[Search the Persian catalog](https://mahdigraph.github.io/iran-split-tunneling/) · [فارسی](README.md) · [Dataset statistics](dist/stats.json) · [Contribute](CONTRIBUTING.md)
 
 A curated list of Iranian service domains, wildcard rules, IP addresses, and CIDRs for **routing selected public services through Iranian egress**. The dataset is vendor-neutral and can be used to build routing policies for VPN clients, MikroTik RouterOS, and other routers.
 

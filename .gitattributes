@@ -1,3 +1,4 @@
 * text=auto eol=lf
-# Preserve the whitespace in the upstream license verbatim.
+# Preserve the whitespace in upstream licenses verbatim.
 vendor/publicsuffix/LICENSE whitespace=-blank-at-eol
+site/fonts/OFL.txt whitespace=-blank-at-eol

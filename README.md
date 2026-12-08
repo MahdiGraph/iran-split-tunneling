@@ -2,7 +2,7 @@
 
 # اسپلیت تانل ایران | Iran Split Tunneling
 
-[English](README.en.md) · [آمار مجموعه‌داده](dist/stats.json) · [راهنمای مشارکت](CONTRIBUTING.md)
+**[جست‌وجو در لیست دامنه‌های ایرانی](https://mahdigraph.github.io/iran-split-tunneling/)** · [English](README.en.md) · [آمار مجموعه‌داده](dist/stats.json) · [راهنمای مشارکت](CONTRIBUTING.md)
 
 فهرست گزینش‌شدهٔ دامنه‌ها، زیردامنه‌ها، آدرس‌های IP و بازه‌های CIDR برای **مسیریابی سرویس‌های عمومی از مسیر خروجی ایران**. داده‌ها مستقل از ابزار مسیریابی‌اند و برای استفاده در برنامه‌های VPN، میکروتیک و سایر روترها منتشر می‌شوند.
 

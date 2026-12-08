@@ -117,6 +117,12 @@ current. Pushes to `main` and manual runs require committed outputs to match
 the source. Changes that update `dist/` in a pull request must pass the same
 strict check.
 
+## Persian website / وب‌سایت فارسی
+
+After `python3 build.py`, run `python3 site/build.py` to render the catalog and sitemap from `dist/iran.json`. Preview with `python3 -m http.server --directory _site`. The verified `main` workflow publishes the generated site to [GitHub Pages](https://mahdigraph.github.io/iran-split-tunneling/).
+
+The locally served [Vazirmatn](https://github.com/rastikerdar/vazirmatn/tree/v33.003) font uses the [SIL Open Font License](site/fonts/OFL.txt).
+
 Data contributions use [CC BY 4.0](data/LICENSE). Code and documentation
 contributions use [MIT](LICENSE). The vendored public suffix rules retain their
 [upstream license](vendor/publicsuffix/LICENSE).

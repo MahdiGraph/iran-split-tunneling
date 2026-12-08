@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d2820">
+    <meta name="description" content="$description">
+    <meta name="robots" content="$robots">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:site_name" content="Iran Split Tunneling">
+    <meta property="og:title" content="$title">
+    <meta property="og:description" content="$description">
+    <meta property="og:url" content="$canonical">
+    <title>$title | Iran Split Tunneling</title>
+    <link rel="canonical" href="$canonical">
+    <link rel="alternate" type="application/json" href="${prefix}iran.json" title="دادهٔ مسیریابی ایران">
+    <link rel="sitemap" type="application/xml" href="${prefix}sitemap.xml">
+    <link rel="stylesheet" href="${prefix}site.css">
+    <script defer src="${prefix}search.js"></script>
+    $structured
+</head>
+<body data-category="$current_category" data-dataset="${prefix}iran.json">
+    <a class="skip-link" href="#catalog">رفتن به فهرست</a>
+    <div class="masthead">
+        <header class="shell site-header">
+            <a href="$prefix" class="brand">
+                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span>اسپلیت تانل ایران</span>
+            </a>
+            <nav aria-label="پیمایش اصلی">
+                <a href="#catalog">فهرست مقصدها</a>
+                <a href="#routing">راهنما</a>
+                <a href="$repo" class="github-link" lang="en">GitHub</a>
+            </nav>
+        </header>
+        <section class="shell hero" aria-labelledby="heading">
+            <div class="hero-copy">
+                <h1 id="heading">$heading</h1>
+                <p>$intro</p>
+                <div class="hero-actions">
+                    <a class="primary" href="#catalog">جست‌وجوی فهرست</a>
+                    <a class="secondary" href="${prefix}iran.json" download>دانلود <bdi>JSON</bdi></a>
+                </div>
+            </div>
+            <aside class="overview" aria-label="آمار فهرست">
+                <div class="overview-top">
+                    <span>قواعد مسیریابی عمومی</span>
+                    <strong>$count</strong>
+                </div>
+                <dl>
+                    <div><dt>دامنهٔ دقیق</dt><dd>$exact</dd></div>
+                    <div><dt>قاعدهٔ زیردامنه</dt><dd>$wild</dd></div>
+                    <div><dt>آدرس یا بازهٔ IP</dt><dd>$addresses</dd></div>
+                </dl>
+            </aside>
+        </section>
+    </div>
+    <main class="shell">
+        <nav class="categories" aria-label="مرور دسته‌های اصلی">
+            $all_link
+            $category_links
+        </nav>
+        <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+            <div class="catalog-heading">
+                <h2 id="catalog-title">فهرست مقصدها</h2>
+                <div class="downloads" aria-label="دانلود فهرست متنی">
+                    <a href="${raw}domains.txt">دامنه‌ها <bdi>TXT</bdi></a>
+                    <a href="${raw}wildcards.txt">زیردامنه‌ها <bdi>TXT</bdi></a>
+                </div>
+            </div>
+            <form class="filters" aria-label="جست‌وجو و فیلتر مقصدها">
+                <fieldset disabled>
+                    <legend class="sr-only">جست‌وجو و فیلتر</legend>
+                    <label class="search">
+                        <span>جست‌وجو</span>
+                        <span class="search-field">
+                            <i aria-hidden="true"></i>
+                            <input type="search" name="q" dir="auto" placeholder="نام سرویس یا دامنه، مثلاً شاپرک" autocomplete="off">
+                        </span>
+                    </label>
+                    $category_filter
+                    <label class="filter">
+                        نوع قاعده
+                        <select name="type">
+                            <option value="">همهٔ انواع</option>
+                            $type_options
+                        </select>
+                    </label>
+                    <label class="filter">
+                        وضعیت
+                        <select name="necessity">
+                            <option value="">همهٔ وضعیت‌ها</option>
+                            $necessity_options
+                        </select>
+                    </label>
+                </fieldset>
+            </form>
+            <div class="results-bar">
+                <p id="result-count" role="status">$count نتیجه</p>
+                <button type="button" id="reset-filters" hidden>پاک کردن فیلترها</button>
+            </div>
+            <div class="results">
+                <div class="result-head" aria-hidden="true">
+                    <span>سرویس</span>
+                    <span>دامنه یا آدرس</span>
+                    <span>ضرورت خروجی ایران</span>
+                </div>
+                $rows
+                <p class="empty" id="empty-results" $empty>مقصدی با این جست‌وجو و فیلترها پیدا نشد.</p>
+            </div>
+            <noscript><p class="notice">برای جست‌وجوی تعاملی جاوااسکریپت را فعال کنید. فهرست و پیوندهای دانلود در دسترس‌اند.</p></noscript>
+            <p class="notice" id="search-error" hidden>جست‌وجوی تعاملی در دسترس نیست. می‌توانید فهرست را در همین صفحه مرور کنید.</p>
+            <p id="copy-status" class="sr-only" role="status"></p>
+        </section>
+        <section id="routing" class="routing" aria-labelledby="routing-title">
+            <h2 id="routing-title">راهنمای اسپلیت تانل ایران</h2>
+            <div class="faq">
+                <details><summary>اسپلیت تانل چیست؟</summary><p>اسپلیت تانلینگ یعنی ترافیک مقصدهای مشخص را از مسیری جداگانه بفرستید. برای دسترسی به سایت‌های ایرانی با VPN، آن مسیر می‌تواند اتصال مستقیم به اپراتور ایرانی یا تونلی با نقطهٔ خروج در ایران باشد.</p></details>
+                <details><summary>فرق دامنهٔ دقیق با wildcard چیست؟</summary><p>دامنهٔ دقیق فقط همان نام را پوشش می‌دهد. قاعدهٔ <bdi><code>*.example.com</code></bdi> برای زیردامنه‌هاست و برای خود <bdi><code>example.com</code></bdi> قاعدهٔ جداگانه لازم است.</p></details>
+                <details><summary>وضعیت ضرورت خروجی ایران چه معنی دارد؟</summary><p>«ضروری» یعنی شواهد کافی برای نیاز یک قابلیت به خروجی ایران وجود دارد. «توصیه‌شده» یعنی مسیر ایران می‌تواند مزیتی مشخص، مانند تعرفهٔ ترافیک داخلی، داشته باشد. «نامشخص» یعنی اثر مسیر ایران تأیید نشده است.</p></details>
+                <details><summary>این فهرست چه فرقی با لیست رنج آی‌پی ایران دارد؟</summary><p>فهرست‌های GeoIP محدودهٔ جغرافیایی آدرس‌ها را نشان می‌دهند. این مجموعه مقصدهای عمومی را با توجه به کاربرد سرویس انتخاب می‌کند و دامنهٔ دقیق، wildcard، آدرس IP و CIDR را جدا نگه می‌دارد.</p></details>
+                <details><summary>چطور در میکروتیک و WireGuard استفاده کنم؟</summary><p>قواعد را با توجه به نوع مقصد به سیاست مسیریابی روتر یا سیستم‌عامل منتقل کنید. آدرس‌لیست میکروتیک با IP تطبیق می‌دهد و wildcard به تطبیق جداگانه نیاز دارد. در WireGuard، <bdi><code>AllowedIPs</code></bdi> مقصدهای ارسالی به همتای تونل را تعیین می‌کند. <a href="$repo#readme">راهنمای مخزن</a></p></details>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="shell">
+            <span>Iran Split Tunneling</span>
+            <nav aria-label="داده و مشارکت">
+                <a href="$repo/blob/main/data/entries.json">دادهٔ اصلی</a>
+                <a href="$repo/blob/main/CONTRIBUTING.md">مشارکت</a>
+                <a href="${prefix}sitemap.xml">نقشهٔ سایت</a>
+                <a href="$repo/blob/main/data/LICENSE"><bdi>CC BY 4.0</bdi></a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
