@@ -148,34 +148,52 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
 .site-header nav a { color: #d6e9de; text-decoration: none; font-size: .9rem; padding-block: .55rem; white-space: nowrap; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--bright); }
 .site-header nav a[aria-current="page"] { text-decoration: underline; }
-.theme-control {
-    display: inline-flex;
-    align-items: center;
-    gap: .25rem;
-    padding-inline-start: .45rem;
+.theme-switch {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 2.75rem;
+    cursor: pointer;
+}
+.theme-switch input {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    margin: 0;
+    opacity: 0;
+}
+.theme-track {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    place-items: center;
+    inline-size: 3.55rem;
+    block-size: 1.85rem;
     border: 1px solid #7bb597;
-    border-radius: .45rem;
+    border-radius: 999px;
     background: #17392c;
+    color: #bee2cd;
+    font: 1.02rem/1 system-ui, sans-serif;
 }
-.theme-icon {
-    inline-size: .8rem;
-    block-size: .8rem;
-    flex: none;
-    border: 1px solid currentColor;
+.theme-track::before {
+    position: absolute;
+    inset-inline-start: .2rem;
+    inset-block-start: 50%;
+    inline-size: 1.35rem;
+    block-size: 1.35rem;
     border-radius: 50%;
-    color: #a4e5be;
-    background: linear-gradient(90deg, currentColor 50%, transparent 50%);
+    background: var(--bright);
+    transform: translateY(-50%);
+    content: "";
 }
-.theme-control select {
-    color-scheme: dark;
-    min-height: 2.25rem;
-    padding: .22rem .45rem;
-    border: 0;
-    color: #edf9f1;
-    background: transparent;
-    font-size: .83rem;
-    font-weight: 650;
-}
+.theme-track span { position: relative; }
+.theme-switch input:checked + .theme-track::before { transform: translate(-1.7rem, -50%); }
+.theme-switch input:not(:checked) + .theme-track .theme-day,
+.theme-switch input:checked + .theme-track .theme-night { color: #0d2c21; }
+.theme-switch input:focus-visible + .theme-track { outline: 3px solid #61aefd; outline-offset: 3px; }
+.theme-switch:hover .theme-track { border-color: var(--bright); }
 
 .hero {
     padding-block: clamp(1.7rem, 3.6vw, 3.1rem);
@@ -677,7 +695,6 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     body:not(.guide-page) .site-header .nav-catalog,
     .guide-page .site-header .nav-guide,
     .guide-page .site-header .nav-contribute { display: none; }
-    .theme-control select { font-size: .75rem; padding-inline: .3rem; }
     .brand { font-size: .91rem; }
     .hero { grid-template-columns: 1fr; padding-block: 1.15rem .95rem; gap: .8rem; }
     .hero h1 { font-size: clamp(1.8rem, 7.8vw, 2.5rem); }
@@ -732,4 +749,5 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
 
 @media (prefers-reduced-motion: no-preference) {
     .hero-actions a, .categories a, .entry { transition: background-color .14s ease; }
+    .theme-track::before { transition: transform .16s ease; }
 }

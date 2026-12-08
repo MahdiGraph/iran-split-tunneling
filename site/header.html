@@ -7,14 +7,12 @@
                 <a class="nav-catalog" href="$catalog_link">فهرست</a>
                 <a class="nav-contribute" href="$contribute_link">افزودن سایت</a>
                 <a class="nav-guide" href="$guide_link"$guide_current>راهنما</a>
-                <label class="theme-control" hidden>
-                    <span class="sr-only">حالت نمایش</span>
-                    <span class="theme-icon" aria-hidden="true"></span>
-                    <select data-theme-control>
-                        <option value="system">سیستم</option>
-                        <option value="light">روشن</option>
-                        <option value="dark">تیره</option>
-                    </select>
+                <label class="theme-switch" hidden>
+                    <input type="checkbox" role="switch" aria-label="حالت تیره" data-theme-control>
+                    <span class="theme-track" aria-hidden="true">
+                        <span class="theme-day">&#9728;&#65038;</span>
+                        <span class="theme-night">☾</span>
+                    </span>
                 </label>
             </nav>
         </header>
