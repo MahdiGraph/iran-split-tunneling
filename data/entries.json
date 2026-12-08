@@ -32,6 +32,21 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "arvancloud.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "ArvanCloud Iran website",
+      "name_fa": "وب‌سایت ایران آروان‌کلاد",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Iranian public website for the provider's cloud and content delivery services.",
+      "reason_fa": "وب‌سایت عمومی ایرانی ارائه‌دهندهٔ خدمات ابری و توزیع محتوا.",
+      "references": [
+        "https://www.arvancloud.ir/en/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "asiatech.ir",
       "type": "domain",
       "match": "exact",
@@ -141,6 +156,21 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "blubank.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "blu",
+      "name_fa": "بلوبانک",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for the Iranian digital bank and its account and card services.",
+      "reason_fa": "درگاه عمومی بانک دیجیتال ایرانی و خدمات حساب و کارت آن.",
+      "references": [
+        "https://blubank.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "bmi.ir",
       "type": "domain",
       "match": "exact",
@@ -233,6 +263,21 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "emalls.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Emalls",
+      "name_fa": "ایمالز",
+      "category": "marketplace",
+      "necessity": "unknown",
+      "reason": "Public product search and price comparison for Iranian retailers.",
+      "reason_fa": "موتور جست‌وجوی عمومی کالا و مقایسهٔ قیمت فروشگاه‌های ایران.",
+      "references": [
+        "https://emalls.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "enamad.ir",
       "type": "domain",
       "match": "exact",
@@ -296,6 +341,38 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "filimo.school",
+      "type": "domain",
+      "match": "exact",
+      "name": "Filimo School",
+      "name_fa": "فیلیمو مدرسه",
+      "category": "education",
+      "necessity": "unknown",
+      "reason": "Public learning platform for Iranian school courses and exam preparation.",
+      "reason_fa": "سکوی عمومی آموزش درس‌های مدارس ایران و آمادگی برای آزمون.",
+      "references": [
+        "https://blog.filimo.school/",
+        "https://filimo.school/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "idpay.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "IDPay",
+      "name_fa": "آیدی‌پی",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Public portal for Iranian payment links and merchant checkout.",
+      "reason_fa": "درگاه عمومی پیوند پرداخت و تسویهٔ خرید برای پذیرندگان ایرانی.",
+      "references": [
+        "https://github.com/idpay",
+        "https://idpay.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "irancell.ir",
       "type": "domain",
       "match": "exact",
@@ -307,6 +384,54 @@
       "reason_fa": "درگاه عمومی اپراتور تلفن همراه برای بسته‌ها، پشتیبانی و خدمات مشترکان ایران.",
       "references": [
         "https://irancell.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "irannsr.org",
+      "type": "domain",
+      "match": "exact",
+      "name": "Iranian ICT Guild",
+      "name_fa": "سازمان نظام صنفی رایانه‌ای کشور",
+      "category": "public-services",
+      "necessity": "unknown",
+      "reason": "Public channel for registration and services for Iranian ICT businesses.",
+      "reason_fa": "درگاه عمومی ثبت‌نام و دریافت خدمات صنفی کسب‌وکارهای فناوری اطلاعات ایران.",
+      "references": [
+        "https://ir.linkedin.com/company/iranian-ict-guild-nasr",
+        "https://irannsr.org/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "iranserver.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "IranServer",
+      "name_fa": "ایران‌سرور",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for a domestic hosting and domain registration provider.",
+      "reason_fa": "وب‌سایت عمومی ارائه‌دهندهٔ خدمات میزبانی و ثبت دامنه در ایران.",
+      "references": [
+        "https://docs.iranserver.com/wp-content/uploads/2022/07/Multi_Registrar_Documentation.pdf",
+        "https://www.iranserver.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "ito.gov.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Information Technology Organization of Iran",
+      "name_fa": "سازمان فناوری اطلاعات ایران",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public information and services from the organization implementing Iran's smart government portal.",
+      "reason_fa": "اطلاعات و خدمات عمومی سازمان مجری پنجرهٔ ملی خدمات دولت هوشمند ایران.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://ito.gov.ir/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -323,6 +448,22 @@
       "references": [
         "https://t.me/s/karafarin_bank",
         "https://www.karafarinbank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "limoo.host",
+      "type": "domain",
+      "match": "exact",
+      "name": "Limoo Host",
+      "name_fa": "لیموهاست",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for the provider's Iranian hosting, service status, and support.",
+      "reason_fa": "وب‌سایت عمومی برای خدمات میزبانی ایران، وضعیت سرویس و پشتیبانی لیموهاست.",
+      "references": [
+        "https://limoo.host/",
+        "https://limoo.host/faq/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -373,6 +514,22 @@
       "last_verified": null
     },
     {
+      "value": "mrud.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Ministry of Roads and Urban Development",
+      "name_fa": "وزارت راه و شهرسازی",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public ministry portal for Iranian housing and road services.",
+      "reason_fa": "درگاه عمومی وزارتخانه برای خدمات مسکن و راه در ایران.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://www.mrud.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "my.gov.ir",
       "type": "domain",
       "match": "exact",
@@ -385,6 +542,22 @@
       "references": [
         "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
         "https://my.gov.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "mydigipay.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Digipay consumer services",
+      "name_fa": "خدمات مشتریان دیجی‌پی",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Service website linked by Digipay for credit, installment shopping, and payments in Iran.",
+      "reason_fa": "وب‌سایت خدمات اعتبار، خرید اقساطی و پرداخت در ایران که دیجی‌پی معرفی کرده است.",
+      "references": [
+        "https://www.digipay.ir/",
+        "https://www.mydigipay.com/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -420,6 +593,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "nic.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "IRNIC",
+      "name_fa": "ایرنیک",
+      "category": "dns",
+      "necessity": "unknown",
+      "reason": "Public registration and account portal for the .ir domain registry identified by IANA.",
+      "reason_fa": "درگاه عمومی ثبت دامنه و حساب کاربران ایرنیک، مرجع دامنهٔ ‎.ir معرفی‌شده در آیانا.",
+      "references": [
+        "https://www.iana.org/domains/root/db/ir.html",
+        "https://www.nic.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "nobitex.ir",
       "type": "domain",
       "match": "exact",
@@ -431,6 +620,21 @@
       "reason_fa": "درگاه عمومی یک صرافی ایرانی دارایی دیجیتال. نیاز مسیریابی تأیید نشده است.",
       "references": [
         "https://nobitex.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "parspack.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "ParsPack",
+      "name_fa": "پارس‌پک",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public storefront and documentation for the provider's Iranian cloud and hosting services.",
+      "reason_fa": "فروشگاه و مستندات عمومی خدمات ابری و میزبانی پارس‌پک در ایران.",
+      "references": [
+        "https://parspack.com/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -483,6 +687,38 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "ramzinex.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Ramzinex",
+      "name_fa": "رمزینکس",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Public entry point for the Iranian digital-asset exchange referenced in its integration guide.",
+      "reason_fa": "درگاه عمومی صرافی ایرانی دارایی دیجیتال که در راهنمای اتصال آن معرفی شده است.",
+      "references": [
+        "https://github.com/ramzinex/php-sdk",
+        "https://ramzinex.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "refah-bank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Refah Bank",
+      "name_fa": "بانک رفاه کارگران",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public website and customer service directory for Refah Bank in Iran.",
+      "reason_fa": "وب‌سایت عمومی بانک رفاه کارگران و فهرست خدمات مشتریان در ایران.",
+      "references": [
+        "https://www.refah-bank.ir/",
+        "https://www.tasnimnews.ir/fa/news/1405/06/03/3680032"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "rightel.ir",
       "type": "domain",
       "match": "exact",
@@ -513,6 +749,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "samandehi.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Digital Media Registration Portal",
+      "name_fa": "سامانهٔ ساماندهی رسانه‌های دیجیتال",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public registration and lookup service for Iranian digital media and websites.",
+      "reason_fa": "درگاه عمومی ثبت و استعلام رسانه‌ها و وب‌سایت‌های ایرانی.",
+      "references": [
+        "https://samandehi.ir/",
+        "https://www.mobinhost.com/mag/how-to-get-samandehi-license-for-website/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "sb24.ir",
       "type": "domain",
       "match": "exact",
@@ -524,6 +776,22 @@
       "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
       "references": [
         "https://www.sb24.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "sep.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Saman Electronic Payment",
+      "name_fa": "پرداخت الکترونیک سامان کیش (سپ)",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Public information and customer entry point for the Iranian payment service provider.",
+      "reason_fa": "وب‌سایت عمومی اطلاعات و خدمات مشتریان شبکهٔ پرداخت الکترونیک سامان کیش.",
+      "references": [
+        "https://irangaah.ir/websites/sep.ir",
+        "https://www.sep.ir/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -572,6 +840,21 @@
       "references": [
         "https://shatel.ir/",
         "https://t.me/s/shatel/4189"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "shatelmobile.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Shatel Mobile",
+      "name_fa": "شاتل موبایل",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "Public site for Iranian mobile plans, activation information, and customer support.",
+      "reason_fa": "وب‌سایت عمومی بسته‌های موبایل، فعال‌سازی و پشتیبانی مشترکان در ایران.",
+      "references": [
+        "https://shatelmobile.ir/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -652,6 +935,21 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "technolife.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Technolife",
+      "name_fa": "تکنولایف",
+      "category": "ecommerce",
+      "necessity": "unknown",
+      "reason": "Public online store for consumer electronics delivered in Iran.",
+      "reason_fa": "فروشگاه اینترنتی عمومی کالاهای دیجیتال با تحویل در ایران.",
+      "references": [
+        "https://www.technolife.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "tejaratbank.ir",
       "type": "domain",
       "match": "exact",
@@ -668,6 +966,21 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "tipaxco.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Tipax",
+      "name_fa": "تیپاکس",
+      "category": "delivery",
+      "necessity": "unknown",
+      "reason": "Public courier website for domestic Iranian shipping and parcel tracking.",
+      "reason_fa": "وب‌سایت عمومی ارسال و رهگیری مرسوله در ایران.",
+      "references": [
+        "https://tipaxco.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "torob.com",
       "type": "domain",
       "match": "exact",
@@ -679,6 +992,22 @@
       "reason_fa": "خدمت عمومی مقایسهٔ کالا و قیمت فروشگاه‌های ایرانی.",
       "references": [
         "https://torob.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "trustseal.enamad.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "eNAMAD trust seal verification",
+      "name_fa": "استعلام نماد اعتماد الکترونیکی",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public page for checking a merchant's Iranian electronic trust seal from a shop's badge.",
+      "reason_fa": "صفحهٔ عمومی استعلام نماد اعتماد الکترونیکی با کلیک روی نشان یک فروشگاه.",
+      "references": [
+        "https://trustseal.enamad.ir/",
+        "https://www.tasnimnews.ir/fa/news/1402/02/04/2884327"
       ],
       "last_verified": "2026-12-08"
     },
@@ -728,6 +1057,364 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "*.aparat.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Aparat video service subdomains",
+      "name_fa": "زیردامنه‌های سرویس ویدئوی آپارات",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Covers the public video site and support material that documents playback on different devices.",
+      "reason_fa": "وب‌سایت عمومی ویدئو و راهنمای رسمی پخش در دستگاه‌های مختلف را پوشش می‌دهد.",
+      "references": [
+        "https://support.aparat.com/kb/articles/pdf/article-27#page=1",
+        "https://www.aparat.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.bankmellat.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Bank Mellat service subdomains",
+      "name_fa": "زیردامنه‌های خدمات بانک ملت",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Covers the public bank site and its separate retail internet banking service.",
+      "reason_fa": "وب‌سایت عمومی بانک ملت و سرویس جداگانهٔ اینترنت‌بانک مشتریان را پوشش می‌دهد.",
+      "references": [
+        "https://ebanking.bankmellat.ir/",
+        "https://t.me/s/mellatbankiran/533",
+        "https://www.bankmellat.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.bitpin.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Bitpin exchange subdomains",
+      "name_fa": "زیردامنه‌های صرافی بیت‌پین",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "The official SDK lists separate hosts for API documentation, REST requests, and WebSocket access.",
+      "reason_fa": "کیت رسمی توسعه، میزبان‌های جداگانه‌ای برای مستندات، درخواست‌های REST و دسترسی WebSocket معرفی می‌کند.",
+      "references": [
+        "https://github.com/bitpin-dev/bitpin-sdk/blob/main/spec/bitpin.yaml"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.blubank.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "blu account and card services",
+      "name_fa": "خدمات حساب و کارت بلو",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "The bank links to its public web app on a subdomain for account and card functions, including shipment tracking.",
+      "reason_fa": "بانک برای خدمات حساب، کارت و رهگیری تحویل کارت به وب‌اپ عمومی خود در یک زیردامنه پیوند می‌دهد.",
+      "references": [
+        "https://app.blubank.com/",
+        "https://blubank.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.bmi.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Bank Melli Iran service subdomains",
+      "name_fa": "زیردامنه‌های خدمات بانک ملی ایران",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Covers Bank Melli's public website and Baam online banking hostname.",
+      "reason_fa": "وب‌سایت عمومی بانک ملی و میزبان اینترنت‌بانک بام را پوشش می‌دهد.",
+      "references": [
+        "https://t.me/s/bankmelli_ir/7906",
+        "https://www.bmi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.bpi.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Bank Pasargad service subdomains",
+      "name_fa": "زیردامنه‌های خدمات بانک پاسارگاد",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Covers the bank's public site and the hostnames used for internet banking.",
+      "reason_fa": "وب‌سایت عمومی بانک و میزبان‌های اینترنت‌بانک پاسارگاد را پوشش می‌دهد.",
+      "references": [
+        "https://ib.bpi.ir/",
+        "https://vbank.bpi.ir/",
+        "https://www.bpi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.digikala.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Digikala storefront and seller subdomains",
+      "name_fa": "زیردامنه‌های فروشگاه و فروشندگان دیجی‌کالا",
+      "category": "ecommerce",
+      "necessity": "unknown",
+      "reason": "Storefront and onboarding for Iranian marketplace sellers use separately documented public hostnames.",
+      "reason_fa": "فروشگاه و ثبت‌نام فروشندگان بازارگاه ایران از طریق میزبان‌های عمومی جداگانه ارائه می‌شود.",
+      "references": [
+        "https://seller.digikala.com/",
+        "https://www.digikala.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.divar.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Divar marketplace subdomains",
+      "name_fa": "زیردامنه‌های بازارگاه دیوار",
+      "category": "marketplace",
+      "necessity": "unknown",
+      "reason": "The operator publishes separate hostname-based integrations for listing and account workflows.",
+      "reason_fa": "ارائه‌دهنده برای فرایندهای آگهی و حساب کاربری، راهکارهای عمومی اتصال با میزبان جداگانه منتشر کرده است.",
+      "references": [
+        "https://divar-ir.github.io/kenar-docs/divar/post/",
+        "https://divar.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.enamad.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "eNAMAD trust services",
+      "name_fa": "زیردامنه‌های خدمات اینماد",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Covers the trust badge verification hostname and the public eNAMAD service under this domain.",
+      "reason_fa": "میزبان استعلام نشان اعتماد و وب‌سایت عمومی اینماد را در همین دامنه پوشش می‌دهد.",
+      "references": [
+        "https://trustseal.enamad.ir/",
+        "https://www.enamad.ir/",
+        "https://www.tasnimnews.ir/fa/news/1402/02/04/2884327"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.filimo.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Filimo service subdomains",
+      "name_fa": "زیردامنه‌های سرویس فیلیمو",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Covers the public playback website and its companion support service. An eligible Iranian ISP route may preserve domestic traffic pricing on playback.",
+      "reason_fa": "وب‌سایت پخش و راهنمای عمومی فیلیمو را پوشش می‌دهد. مسیر اپراتور ایرانی واجد شرایط می‌تواند تعرفهٔ داخلی پخش را حفظ کند.",
+      "references": [
+        "https://support.filimo.com/fa/kb/articles/pdf/ba-khryd-ashtrak-fylymo-msrf-ayntrnt-bh-chh-sort-ast#page=1",
+        "https://www.filimo.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.filimo.school",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Filimo School service subdomains",
+      "name_fa": "زیردامنه‌های آموزشی فیلیمو مدرسه",
+      "category": "education",
+      "necessity": "unknown",
+      "reason": "The platform publishes class-specific learning resources and exam material on a dedicated public subdomain.",
+      "reason_fa": "سکو منابع آموزشی و نمونه‌سؤال هر پایه را در یک زیردامنهٔ عمومی اختصاصی ارائه می‌کند.",
+      "references": [
+        "https://blog.filimo.school/",
+        "https://filimo.school/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.idpay.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "IDPay gateway subdomains",
+      "name_fa": "زیردامنه‌های درگاه آیدی‌پی",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "The operator identifies a public API on a separate hostname for creating or verifying merchant payments.",
+      "reason_fa": "ارائه‌دهنده برای ایجاد یا تأیید پرداخت پذیرندگان، رابط عمومی جداگانه‌ای معرفی کرده است.",
+      "references": [
+        "https://github.com/idpay/idpay-php-project/blob/master/variables.php",
+        "https://idpay.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.irancell.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Irancell subscriber subdomains",
+      "name_fa": "زیردامنه‌های خدمات مشترکان ایرانسل",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "Covers the operator's public plans site and My Irancell self-service account portal.",
+      "reason_fa": "وب‌سایت عمومی بسته‌های اپراتور و درگاه حساب مشترکان ایرانسل من را پوشش می‌دهد.",
+      "references": [
+        "https://my.irancell.ir/",
+        "https://www.irancell.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.irannsr.org",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Iranian ICT Guild branch portals",
+      "name_fa": "درگاه‌های استانی سازمان نصر",
+      "category": "public-services",
+      "necessity": "unknown",
+      "reason": "Provincial guild portals provide separate public access to regional registration and membership services.",
+      "reason_fa": "درگاه‌های استانی سازمان نصر خدمات عمومی ثبت‌نام و عضویت منطقه‌ای را ارائه می‌کنند.",
+      "references": [
+        "https://ir.linkedin.com/company/iranian-ict-guild-nasr",
+        "https://tehran.irannsr.org/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.mci.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "MCI subscriber subdomains",
+      "name_fa": "زیردامنه‌های خدمات مشترکان همراه اول",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "Covers the carrier's web account and public sales hostnames used by Iranian subscribers.",
+      "reason_fa": "میزبان حساب اینترنتی مشترکان و فروشگاه عمومی همراه اول را پوشش می‌دهد.",
+      "references": [
+        "https://mci.ir/",
+        "https://my.mci.ir/",
+        "https://play.google.com/store/apps/details?id=ir.mci.ecareapp",
+        "https://shop.mci.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.mrud.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Ministry of Roads and Urban Development services",
+      "name_fa": "سامانه‌های وزارت راه و شهرسازی",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Includes the documented property and residence registry and public housing application portal under the ministry domain.",
+      "reason_fa": "سامانهٔ املاک و اسکان و درگاه عمومی درخواست طرح‌های مسکن زیر دامنهٔ وزارتخانه را پوشش می‌دهد.",
+      "references": [
+        "https://amlak.mrud.ir/",
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://saman.mrud.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.my.gov.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Smart Government service subdomains",
+      "name_fa": "زیردامنه‌های پنجرهٔ ملی دولت هوشمند",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Covers the published e-participation site and official public documents dispatched through the government portal.",
+      "reason_fa": "سامانهٔ عمومی مشارکت الکترونیکی و میزبان اسناد عمومی معرفی‌شده در پنجرهٔ دولت را پوشش می‌دهد.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.mydigipay.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Digipay app and merchant subdomains",
+      "name_fa": "زیردامنه‌های برنامه و پذیرندگان دیجی‌پی",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Digipay links to separate service and public web-app hostnames for credit, checkout, and sign-in.",
+      "reason_fa": "دیجی‌پی برای اعتبار، پرداخت و ورود، میزبان‌های متفاوتی برای خدمات و وب‌اپ عمومی معرفی کرده است.",
+      "references": [
+        "https://app.mydigipay.com/",
+        "https://www.digipay.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.nobitex.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Nobitex exchange subdomains",
+      "name_fa": "زیردامنه‌های صرافی نوبیتکس",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Covers the exchange's published public API hostname for market data and exchange integrations.",
+      "reason_fa": "میزبان عمومی رابط صرافی برای داده‌های بازار و اتصال نرم‌افزارها را پوشش می‌دهد.",
+      "references": [
+        "https://github.com/nobitex/docs-api/blob/master/source/includes/_market_data.md",
+        "https://nobitex.company/api-docs/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.post.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Iran Post customer service subdomains",
+      "name_fa": "زیردامنه‌های خدمات مشتریان پست ایران",
+      "category": "delivery",
+      "necessity": "unknown",
+      "reason": "Iran Post uses separate public hostnames for parcel tracking and address or postcode services.",
+      "reason_fa": "پست ایران برای رهگیری مرسوله و خدمات نشانی و کد پستی میزبان‌های عمومی جداگانه دارد.",
+      "references": [
+        "https://gnaf.post.ir/",
+        "https://tracking.post.ir/",
+        "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/irnEn.pdf#page=2"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.rb24.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Refah Bank digital banking subdomains",
+      "name_fa": "زیردامنه‌های بانکداری دیجیتال بانک رفاه",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "The routing rule covers the published Refah internet banking and web-based mobile banking hostnames.",
+      "reason_fa": "میزبان‌های معرفی‌شده برای اینترنت‌بانک و موبایل‌بانک تحت وب بانک رفاه را پوشش می‌دهد.",
+      "references": [
+        "https://armaneghtesadi.com/653202/",
+        "https://www.tasnimnews.ir/fa/news/1405/06/03/3680032"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.sb24.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Saman Bank service subdomains",
+      "name_fa": "زیردامنه‌های خدمات بانک سامان",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Covers Saman's public website and the separate NetBank login hostname.",
+      "reason_fa": "وب‌سایت عمومی بانک سامان و میزبان جداگانهٔ ورود به نت‌بانک را پوشش می‌دهد.",
+      "references": [
+        "https://armaneghtesadi.com/515354/1399/04/22/",
+        "https://ib.sb24.ir/",
+        "https://www.sb24.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "*.shaparak.ir",
       "type": "wildcard",
       "match": "subdomains",
@@ -739,6 +1426,151 @@
       "reason_fa": "راهنمای اتصال پذیرندگان، زیردامنه‌های مشترک شاپرک را برای پرداخت در مرورگر معرفی می‌کند. نیاز به خروجی ایران به درگاه و مرحلهٔ پرداخت بستگی دارد.",
       "references": [
         "https://nextpay.ir/docs/NextPay-WebService-Technical-Guid-V2.0.pdf#page=11"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.shatel.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Shatel subscriber subdomains",
+      "name_fa": "زیردامنه‌های خدمات مشترکان شاتل",
+      "category": "isp",
+      "necessity": "unknown",
+      "reason": "Covers the My Shatel service for subscribers alongside the provider's public web services.",
+      "reason_fa": "مای شاتل برای امور مشترکان و سرویس‌های عمومی وب ارائه‌دهنده را پوشش می‌دهد.",
+      "references": [
+        "https://my.shatel.ir/",
+        "https://shatel.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.shatelmobile.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Shatel Mobile subscriber subdomains",
+      "name_fa": "زیردامنه‌های خدمات مشترکان شاتل موبایل",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "The operator offers public subscriber sign-in and activation resources in this namespace.",
+      "reason_fa": "اپراتور در این دامنه خدمات عمومی ورود مشترکان و راهنمای فعال‌سازی ارائه می‌کند.",
+      "references": [
+        "https://my.shatelmobile.ir/",
+        "https://shatelmobile.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.tamin.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Social Security online service subdomains",
+      "name_fa": "زیردامنه‌های خدمات آنلاین تأمین اجتماعی",
+      "category": "insurance",
+      "necessity": "unknown",
+      "reason": "Social insurance account services and health-related electronic services are offered on separate hostnames below the organization's domain.",
+      "reason_fa": "خدمات غیرحضوری بیمه و خدمات الکترونیکی درمان در زیردامنه‌های سازمان تأمین اجتماعی ارائه می‌شوند.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://eservices.tamin.ir/",
+        "https://tamin.ir/html/item/2528"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.tapsi.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Tapsi ride service subdomains",
+      "name_fa": "زیردامنه‌های خدمات حمل‌ونقل تپسی",
+      "category": "transportation",
+      "necessity": "unknown",
+      "reason": "Tapsi links to separate public hosts for driver registration, maps, and corporate rides.",
+      "reason_fa": "تپسی برای ثبت‌نام رانندگان، نقشه و سفرهای سازمانی به میزبان‌های عمومی جداگانه پیوند می‌دهد.",
+      "references": [
+        "https://tapsi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.tax.gov.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Online tax and taxpayer subdomains",
+      "name_fa": "زیردامنه‌های خدمات مالیاتی و مؤدیان",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "The individual tax account, taxpayer system, and public tax payment service have separate hostnames in this namespace.",
+      "reason_fa": "حساب مالیاتی اشخاص، سامانهٔ مؤدیان و پرداخت مالیات در زیردامنه‌های جداگانه ارائه می‌شوند.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://my.tax.gov.ir/",
+        "https://tp.tax.gov.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.torob.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Torob merchant subdomains",
+      "name_fa": "زیردامنه‌های فروشندگان ترب",
+      "category": "marketplace",
+      "necessity": "unknown",
+      "reason": "The public retailer panel serves Iranian stores that publish product and price data to Torob.",
+      "reason_fa": "پنل عمومی فروشندگان برای فروشگاه‌های ایرانی است که اطلاعات کالا و قیمت را در ترب منتشر می‌کنند.",
+      "references": [
+        "https://panel.torob.com/",
+        "https://t.me/s/torob_sellers/350",
+        "https://torob.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.wallex.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Wallex exchange subdomains",
+      "name_fa": "زیردامنه‌های صرافی والکس",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Covers public exchange integration and API reference hostnames under the Wallex domain.",
+      "reason_fa": "میزبان‌های عمومی راهنمای اتصال و رابط صرافی را در دامنهٔ والکس پوشش می‌دهد.",
+      "references": [
+        "https://api-docs.wallex.ir/",
+        "https://wallex.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.zarinpal.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Zarinpal payment service subdomains",
+      "name_fa": "زیردامنه‌های خدمات پرداخت زرین‌پال",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Merchant integration can use different service hostnames for payment requests and browser checkout.",
+      "reason_fa": "اتصال پذیرندگان می‌تواند از میزبان‌های متفاوتی برای درخواست پرداخت و تکمیل خرید در مرورگر استفاده کند.",
+      "references": [
+        "https://www.zarinpal.com/docs/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.zibal.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Zibal payment service subdomains",
+      "name_fa": "زیردامنه‌های خدمات پرداخت زیبال",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "The provider documents separate public hostnames for its merchant dashboard, gateway, and developer help.",
+      "reason_fa": "ارائه‌دهنده برای داشبورد پذیرندگان، درگاه و راهنمای توسعه‌دهندگان میزبان‌های عمومی جداگانه‌ای مستند کرده است.",
+      "references": [
+        "https://help.zibal.ir/",
+        "https://zibal.ir/"
       ],
       "last_verified": "2026-12-08"
     }
