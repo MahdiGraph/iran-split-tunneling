@@ -9,14 +9,14 @@
   "description": "Curated destination rules for routing selected public services through Iranian egress.",
   "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
   "stats": {
-    "total_entries": 184,
+    "total_entries": 372,
     "by_type": {
-      "domain": 85,
-      "wildcard": 32,
+      "domain": 87,
+      "wildcard": 36,
       "ipv4": 0,
-      "ipv4_cidr": 67,
+      "ipv4_cidr": 242,
       "ipv6": 0,
-      "ipv6_cidr": 0
+      "ipv6_cidr": 7
     },
     "by_category": {
       "banking": 23,
@@ -32,8 +32,8 @@
       "delivery": 4,
       "telecommunications": 7,
       "isp": 4,
-      "cdn": 0,
-      "hosting": 71,
+      "cdn": 4,
+      "hosting": 255,
       "dns": 2,
       "media": 0,
       "streaming": 6,
@@ -45,7 +45,7 @@
     },
     "by_necessity": {
       "required": 5,
-      "recommended": 83,
+      "recommended": 271,
       "unknown": 96
     }
   },
@@ -345,6 +345,22 @@
       "references": [
         "https://irandataportal.syr.edu/banks",
         "https://www.bsi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "cloud.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Asiatech Cloud.ir",
+      "name_fa": "کلود دات آی‌آر آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Official public website for Asiatech cloud and data center services. A direct Iranian ISP path is an option for accessing the local provider.",
+      "reason_fa": "وب‌سایت رسمی خدمات ابری و دیتاسنتر آسیاتک. برای دسترسی به وب‌سایت این ارائه‌دهندهٔ داخلی می‌توان مسیر مستقیم اپراتور ایرانی را انتخاب کرد.",
+      "references": [
+        "https://cloud.ir/",
+        "https://www.peeringdb.com/asn/60077"
       ],
       "last_verified": "2026-12-08"
     },
@@ -1178,6 +1194,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "sotoon.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Sotoon",
+      "name_fa": "ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Official public website for Sotoon cloud hosting and its service catalog. Use the exact rule to route the main site via an Iranian ISP.",
+      "reason_fa": "وب‌سایت رسمی ستون برای معرفی خدمات میزبانی ابری. با قاعدهٔ دامنهٔ دقیق می‌توان مسیر وب‌سایت اصلی را از اپراتور ایرانی عبور داد.",
+      "references": [
+        "https://docs.sotoon.ir/",
+        "https://sotoon.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "tamin.ir",
       "type": "domain",
       "match": "exact",
@@ -1481,6 +1513,37 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "*.cdn.edge.sotoon.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Sotoon CDN canonical names",
+      "name_fa": "نام‌های مقصد CDN ستون",
+      "category": "cdn",
+      "necessity": "recommended",
+      "reason": "Sotoon documents this suffix for canonical CDN targets. The DNS alias can resolve to an Anycast edge based on the user's path.",
+      "reason_fa": "ستون این پسوند را برای نام‌های مقصد CDN در رکوردهای CNAME مستند کرده است. نقطهٔ اتصال Anycast به مسیر اپراتور کاربر بستگی دارد.",
+      "references": [
+        "https://docs.sotoon.ir/products/cdn/tutorials/get-your-first-domain-behind-the-cdn-without-dns",
+        "https://sotoon.ir/products/cdn"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.cloud.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Asiatech Cloud.ir subdomains",
+      "name_fa": "زیردامنه‌های کلود دات آی‌آر آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Cloud.ir links its customer portal and product endpoints under this domain. This rule covers all provider subdomains.",
+      "reason_fa": "کلود دات آی‌آر در وب‌سایت رسمی به پنل مشتریان و خدمات زیر همین دامنه پیوند داده است. این قاعده همهٔ زیردامنه‌های ارائه‌دهنده را پوشش می‌دهد.",
+      "references": [
+        "https://cloud.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "*.digikala.com",
       "type": "wildcard",
       "match": "subdomains",
@@ -1607,6 +1670,22 @@
       "references": [
         "https://ir.linkedin.com/company/iranian-ict-guild-nasr",
         "https://tehran.irannsr.org/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.iranserver.com",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "IranServer service subdomains",
+      "name_fa": "زیردامنه‌های خدمات ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "IranServer operates public documentation and hosting service endpoints under these subdomains. A direct Iranian ISP path is optional for these provider endpoints.",
+      "reason_fa": "ایران‌سرور مستندات عمومی و نقاط دسترسی خدمات میزبانی را زیر این دامنه ارائه می‌دهد. برای این زیردامنه‌ها می‌توان مسیر مستقیم اپراتور ایرانی را انتخاب کرد.",
+      "references": [
+        "https://docs.iranserver.com/wp-content/uploads/2022/07/Multi_Registrar_Documentation.pdf",
+        "https://www.iranserver.com/"
       ],
       "last_verified": "2026-12-08"
     },
@@ -1794,6 +1873,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "*.sotoon.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Sotoon service subdomains",
+      "name_fa": "زیردامنه‌های خدمات ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Sotoon publishes product documentation and shared cloud services under this domain. This rule covers all its subdomains, including shared service endpoints.",
+      "reason_fa": "ستون مستندات و خدمات ابری اشتراکی را زیر این دامنه ارائه می‌دهد. این قاعده همهٔ زیردامنه‌ها از جمله نقاط دسترسی اشتراکی را پوشش می‌دهد.",
+      "references": [
+        "https://docs.sotoon.ir/",
+        "https://sotoon.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "*.tamin.ir",
       "type": "wildcard",
       "match": "subdomains",
@@ -1959,6 +2054,150 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "178.216.248.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.216.248.0+-+178.216.248.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.216.249.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.216.249.0+-+178.216.249.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.216.250.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.216.250.0+-+178.216.250.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.216.251.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.216.251.0+-+178.216.251.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.22.120.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.22.120.0+-+178.22.120.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.22.121.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.22.121.0+-+178.22.121.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.22.122.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.22.122.0+-+178.22.122.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "178.22.123.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=178.22.123.0+-+178.22.123.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "185.106.200.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -1993,6 +2232,567 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "185.112.32.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.112.32.0+-+185.112.32.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.112.33.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.112.33.0+-+185.112.33.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.112.34.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.112.34.0+-+185.112.34.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.112.35.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.112.35.0+-+185.112.35.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.116.160.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.116.160.0+-+185.116.160.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.116.161.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.116.161.0+-+185.116.161.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.116.162.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.116.162.0+-+185.116.162.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.116.163.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.116.163.0+-+185.116.163.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.120.220.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.120.220.0+-+185.120.220.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.120.221.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.120.221.0+-+185.120.221.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.120.222.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.120.222.0+-+185.120.222.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.120.223.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.120.223.0+-+185.120.223.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.168.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.168.0+-+185.141.168.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.169.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.169.0+-+185.141.169.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.170.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.170.0+-+185.141.170.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.171.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.171.0+-+185.141.171.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.212.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.212.0+-+185.141.212.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.213.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.213.0+-+185.141.213.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.214.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.214.0+-+185.141.214.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.141.215.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.141.215.0+-+185.141.215.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.147.160.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.147.160.0+-+185.147.160.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.147.161.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.147.161.0+-+185.147.161.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.147.162.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.147.162.0+-+185.147.162.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.166.104.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon CDN",
+      "name_fa": "شبکهٔ توزیع محتوای ستون",
+      "category": "cdn",
+      "necessity": "recommended",
+      "reason": "RIPE registers this prefix in Iran for Sotoon CDN and shows AS202319 as its BGP origin. The CDN uses Anycast across regions, so the selected edge depends on the user's route.",
+      "reason_fa": "رایپ این بازه را برای شبکهٔ توزیع محتوای ستون در ایران ثبت کرده و مبدأ BGP آن AS202319 است. ستون از Anycast در چند منطقه استفاده می‌کند و انتخاب نقطهٔ اتصال به مسیر اپراتور کاربر بستگی دارد.",
+      "references": [
+        "https://docs.sotoon.ir/products/cdn/reference/edge",
+        "https://rdap.db.ripe.net/autnum/202319",
+        "https://rdap.db.ripe.net/ip/185.166.104.0/24",
+        "https://sotoon.ir/products/cdn",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.166.104.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.166.105.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/185.166.105.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.166.105.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.166.106.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon CDN",
+      "name_fa": "شبکهٔ توزیع محتوای ستون",
+      "category": "cdn",
+      "necessity": "recommended",
+      "reason": "RIPE registers this prefix in Iran for Sotoon CDN and shows AS202319 as its BGP origin. The CDN uses Anycast across regions, so the selected edge depends on the user's route.",
+      "reason_fa": "رایپ این بازه را برای شبکهٔ توزیع محتوای ستون در ایران ثبت کرده و مبدأ BGP آن AS202319 است. ستون از Anycast در چند منطقه استفاده می‌کند و انتخاب نقطهٔ اتصال به مسیر اپراتور کاربر بستگی دارد.",
+      "references": [
+        "https://docs.sotoon.ir/products/cdn/reference/edge",
+        "https://rdap.db.ripe.net/autnum/202319",
+        "https://rdap.db.ripe.net/ip/185.166.106.0/24",
+        "https://sotoon.ir/products/cdn",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.166.106.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.166.107.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS49801 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS49801 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.166.104.0+-+185.166.107.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/185.166.107.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/AS49801",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS49801"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.169.6.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.169.6.0+-+185.169.6.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.173.104.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.173.104.0+-+185.173.107.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.189.120.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.189.120.0+-+185.189.121.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.205.203.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.205.203.0+-+185.205.203.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "185.206.92.0/22",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2006,6 +2806,95 @@
         "https://rdap.db.ripe.net/ip/185.206.92.0/22",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
         "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.208.76.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.208.76.0+-+185.208.79.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.212.51.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "AriyaServer data centers",
+      "name_fa": "دیتاسنترهای آریاسرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS216344 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS216344 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.212.51.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.212.51.0%2F24",
+        "https://www.peeringdb.com/asn/216344"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.213.164.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.213.164.0+-+185.213.164.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.213.165.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.213.165.0+-+185.213.165.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.213.167.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.213.167.0+-+185.213.167.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
       ],
       "last_verified": "2026-12-08"
     },
@@ -2197,6 +3086,384 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "185.248.32.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/185.248.32.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.248.32.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.255.88.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.255.88.0+-+185.255.88.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.255.89.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.255.89.0+-+185.255.89.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.255.90.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.255.90.0+-+185.255.90.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.255.91.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.255.91.0+-+185.255.91.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.3.125.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Afranet Shahin data center",
+      "name_fa": "دیتاسنتر شاهین افرانت",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS25184 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS25184 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.3.125.0+-+185.3.125.255&source=RIPE",
+        "https://covered.ir/en/sites/afranet-tehran",
+        "https://stat.ripe.net/AS25184",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.3.125.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.36.231.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.36.231.0+-+185.36.231.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.4.29.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.4.29.0+-+185.4.29.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.4.30.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.4.30.0+-+185.4.30.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.4.31.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.4.31.0+-+185.4.31.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.40.16.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.40.16.0+-+185.40.16.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.49.84.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.49.84.0+-+185.49.84.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.49.85.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.49.85.0+-+185.49.85.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.49.86.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.49.86.0+-+185.49.86.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.49.87.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.49.87.0+-+185.49.87.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.50.37.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.50.37.0+-+185.50.37.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.50.38.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.50.38.0+-+185.50.38.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.50.39.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.50.39.0+-+185.50.39.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.53.141.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost data centers",
+      "name_fa": "دیتاسنترهای مبین‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS51026 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS51026 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.53.141.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.53.141.0%2F24",
+        "https://www.mobinhost.com/",
+        "https://www.peeringdb.com/asn/51026"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.53.142.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost data centers",
+      "name_fa": "دیتاسنترهای مبین‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS51026 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS51026 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.53.142.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.53.142.0%2F24",
+        "https://www.mobinhost.com/",
+        "https://www.peeringdb.com/asn/51026"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.53.143.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost data centers",
+      "name_fa": "دیتاسنترهای مبین‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS51026 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS51026 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.53.143.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.53.143.0%2F24",
+        "https://www.mobinhost.com/",
+        "https://www.peeringdb.com/asn/51026"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "185.73.226.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2214,6 +3481,204 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "185.83.112.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.83.112.0+-+185.83.115.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.83.113.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.83.112.0+-+185.83.115.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.83.114.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.83.112.0+-+185.83.115.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.83.115.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.83.112.0+-+185.83.115.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.83.181.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.83.181.0+-+185.83.181.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.83.183.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.83.183.0+-+185.83.183.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.88.152.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Bertina data centers",
+      "name_fa": "دیتاسنترهای برتینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS42043 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS42043 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.88.152.0+-+185.88.155.255&source=RIPE",
+        "https://stat.ripe.net/AS42043",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS42043",
+        "https://www.bertina.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.88.153.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Bertina data centers",
+      "name_fa": "دیتاسنترهای برتینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS42043 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS42043 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.88.152.0+-+185.88.155.255&source=RIPE",
+        "https://stat.ripe.net/AS42043",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS42043",
+        "https://www.bertina.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.88.154.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Bertina data centers",
+      "name_fa": "دیتاسنترهای برتینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS42043 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS42043 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.88.152.0+-+185.88.155.255&source=RIPE",
+        "https://stat.ripe.net/AS42043",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS42043",
+        "https://www.bertina.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.88.155.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Bertina data centers",
+      "name_fa": "دیتاسنترهای برتینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS42043 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS42043 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.88.152.0+-+185.88.155.255&source=RIPE",
+        "https://stat.ripe.net/AS42043",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS42043",
+        "https://www.bertina.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.89.22.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=185.89.22.0+-+185.89.22.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "185.97.116.0/22",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2227,6 +3692,42 @@
         "https://rdap.db.ripe.net/ip/185.97.116.0/22",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
         "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.0.240.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=188.0.240.0+-+188.0.240.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "188.0.241.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=188.0.241.0+-+188.0.241.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
       ],
       "last_verified": "2026-12-08"
     },
@@ -2419,6 +3920,403 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "193.141.126.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.141.126.0+-+193.141.126.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.141.127.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.141.127.0+-+193.141.127.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.141.64.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.141.64.0+-+193.141.64.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.141.65.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.141.65.0+-+193.141.65.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.128.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.132.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.136.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.140.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.144.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.148.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.152.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.156.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.157.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.158.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.151.159.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.151.128.0+-+193.151.159.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.162.129.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.162.129.0+-+193.162.129.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.186.32.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Bertina data centers",
+      "name_fa": "دیتاسنترهای برتینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS42043 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS42043 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.186.32.0+-+193.186.32.255&source=RIPE",
+        "https://stat.ripe.net/AS42043",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS42043",
+        "https://www.bertina.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "193.3.231.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=193.3.231.0+-+193.3.231.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "194.34.160.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/194.34.160.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.34.160.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "194.34.161.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/194.34.161.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.34.161.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "194.34.162.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/194.34.162.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.34.162.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "194.34.163.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon CDN",
+      "name_fa": "شبکهٔ توزیع محتوای ستون",
+      "category": "cdn",
+      "necessity": "recommended",
+      "reason": "RIPE registers this prefix in Iran for Sotoon CDN and shows AS202319 as its BGP origin. The CDN uses Anycast across regions, so the selected edge depends on the user's route.",
+      "reason_fa": "رایپ این بازه را برای شبکهٔ توزیع محتوای ستون در ایران ثبت کرده و مبدأ BGP آن AS202319 است. ستون از Anycast در چند منطقه استفاده می‌کند و انتخاب نقطهٔ اتصال به مسیر اپراتور کاربر بستگی دارد.",
+      "references": [
+        "https://docs.sotoon.ir/products/cdn/reference/edge",
+        "https://rdap.db.ripe.net/autnum/202319",
+        "https://rdap.db.ripe.net/ip/194.34.163.0/24",
+        "https://sotoon.ir/products/cdn",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.34.163.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "195.28.10.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2466,6 +4364,42 @@
         "https://rdap.db.ripe.net/ip/195.28.169.0/24",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
         "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "212.33.194.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=212.33.194.0+-+212.33.194.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "212.33.195.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=212.33.195.0+-+212.33.195.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
       ],
       "last_verified": "2026-12-08"
     },
@@ -2551,6 +4485,78 @@
         "https://rdap.db.ripe.net/ip/37.152.188.0/22",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
         "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.156.144.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=37.156.144.0+-+37.156.144.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.156.145.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=37.156.145.0+-+37.156.145.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.156.146.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=37.156.146.0+-+37.156.146.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "37.156.147.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=37.156.147.0+-+37.156.147.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
       ],
       "last_verified": "2026-12-08"
     },
@@ -2759,6 +4765,78 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "45.138.132.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.138.132.0+-+45.138.135.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.138.133.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.138.132.0+-+45.138.135.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.138.134.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.138.132.0+-+45.138.135.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.138.135.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.138.132.0+-+45.138.135.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "45.149.76.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2810,6 +4888,78 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "45.159.112.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.159.112.0+-+45.159.112.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.159.113.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.159.113.0+-+45.159.113.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.159.114.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.159.114.0+-+45.159.114.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.159.115.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.159.115.0+-+45.159.115.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "45.82.136.0/23",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2844,6 +4994,226 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "45.92.92.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.92.92.0+-+45.92.95.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.92.93.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.92.92.0+-+45.92.95.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.92.94.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.92.92.0+-+45.92.95.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "45.92.95.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=45.92.92.0+-+45.92.95.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "46.245.48.0/20",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS49801 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS49801 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=46.245.48.0+-+46.245.63.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/46.245.48.0/20",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/AS49801",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS49801"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.144.128.0/21",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.144.128.0+-+5.144.135.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.160.132.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "AbreNik cloud on Respina allocations",
+      "name_fa": "میزبانی ابرنیک روی تخصیص رسپینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "The more-specific RIPE registration identifies this Iranian assignment as AbreNik-Cloud, with AS205207 observed as the origin of this exact prefix. A direct Iranian ISP path can avoid a foreign VPN hop.",
+      "reason_fa": "رایپ این بازه را در ثبت جزئی‌تر با نام ابرنیک و کشور ایران ثبت کرده و AS205207 مبدأ مشاهده‌شدهٔ همین پیشوند است. مسیر مستقیم اپراتور ایرانی می‌تواند از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.160.132.0+-+5.160.135.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/5.160.132.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.160.132.0%2F24",
+        "https://www.linkedin.com/posts/abrenik_%D8%A7%D8%A8%D8%B1%D9%86%DB%8C%DA%A9-%D8%B1%D8%B3%D9%BE%DB%8C%D9%86%D8%A7-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%A8%D8%B1%DB%8C-activity-7292166303631450112-InJz",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/rspn/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.160.134.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "AbreNik cloud on Respina allocations",
+      "name_fa": "میزبانی ابرنیک روی تخصیص رسپینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "The more-specific RIPE registration identifies this Iranian assignment as AbreNik-Cloud, with AS42337 observed as the origin of this exact prefix. A direct Iranian ISP path can avoid a foreign VPN hop.",
+      "reason_fa": "رایپ این بازه را در ثبت جزئی‌تر با نام ابرنیک و کشور ایران ثبت کرده و AS42337 مبدأ مشاهده‌شدهٔ همین پیشوند است. مسیر مستقیم اپراتور ایرانی می‌تواند از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.160.132.0+-+5.160.135.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/5.160.134.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.160.134.0%2F24",
+        "https://www.linkedin.com/posts/abrenik_%D8%A7%D8%A8%D8%B1%D9%86%DB%8C%DA%A9-%D8%B1%D8%B3%D9%BE%DB%8C%D9%86%D8%A7-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%A8%D8%B1%DB%8C-activity-7292166303631450112-InJz",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/rspn/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.160.135.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "AbreNik cloud on Respina allocations",
+      "name_fa": "میزبانی ابرنیک روی تخصیص رسپینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "The more-specific RIPE registration identifies this Iranian assignment as AbreNik-Cloud, with AS42337 observed as the origin of this exact prefix. A direct Iranian ISP path can avoid a foreign VPN hop.",
+      "reason_fa": "رایپ این بازه را در ثبت جزئی‌تر با نام ابرنیک و کشور ایران ثبت کرده و AS42337 مبدأ مشاهده‌شدهٔ همین پیشوند است. مسیر مستقیم اپراتور ایرانی می‌تواند از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.160.132.0+-+5.160.135.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/5.160.135.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.160.135.0%2F24",
+        "https://www.linkedin.com/posts/abrenik_%D8%A7%D8%A8%D8%B1%D9%86%DB%8C%DA%A9-%D8%B1%D8%B3%D9%BE%DB%8C%D9%86%D8%A7-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%A8%D8%B1%DB%8C-activity-7292166303631450112-InJz",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/rspn/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.182.44.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.182.44.0+-+5.182.44.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.182.45.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.182.45.0+-+5.182.45.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.182.46.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=5.182.46.0+-+5.182.46.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "5.253.24.0/23",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2861,6 +5231,547 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "62.220.125.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost data centers",
+      "name_fa": "دیتاسنترهای مبین‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS51026 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS51026 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/62.220.125.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.220.125.0%2F24",
+        "https://www.mobinhost.com/",
+        "https://www.peeringdb.com/asn/51026"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.3.42.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.3.42.0+-+62.3.42.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.128.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.128.0+-+62.60.128.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.164.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.164.0+-+62.60.167.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.165.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.164.0+-+62.60.167.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.166.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.164.0+-+62.60.167.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.167.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.164.0+-+62.60.167.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.200.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.200.0+-+62.60.203.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.204.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.204.0+-+62.60.207.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.205.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.204.0+-+62.60.207.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.206.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.204.0+-+62.60.207.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.207.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.204.0+-+62.60.207.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.209.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.208.0+-+62.60.211.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.210.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.208.0+-+62.60.211.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.211.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.208.0+-+62.60.211.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.212.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.212.0+-+62.60.215.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.213.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.212.0+-+62.60.215.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.214.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.212.0+-+62.60.215.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.215.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=62.60.212.0+-+62.60.215.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "77.104.92.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "AbreNik cloud on Respina allocations",
+      "name_fa": "میزبانی ابرنیک روی تخصیص رسپینا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "The more-specific RIPE registration identifies this Iranian assignment as AbreNik-Cloud, with AS205207 observed as the origin of this exact prefix. A direct Iranian ISP path can avoid a foreign VPN hop.",
+      "reason_fa": "رایپ این بازه را در ثبت جزئی‌تر با نام ابرنیک و کشور ایران ثبت کرده و AS205207 مبدأ مشاهده‌شدهٔ همین پیشوند است. مسیر مستقیم اپراتور ایرانی می‌تواند از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=77.104.92.0+-+77.104.92.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/77.104.92.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=77.104.92.0%2F24",
+        "https://www.linkedin.com/posts/abrenik_%D8%A7%D8%A8%D8%B1%D9%86%DB%8C%DA%A9-%D8%B1%D8%B3%D9%BE%DB%8C%D9%86%D8%A7-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%A8%D8%B1%DB%8C-activity-7292166303631450112-InJz",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/rspn/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "77.238.120.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=77.238.120.0+-+77.238.120.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "77.238.121.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=77.238.121.0+-+77.238.121.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "77.238.122.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=77.238.122.0+-+77.238.122.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "77.238.123.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=77.238.123.0+-+77.238.123.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "78.110.112.0/21",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=78.110.112.0+-+78.110.119.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "78.111.5.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/78.111.5.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.111.5.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "78.111.6.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/78.111.6.0/24",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.111.6.0%2F24"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "79.127.125.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=79.127.125.0+-+79.127.125.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "79.127.126.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=79.127.126.0+-+79.127.126.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "79.127.127.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=79.127.127.0+-+79.127.127.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
       "value": "80.249.115.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -2874,6 +5785,223 @@
         "https://rdap.db.ripe.net/ip/80.249.115.0/24",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212216",
         "https://www.netafraz.com/blog/what-are-key-features-of-iran-download-hosting-plan-in-netafraz/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "80.91.208.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hostiran data centers",
+      "name_fa": "دیتاسنترهای هاست‌ایران",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS59441 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS59441 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=80.91.208.0+-+80.91.208.255&source=RIPE",
+        "https://hostiran.net/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59441",
+        "https://www.peeringdb.com/asn/59441"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.12.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.8.0+-+85.198.15.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.16.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.16.0+-+85.198.23.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.18.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.16.0+-+85.198.23.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.19.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.16.0+-+85.198.23.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.20.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.16.0+-+85.198.23.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.22.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.16.0+-+85.198.23.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.198.8.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.198.8.0+-+85.198.15.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.208.253.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.208.253.0+-+85.208.253.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.208.254.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.208.254.0+-+85.208.254.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "85.208.255.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=85.208.255.0+-+85.208.255.255&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "86.104.40.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS204533 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS204533 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=86.104.40.0+-+86.104.43.255&source=RIPE",
+        "https://rdap.db.ripe.net/ip/86.104.40.0/22",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/AS204533",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=86.104.40.0%2F22"
       ],
       "last_verified": "2026-12-08"
     },
@@ -2910,6 +6038,96 @@
         "https://mihanwebhost.com/",
         "https://rdap.db.ripe.net/ip/86.107.47.0/24",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "87.107.153.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost data centers",
+      "name_fa": "دیتاسنترهای مبین‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS51026 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS51026 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/87.107.153.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.107.153.0%2F24",
+        "https://www.mobinhost.com/",
+        "https://www.peeringdb.com/asn/51026"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "87.236.209.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost data centers",
+      "name_fa": "دیتاسنترهای مبین‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS51026 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS51026 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/87.236.209.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.236.209.0%2F24",
+        "https://www.mobinhost.com/",
+        "https://www.peeringdb.com/asn/51026"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "87.247.168.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/87.247.168.0/23",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.247.168.0%2F23"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "87.247.170.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/87.247.170.0/23",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.247.170.0%2F23"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "87.247.174.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sotoon cloud hosting",
+      "name_fa": "میزبانی ابری ستون",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE registers this Iranian prefix for Sotoon cloud hosting, with AS41227 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to services hosted here.",
+      "reason_fa": "رایپ این بازه را برای زیرساخت میزبانی ستون در ایران ثبت کرده و AS41227 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های این بازه از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/41227",
+        "https://rdap.db.ripe.net/ip/87.247.174.0/23",
+        "https://sotoon.ir/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.247.174.0%2F23"
       ],
       "last_verified": "2026-12-08"
     },
@@ -2963,6 +6181,42 @@
         "https://mihanwebhost.com/",
         "https://rdap.db.ripe.net/ip/89.45.89.0/24",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS204213"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "93.115.150.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=93.115.150.0+-+93.115.150.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "93.115.151.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS43754 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS43754 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=93.115.151.0+-+93.115.151.255&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS43754",
+        "https://www.peeringdb.com/asn/60077"
       ],
       "last_verified": "2026-12-08"
     },
@@ -3048,6 +6302,131 @@
         "https://rdap.db.ripe.net/ip/94.101.190.0/24",
         "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS202468",
         "https://www.arvancloud.ir/en/products/cloud-server"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a05:1a30::/34",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Asiatech data centers",
+      "name_fa": "دیتاسنترهای آسیاتک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS60077 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS60077 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=2a05%3A1a00%3A%3A%2F26&source=RIPE",
+        "https://cloud.ir/",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60077",
+        "https://www.peeringdb.com/asn/60077"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a05:ab80:100::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=2a05%3Aab80%3A%3A%2F29&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a05:ab80:1::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=2a05%3Aab80%3A%3A%2F29&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a05:ab80:200::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=2a05%3Aab80%3A%3A%2F29&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a05:ab80:3::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=2a05%3Aab80%3A%3A%2F29&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a05:ab80::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranServer data centers",
+      "name_fa": "دیتاسنترهای ایران‌سرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting infrastructure in an Iranian RIPE registration, with AS61173 observed as the BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to shared hosted services.",
+      "reason_fa": "بازهٔ عمومی زیرساخت میزبانی با تخصیص ثبت‌شده در ایران و مبدأ مشاهده‌شدهٔ AS61173 در BGP. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به خدمات اشتراکی از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://apps.db.ripe.net/db-web-ui/query?searchtext=2a05%3Aab80%3A%3A%2F29&source=RIPE",
+        "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS61173",
+        "https://www.iranserver.com/",
+        "https://www.peeringdb.com/asn/61173"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a11:8a85:400::/38",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "AriyaServer data centers",
+      "name_fa": "دیتاسنترهای آریاسرور",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "RIPE identifies this Iranian prefix as registered for the hosting provider, with AS216344 observed as its BGP origin. A direct Iranian ISP path can avoid a foreign VPN hop to hosted services.",
+      "reason_fa": "این بازه به نام زیرساخت میزبانی شرکت در ایران ثبت شده و AS216344 مبدأ مشاهده‌شدهٔ آن در BGP است. مسیر مستقیم اپراتور ایرانی می‌تواند برای دسترسی به سرویس‌های میزبانی‌شده از مسیر اضافهٔ وی‌پی‌ان خارجی جلوگیری کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/2a11:8a85:400::/38",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a11%3A8a85%3A400%3A%3A%2F38",
+        "https://www.peeringdb.com/asn/216344"
       ],
       "last_verified": "2026-12-08"
     }

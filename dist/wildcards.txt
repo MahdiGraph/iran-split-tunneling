@@ -4,6 +4,8 @@
 *.blubank.com
 *.bmi.ir
 *.bpi.ir
+*.cdn.edge.sotoon.ir
+*.cloud.ir
 *.digikala.com
 *.divar.ir
 *.enamad.ir
@@ -12,6 +14,7 @@
 *.idpay.ir
 *.irancell.ir
 *.irannsr.org
+*.iranserver.com
 *.mci.ir
 *.mrud.ir
 *.my.gov.ir
@@ -23,6 +26,7 @@
 *.shaparak.ir
 *.shatel.ir
 *.shatelmobile.ir
+*.sotoon.ir
 *.tamin.ir
 *.tapsi.ir
 *.tax.gov.ir

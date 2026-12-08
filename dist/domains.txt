@@ -17,6 +17,7 @@ bmi.ir
 bpi.ir
 bpm.shaparak.ir
 bsi.ir
+cloud.ir
 digikala.com
 digipay.ir
 divar.ir
@@ -70,6 +71,7 @@ shatel.ir
 shatelmobile.ir
 shecan.ir
 snapp.ir
+sotoon.ir
 tamin.ir
 tapsi.ir
 tax.gov.ir

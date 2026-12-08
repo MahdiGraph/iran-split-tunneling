@@ -3,8 +3,12 @@
 *.blubank.com
 *.bmi.ir
 *.bpi.ir
+*.cdn.edge.sotoon.ir
+*.cloud.ir
 *.digikala.com
 *.filimo.com
+*.iranserver.com
 *.my.gov.ir
 *.rb24.ir
 *.sb24.ir
+*.sotoon.ir
