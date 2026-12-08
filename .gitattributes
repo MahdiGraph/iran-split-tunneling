@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve the whitespace in the upstream license verbatim.
+vendor/publicsuffix/LICENSE whitespace=-blank-at-eol

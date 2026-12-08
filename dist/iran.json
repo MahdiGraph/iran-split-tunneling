@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "name": "Iran Split Tunneling",
+  "country": {
+    "code": "IR",
+    "name": "Iran",
+    "name_fa": "ایران"
+  },
+  "description": "Curated destination rules for routing selected public services through Iranian egress.",
+  "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
+  "stats": {
+    "total_entries": 48,
+    "by_type": {
+      "domain": 47,
+      "wildcard": 1,
+      "ipv4": 0,
+      "ipv4_cidr": 0,
+      "ipv6": 0,
+      "ipv6_cidr": 0
+    },
+    "by_category": {
+      "banking": 13,
+      "payment": 4,
+      "finance": 4,
+      "government": 6,
+      "healthcare": 0,
+      "insurance": 1,
+      "education": 0,
+      "ecommerce": 1,
+      "marketplace": 3,
+      "transportation": 2,
+      "delivery": 1,
+      "telecommunications": 3,
+      "isp": 3,
+      "cdn": 0,
+      "hosting": 0,
+      "dns": 1,
+      "media": 0,
+      "streaming": 4,
+      "news": 1,
+      "social": 0,
+      "utilities": 1,
+      "public-services": 0,
+      "other": 0
+    },
+    "by_necessity": {
+      "required": 0,
+      "recommended": 1,
+      "unknown": 47
+    }
+  },
+  "entries": [
+    {
+      "value": "anten.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten",
+      "name_fa": "آنتن",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Live sports streaming for Iranian viewers. Regional playback restrictions have not been verified.",
+      "reason_fa": "پخش زندهٔ ورزش برای مخاطبان ایران. محدودیت منطقه‌ای پخش تأیید نشده است.",
+      "references": [
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "aparat.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Aparat",
+      "name_fa": "آپارات",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Iranian public video sharing and streaming service. Routing benefits have not been measured.",
+      "reason_fa": "سرویس عمومی ایرانی اشتراک و پخش ویدئو. مزیت مسیر خروجی ایران اندازه‌گیری نشده است.",
+      "references": [
+        "https://www.aparat.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "asiatech.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Asiatech",
+      "name_fa": "آسیاتک",
+      "category": "isp",
+      "necessity": "unknown",
+      "reason": "Public customer entry point for an Iranian internet service provider.",
+      "reason_fa": "درگاه عمومی مشتریان یک ارائه‌دهندهٔ اینترنت در ایران.",
+      "references": [
+        "https://static.digiato.com/digiato/2023/08/Asiatech-1401.pdf",
+        "https://www.asiatech.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bank-maskan.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Maskan",
+      "name_fa": "بانک مسکن",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://www.bank-maskan.ir/",
+        "https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/iran-rehberi.pdf"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bankmellat.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Mellat",
+      "name_fa": "بانک ملت",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://t.me/s/mellatbankiran/533",
+        "https://www.bankmellat.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "banksepah.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Sepah",
+      "name_fa": "بانک سپه",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://certfa.com/lab/android-app/sha1/e789bf67a3c79082fcb5cb80cec84a0df9698b2b/",
+        "https://www.banksepah.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bargheman.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bargh-e Man Electricity Bills",
+      "name_fa": "برق من؛ پرداخت قبوض برق",
+      "category": "utilities",
+      "necessity": "unknown",
+      "reason": "Public service for managing domestic electricity bills.",
+      "reason_fa": "سامانهٔ عمومی مدیریت قبوض برق در ایران.",
+      "references": [
+        "https://bargheman.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "basalam.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Basalam",
+      "name_fa": "باسلام",
+      "category": "marketplace",
+      "necessity": "unknown",
+      "reason": "Public marketplace for Iranian merchants and domestic deliveries.",
+      "reason_fa": "بازار عمومی فروشندگان ایرانی و سفارش‌های داخلی.",
+      "references": [
+        "https://basalam.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bitpin.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bitpin",
+      "name_fa": "بیت‌پین",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Public Iranian digital-asset exchange. Source-IP restrictions and account eligibility are separate questions.",
+      "reason_fa": "صرافی عمومی ایرانی دارایی دیجیتال. محدودیت آی‌پی مبدأ و شرایط مجاز بودن حساب جداگانه‌اند.",
+      "references": [
+        "https://bitpin.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bmi.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Melli Iran",
+      "name_fa": "بانک ملی ایران",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://irandataportal.syr.edu/banks",
+        "https://www.bmi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bpi.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Pasargad",
+      "name_fa": "بانک پاسارگاد",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://bpi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "bsi.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Saderat Iran",
+      "name_fa": "بانک صادرات ایران",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://irandataportal.syr.edu/banks",
+        "https://www.bsi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "digikala.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Digikala",
+      "name_fa": "دیجی‌کالا",
+      "category": "ecommerce",
+      "necessity": "unknown",
+      "reason": "Domestic online store for purchases and delivery within Iran.",
+      "reason_fa": "فروشگاه اینترنتی داخلی برای خرید و تحویل کالا در ایران.",
+      "references": [
+        "https://www.digikala.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "digipay.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Digipay",
+      "name_fa": "دیجی‌پی",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Iranian consumer finance entry point for installments and payments.",
+      "reason_fa": "درگاه خدمات مالی مصرف‌کنندگان ایران برای خرید اقساطی و پرداخت.",
+      "references": [
+        "https://www.digipay.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "divar.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Divar",
+      "name_fa": "دیوار",
+      "category": "marketplace",
+      "necessity": "unknown",
+      "reason": "Public local classifieds organized by Iranian city.",
+      "reason_fa": "سامانهٔ عمومی آگهی‌های محلی به تفکیک شهرهای ایران.",
+      "references": [
+        "https://divar.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "enamad.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Electronic Trust Mark",
+      "name_fa": "نماد اعتماد الکترونیکی",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public trust-mark registry for Iranian online merchants. Iranian egress requirements are unverified.",
+      "reason_fa": "مرجع عمومی نشان اعتماد فروشگاه‌های آنلاین ایران. نیاز به مسیر خروجی ایران تأیید نشده است.",
+      "references": [
+        "https://enamad.ir/",
+        "https://www.tasnimnews.ir/fa/news/1402/02/04/2884327"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "enbank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Eghtesad Novin Bank",
+      "name_fa": "بانک اقتصاد نوین",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://ir.linkedin.com/company/eghtesadnovin",
+        "https://www.enbank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "farsnews.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Fars News Agency",
+      "name_fa": "خبرگزاری فارس",
+      "category": "news",
+      "necessity": "unknown",
+      "reason": "Public Iranian news website. Any Iranian egress benefit is unverified.",
+      "reason_fa": "وب‌سایت عمومی خبری ایران. مزیت مسیر خروجی ایران تأیید نشده است.",
+      "references": [
+        "https://farsnews.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "filimo.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Filimo",
+      "name_fa": "فیلیمو",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Filimo documents that eligible domestic traffic pricing varies by access provider. Using an eligible Iranian ISP path can preserve that benefit.",
+      "reason_fa": "فیلیمو توضیح می‌دهد که هزینهٔ ترافیک داخلی بسته به اپراتور متفاوت است. مسیر مستقیم از اپراتور ایرانی واجد شرایط می‌تواند این مزیت را حفظ کند.",
+      "references": [
+        "https://support.filimo.com/fa/kb/articles/pdf/ba-khryd-ashtrak-fylymo-msrf-ayntrnt-bh-chh-sort-ast#page=1",
+        "https://www.filimo.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "irancell.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Irancell",
+      "name_fa": "ایرانسل",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "Public mobile-operator portal for Iranian plans, support, and customer services.",
+      "reason_fa": "درگاه عمومی اپراتور تلفن همراه برای بسته‌ها، پشتیبانی و خدمات مشترکان ایران.",
+      "references": [
+        "https://irancell.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "karafarinbank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Karafarin Bank",
+      "name_fa": "بانک کارآفرین",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://t.me/s/karafarin_bank",
+        "https://www.karafarinbank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "mci.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Mobile Communications Company of Iran",
+      "name_fa": "همراه اول",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "Public portal for Iranian mobile plans, billing information, and support.",
+      "reason_fa": "درگاه عمومی بسته‌های تلفن همراه، اطلاعات صورتحساب و پشتیبانی در ایران.",
+      "references": [
+        "https://mci.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "middleeastbank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Middle East Bank",
+      "name_fa": "بانک خاورمیانه",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://middleeastbank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "mojavez.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Business Licensing Portal",
+      "name_fa": "درگاه ملی مجوزهای کشور",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public portal for Iranian business license applications. The egress requirement is unverified.",
+      "reason_fa": "درگاه عمومی درخواست مجوز کسب‌وکار در ایران. نیاز به مسیر خروجی ایران تأیید نشده است.",
+      "references": [
+        "https://mojavez.ir/",
+        "https://www.itu.int/net4/wsis/stocktaking/Prizes/2026/Details/17067191019251696"
+      ],
+      "last_verified": null
+    },
+    {
+      "value": "my.gov.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Smart Government Services Portal",
+      "name_fa": "پنجره ملی خدمات دولت هوشمند",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "National portal for signing in to Iranian government services. Source-IP restrictions have not been verified.",
+      "reason_fa": "درگاه ملی ورود به خدمات دولت ایران. محدودیت بر اساس آی‌پی مبدأ تأیید نشده است.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://my.gov.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "namava.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Namava",
+      "name_fa": "نماوا",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Iranian on-demand film and series service. The geographic scope of playback has not been verified.",
+      "reason_fa": "سرویس ایرانی فیلم و سریال درخواستی. محدودهٔ جغرافیایی پخش تأیید نشده است.",
+      "references": [
+        "https://play.google.com/store/apps/details?id=com.shatelland.namava.mobile",
+        "https://www.namava.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "ncr.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Civil Registration Services Portal",
+      "name_fa": "درگاه خدمات الکترونیکی ثبت احوال",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public portal for Iranian civil registration services. Egress requirements have not been verified.",
+      "reason_fa": "درگاه عمومی خدمات ثبت احوال ایران. نیاز به مسیر خروجی ایران تأیید نشده است.",
+      "references": [
+        "https://ncr.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "nobitex.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Nobitex",
+      "name_fa": "نوبیتکس",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian digital-asset exchange. Routing requirements are unverified.",
+      "reason_fa": "درگاه عمومی یک صرافی ایرانی دارایی دیجیتال. نیاز مسیریابی تأیید نشده است.",
+      "references": [
+        "https://nobitex.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "pishgaman.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Pishgaman",
+      "name_fa": "پیشگامان",
+      "category": "isp",
+      "necessity": "unknown",
+      "reason": "Public customer entry point for an Iranian internet service provider.",
+      "reason_fa": "درگاه عمومی مشتریان یک ارائه‌دهندهٔ اینترنت در ایران.",
+      "references": [
+        "https://pishgaman.net/",
+        "https://t.me/s/pishgamandsl/1255"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "post.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Post Company",
+      "name_fa": "شرکت ملی پست ایران",
+      "category": "delivery",
+      "necessity": "unknown",
+      "reason": "Official customer entry point for Iranian postal services.",
+      "reason_fa": "درگاه رسمی مشتریان برای خدمات پستی ایران.",
+      "references": [
+        "https://post.ir/",
+        "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/irnEn.pdf#page=2"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "postbank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Post Bank of Iran",
+      "name_fa": "پست بانک ایران",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://fundai.ir/company/vpost/profile",
+        "https://www.postbank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "rightel.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Rightel",
+      "name_fa": "رایتل",
+      "category": "telecommunications",
+      "necessity": "unknown",
+      "reason": "Public service portal for an Iranian mobile network operator.",
+      "reason_fa": "درگاه عمومی خدمات یک اپراتور تلفن همراه ایران.",
+      "references": [
+        "https://rightel.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "sabteahval.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "National Organization for Civil Registration",
+      "name_fa": "سازمان ثبت احوال کشور",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Public website and service directory for Iran's civil registration authority.",
+      "reason_fa": "وب‌سایت عمومی و فهرست خدمات سازمان ثبت احوال ایران.",
+      "references": [
+        "https://sabteahval.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "sb24.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Saman Bank",
+      "name_fa": "بانک سامان",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://www.sb24.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "shahr-bank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Shahr",
+      "name_fa": "بانک شهر",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://recovery.preventionweb.net/organization/bank-shahr-city-bank-iran",
+        "https://www.shahr-bank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "shaparak.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Shaparak",
+      "name_fa": "شبکه الکترونیکی پرداخت کارت (شاپرک)",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Public site of Iran's card-payment network. This exact rule covers the network's apex hostname.",
+      "reason_fa": "وب‌سایت عمومی شبکهٔ پرداخت کارتی ایران. این قانون فقط نام میزبان اصلی شبکه را پوشش می‌دهد.",
+      "references": [
+        "https://nextpay.ir/docs/NextPay-WebService-Technical-Guid-V2.0.pdf#page=11",
+        "https://www.shaparak.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "shatel.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Shatel",
+      "name_fa": "شاتل",
+      "category": "isp",
+      "necessity": "unknown",
+      "reason": "Public customer entry point for an Iranian internet service provider.",
+      "reason_fa": "درگاه عمومی مشتریان یک ارائه‌دهندهٔ اینترنت در ایران.",
+      "references": [
+        "https://shatel.ir/",
+        "https://t.me/s/shatel/4189"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "shecan.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Shecan",
+      "name_fa": "شکن",
+      "category": "dns",
+      "necessity": "unknown",
+      "reason": "Public information and setup site for the Shecan DNS service. This hostname rule does not route resolver traffic.",
+      "reason_fa": "وب‌سایت عمومی راهنما و تنظیمات دی‌ان‌اس شکن. این قانونِ دامنه، ترافیک خود حل‌کننده را مسیریابی نمی‌کند.",
+      "references": [
+        "https://shecan.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "snapp.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Snapp",
+      "name_fa": "اسنپ",
+      "category": "transportation",
+      "necessity": "unknown",
+      "reason": "Public service entry point for ride-hailing and related services in Iran.",
+      "reason_fa": "درگاه عمومی تاکسی اینترنتی و خدمات وابسته در ایران.",
+      "references": [
+        "https://snapp.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "tamin.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Social Security Organization",
+      "name_fa": "سازمان تأمین اجتماعی",
+      "category": "insurance",
+      "necessity": "unknown",
+      "reason": "Official public entry point for Iranian social insurance information and services.",
+      "reason_fa": "مرجع عمومی رسمی اطلاعات و خدمات بیمهٔ اجتماعی در ایران.",
+      "references": [
+        "https://tamin.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "tapsi.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Tapsi",
+      "name_fa": "تپسی",
+      "category": "transportation",
+      "necessity": "unknown",
+      "reason": "Public service entry point for ride-hailing and courier services in Iran.",
+      "reason_fa": "درگاه عمومی تاکسی اینترنتی و خدمات پیک در ایران.",
+      "references": [
+        "https://tapsi.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "tax.gov.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Iranian National Tax Administration",
+      "name_fa": "سازمان امور مالیاتی کشور",
+      "category": "government",
+      "necessity": "unknown",
+      "reason": "Parent hostname of Iran's public online tax services. This exact rule covers the apex host.",
+      "reason_fa": "نام میزبان اصلی خدمات برخط مالیاتی ایران. این قانون فقط خود دامنه را پوشش می‌دهد.",
+      "references": [
+        "https://ekap.desa.un.org/DataCenter/SurveyDocument/220",
+        "https://tax.gov.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "tejaratbank.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bank Tejarat",
+      "name_fa": "بانک تجارت",
+      "category": "banking",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian bank. The effect of Iranian egress on access has not been verified.",
+      "reason_fa": "وب‌سایت عمومی بانک برای شروع دسترسی به خدمات بانکی ایران. تأثیر مسیر خروجی ایران بر دسترسی تأیید نشده است.",
+      "references": [
+        "https://t.me/tejaratbankofficial",
+        "https://www.tejaratbank.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "torob.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Torob",
+      "name_fa": "ترب",
+      "category": "marketplace",
+      "necessity": "unknown",
+      "reason": "Public product and price comparison for Iranian retailers.",
+      "reason_fa": "خدمت عمومی مقایسهٔ کالا و قیمت فروشگاه‌های ایرانی.",
+      "references": [
+        "https://torob.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "wallex.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Wallex",
+      "name_fa": "والکس",
+      "category": "finance",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian digital-asset exchange. Routing requirements are unverified.",
+      "reason_fa": "درگاه عمومی یک صرافی ایرانی دارایی دیجیتال. نیاز مسیریابی تأیید نشده است.",
+      "references": [
+        "https://wallex.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "zarinpal.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Zarinpal",
+      "name_fa": "زرین‌پال",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian merchant payment provider. Routing requirements may vary by payment step.",
+      "reason_fa": "درگاه عمومی یک ارائه‌دهندهٔ پرداخت ایرانی. نیازهای مسیریابی می‌تواند در مراحل پرداخت متفاوت باشد.",
+      "references": [
+        "https://www.zarinpal.com/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "zibal.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Zibal",
+      "name_fa": "زیبال",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Public entry point for an Iranian merchant payment provider. Routing requirements may vary by payment step.",
+      "reason_fa": "درگاه عمومی یک ارائه‌دهندهٔ پرداخت ایرانی. نیازهای مسیریابی می‌تواند در مراحل پرداخت متفاوت باشد.",
+      "references": [
+        "https://zibal.ir/"
+      ],
+      "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.shaparak.ir",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Shaparak payment gateways",
+      "name_fa": "درگاه‌های پرداخت شاپرک",
+      "category": "payment",
+      "necessity": "unknown",
+      "reason": "Merchant integration documentation identifies the shared Shaparak subdomain namespace for browser checkout. The egress requirement depends on the gateway and flow.",
+      "reason_fa": "راهنمای اتصال پذیرندگان، زیردامنه‌های مشترک شاپرک را برای پرداخت در مرورگر معرفی می‌کند. نیاز به خروجی ایران به درگاه و مرحلهٔ پرداخت بستگی دارد.",
+      "references": [
+        "https://nextpay.ir/docs/NextPay-WebService-Technical-Guid-V2.0.pdf#page=11"
+      ],
+      "last_verified": "2026-12-08"
+    }
+  ]
+}
