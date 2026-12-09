@@ -1,37 +1,25 @@
 "use strict";
 
 const themeKey = "iran-split-tunneling-theme";
+const themeRoot = document.documentElement;
 
 function storedTheme() {
     try {
-        const value = localStorage.getItem(themeKey);
-        return value === "light" || value === "dark" ? value : "system";
+        return localStorage.getItem(themeKey) === "dark" ? "dark" : "light";
     } catch {
-        return "system";
+        return "light";
     }
 }
 
-function applyTheme(value) {
-    if (value === "system") delete document.documentElement.dataset.theme;
-    else document.documentElement.dataset.theme = value;
-}
-
-let theme = storedTheme();
-applyTheme(theme);
+themeRoot.dataset.theme = storedTheme();
 
 document.addEventListener("DOMContentLoaded", () => {
     const control = document.querySelector("[data-theme-control]");
-    const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
-
-    function syncSwitch() {
-        control.checked = theme === "dark" || (theme === "system" && systemTheme.matches);
-    }
-
-    syncSwitch();
+    control.checked = themeRoot.dataset.theme === "dark";
     control.closest("label").hidden = false;
     control.addEventListener("change", () => {
-        theme = control.checked ? "dark" : "light";
-        applyTheme(theme);
+        const theme = control.checked ? "dark" : "light";
+        themeRoot.dataset.theme = theme;
         try {
             localStorage.setItem(themeKey, theme);
         } catch {
@@ -40,9 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     window.addEventListener("storage", (event) => {
         if (event.key !== themeKey && event.key !== null) return;
-        theme = storedTheme();
-        applyTheme(theme);
-        syncSwitch();
+        const theme = storedTheme();
+        themeRoot.dataset.theme = theme;
+        control.checked = theme === "dark";
     });
-    systemTheme.addEventListener("change", syncSwitch);
 });

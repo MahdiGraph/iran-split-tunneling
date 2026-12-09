@@ -35,7 +35,6 @@
 
 @supports (color: light-dark(white, black)) {
     :root {
-        color-scheme: light dark;
         --paper: light-dark(#f4f8f5, #101a15);
         --surface: light-dark(#fff, #17241d);
         --text: light-dark(#192b24, #e6f2eb);
@@ -56,7 +55,6 @@
         --required-text: light-dark(#704006, #ffe2b3);
         --shadow: light-dark(#183c2510, #0004);
     }
-    :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
 }
 
