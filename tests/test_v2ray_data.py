@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from catalog_data import build_catalog
 import v2ray_data as v2ray
 
 
@@ -23,6 +24,70 @@ def profile(contents):
 
 
 class RoutingAssetsTest(unittest.TestCase):
+    def test_downloads_combine_entries_and_preserve_match_scope(self):
+        def domain(kind, value):
+            return v2ray.integer(1, kind) + v2ray.blob(2, value)
+
+        def network(address, prefix):
+            return v2ray.blob(1, bytes.fromhex(address)) + v2ray.integer(2, prefix)
+
+        attribute = v2ray.blob(1, b"flag") + v2ray.integer(2, 0)
+        upstream_snapshot = {
+            "geosite.dat": v2ray.encode_group("IR", [
+                domain(2, b"sample.ir") + v2ray.blob(3, attribute),
+                domain(1, rb"\.ir$"),
+                domain(0, b"sample"),
+            ]),
+            "geoip.dat": v2ray.blob(1, v2ray.blob(1, b"EXAMPLE")
+                + v2ray.blob(2, network("c0000204", 32))
+                + v2ray.blob(2, network("20010db8" + "00" * 12, 32))
+                + v2ray.integer(3, 1)),
+        }
+        curated = [{"type": "domain", "value": "sample.ir", "match": "exact", "necessity": "required"}]
+        curated_files = v2ray.routing_assets(curated)
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            upstream, local, output = (root / folder for folder in ("upstream", "local", "output"))
+            for folder in (upstream, local, output / "v2ray"):
+                folder.mkdir(parents=True)
+            manifest = {"source": {}, "files": {}, "local_files": {}}
+            for filename, local_name in v2ray.FILES.items():
+                original = upstream_snapshot[filename]
+                local_data = curated_files[f"v2ray/{local_name}"]
+                (upstream / filename).write_bytes(original)
+                (local / local_name).write_bytes(local_data)
+                manifest["files"][filename] = profile(original)
+                manifest["local_files"][local_name] = profile(local_data)
+            (local / "upstream.json").write_text(json.dumps(manifest))
+            (output / "SHA256SUMS").touch()
+
+            build_catalog({
+                "name": "Test catalog", "entries": curated,
+                "catalog": {"total_rules": 6, "sources": {
+                    "curated": {"entry_count": 1},
+                    "chocolate4u": {"rule_counts": {"geosite.dat": 3, "geoip.dat": 2}},
+                }},
+            }, local, output, upstream)
+
+            entries = json.loads((output / "iran.json").read_text())["entries"]
+            self.assertEqual(len(entries), 6)
+            self.assertEqual(entries[0]["group"], v2ray.TAG)
+            self.assertEqual(entries[1], {
+                "type": "domain_suffix", "value": "sample.ir", "group": "IR",
+                "attributes": [{"key": "flag", "bool": False}],
+            })
+            self.assertTrue(entries[-1]["inverse"])
+            self.assertEqual((output / "all.txt").read_text().splitlines(), [
+                "*.sample.ir", "192.0.2.4", "2001:db8::/32", "keyword:sample", r"regexp:\.ir$", "sample.ir",
+            ])
+            self.assertEqual((output / "ipv4-cidrs.txt").read_text(), "192.0.2.4/32\n")
+            self.assertEqual((output / "ipv6-cidrs.txt").read_text(), "2001:db8::/32\n")
+            for filename, local_name in v2ray.FILES.items():
+                self.assertEqual(
+                    (output / "v2ray" / filename).read_bytes(),
+                    upstream_snapshot[filename] + curated_files[f"v2ray/{local_name}"],
+                )
+
     def test_domain_scope_and_necessity(self):
         data = v2ray.routing_assets([
             {"value": "paired.ir", "type": "domain", "necessity": "recommended"},

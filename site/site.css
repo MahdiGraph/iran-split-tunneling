@@ -363,6 +363,7 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     gap: .25rem;
 }
 .download-row + .download-row { border-block-start: 1px solid var(--line); }
+.download-panel p { margin: .4rem .55rem; color: var(--muted); font-size: .82rem; }
 .download-row button { padding: .28rem .46rem; font-size: .76rem; white-space: nowrap; }
 .download-row button[data-copied] { background: var(--selected); }
 .download-panel a {
@@ -761,15 +762,6 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     text-decoration: none;
 }
 .guide-downloads a:hover { background: var(--hover); }
-.v2ray-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .45rem;
-    margin-block: .7rem;
-}
-.v2ray-actions button:disabled { opacity: .6; }
-.v2ray-actions p { flex-basis: 100%; color: var(--muted); }
-.v2ray-actions p:empty { display: none; }
 .guide-example { margin-block: .72rem .85rem; border: 1px solid var(--line); border-radius: .65rem; }
 .guide-example > div {
     display: flex;

@@ -135,10 +135,9 @@ def load_snapshot(filename, manifest, source_dir):
     return data
 
 
-def merge_snapshot(local_dir, output, source_dir=None):
+def verified_assets(local_dir, source_dir=None):
     manifest_file = local_dir / "upstream.json"
     manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
-    outputs = {}
     for filename, local_filename in FILES.items():
         upstream = load_snapshot(filename, manifest, source_dir)
         local = (local_dir / local_filename).read_bytes()
@@ -151,12 +150,15 @@ def merge_snapshot(local_dir, output, source_dir=None):
             raise ValueError(f"duplicate group between upstream and local {filename}")
         # Both protobuf messages consist of repeated field 1. Concatenation
         # preserves every original group, including rule types and attributes.
-        outputs[filename] = upstream + local
-        print(f"{filename}: {len(upstream_groups)} upstream groups + {len(local_groups)} local groups")
+        yield filename, upstream, local
+
+
+def merge_snapshot(local_dir, output, source_dir=None):
+    outputs = {filename: upstream + local for filename, upstream, local in verified_assets(local_dir, source_dir)}
     output.mkdir(parents=True, exist_ok=True)
     for filename, data in outputs.items():
         (output / filename).write_bytes(data)
-    (output / "upstream.json").write_bytes(manifest_file.read_bytes())
+    (output / "upstream.json").write_bytes((local_dir / "upstream.json").read_bytes())
 
 
 def main():

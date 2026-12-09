@@ -1,13 +1,18 @@
-"""Build the Persian GitHub Pages site from the checked distribution JSON."""
+"""Build the Persian GitHub Pages site from the checked distribution."""
 
+import argparse
 from html import escape
 import hashlib
 import json
 from pathlib import Path
 import shutil
 from string import Template
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from catalog_data import build_catalog
+
 SOURCE = ROOT / "site"
 OUTPUT = ROOT / "_site"
 REPO = "https://github.com/MahdiGraph/iran-split-tunneling"
@@ -124,18 +129,28 @@ GUIDE = (
 )
 SCRIPTS_AND_STYLES = ("site.css", "theme.js", "search.js", "guide.js", "catalog-utils.js", "upstream-worker.js")
 CATALOG_FILES = (
-    ("all.txt", "همهٔ قواعد", "TXT"),
-    ("iran.json", "دادهٔ کامل", "JSON"),
+    ("all.txt", "همهٔ دامنه‌ها و آی‌پی‌ها", "TXT"),
+    ("iran.json", "همهٔ قواعد با گروه‌ها", "JSON"),
     ("domains.txt", "دامنه‌ها", "TXT"),
     ("wildcards.txt", "وایلدکارت‌ها", "TXT"),
+    ("ipv4.txt", "آدرس‌های IPv4", "TXT"),
+    ("ipv6.txt", "آدرس‌های IPv6", "TXT"),
     ("ipv4-cidrs.txt", "بازه‌های IPv4", "TXT"),
     ("ipv6-cidrs.txt", "بازه‌های IPv6", "TXT"),
     ("ip-ranges.txt", "بازه‌های هر دو خانواده", "TXT"),
     ("asns.txt", "فهرست ASN", "TXT"),
     ("network-audit.json", "گزارش بررسی شبکه", "JSON"),
+    ("SHA256SUMS", "جمع‌های کنترلی", "SHA-256"),
+)
+FULL_FILES = (
+    ("v2ray/geosite.dat", "دامنه‌های کامل V2Ray / Xray", "DAT"),
+    ("v2ray/geoip.dat", "آی‌پی‌های کامل V2Ray / Xray", "DAT"),
+    ("curated/all.txt", "گزینش‌شدهٔ ایران", "TXT"),
+    ("curated/iran.json", "گزینش‌شدهٔ ایران", "JSON"),
+)
+LOCAL_V2RAY_FILES = (
     ("v2ray/ir-geosite.dat", "دامنه‌های V2Ray / Xray", "DAT"),
     ("v2ray/ir-geoip.dat", "آی‌پی‌های V2Ray / Xray", "DAT"),
-    ("v2ray/upstream.json", "گروه‌های بالادستی V2Ray", "JSON"),
 )
 
 
@@ -190,14 +205,14 @@ def category_links(prefix, category, entries):
     return "".join(markup)
 
 
-def render_catalog_files(prefix):
+def render_catalog_files(prefix, full):
     return "".join(
         f'<div class="download-row">'
-        f'<a href="{prefix}{filename}">{escape(label)} <bdi>{format_name}</bdi></a>'
+        f'<a href="{prefix}{filename}" download>{escape(label)} <bdi>{format_name}</bdi></a>'
         f'<button type="button" class="catalog-button" data-copy-link="{prefix}{filename}" '
         f'aria-label="کپی لینک {escape(label)}" hidden>کپی لینک</button>'
         f'</div>'
-        for filename, label, format_name in CATALOG_FILES
+        for filename, label, format_name in (*CATALOG_FILES, *(FULL_FILES if full else LOCAL_V2RAY_FILES))
     )
 
 
@@ -209,7 +224,7 @@ def dataset_jsonld(description, stats):
     distributions = [{
         "@type": "DataDownload",
         "encodingFormat": "application/json",
-        "contentUrl": SITE + "iran.json",
+        "contentUrl": SITE + "curated/iran.json",
     }]
     distributions.extend(
         {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": RAW + name}
@@ -265,7 +280,7 @@ def render_header(template, prefix, guide=False):
     )
 
 
-def render_page(template, head, header, data, asset_version, upstream_counts, category=None):
+def render_page(template, head, header, data, asset_version, upstream_counts, full, category=None):
     entries = data["entries"]
     if category:
         label, title, description, intro = PAGES[category]
@@ -324,7 +339,11 @@ def render_page(template, head, header, data, asset_version, upstream_counts, ca
             if category else '<a href="./" aria-current="page">همهٔ مقصدها</a>'
         ),
         category_links=category_links(prefix, category, entries),
-        catalog_files=render_catalog_files(prefix),
+        catalog_files=render_catalog_files(prefix, full),
+        downloads_note=(
+            '<p>TXT فهرست یکتای نشانی‌هاست. برای انتخاب گروه‌های ایران، کشورهای دیگر یا مسدودسازی، از JSON یا DAT استفاده کنید.</p>'
+            if full else ""
+        ),
         count=persian_number(len(shown)),
         overview_label=overview_label,
         overview_count=persian_number(overview_count),
@@ -339,6 +358,11 @@ def render_page(template, head, header, data, asset_version, upstream_counts, ca
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--full", action="store_true", help="build combined downloads from the pinned snapshot")
+    parser.add_argument("--upstream-dir", type=Path, help="build combined downloads from verified local snapshot files")
+    args = parser.parse_args()
+    full = args.full or args.upstream_dir is not None
     template = Template((SOURCE / "index.html").read_text(encoding="utf-8"))
     head = Template((SOURCE / "head.html").read_text(encoding="utf-8"))
     header = Template((SOURCE / "header.html").read_text(encoding="utf-8"))
@@ -352,13 +376,13 @@ def main():
     upstream_counts = (source_counts["geosite.dat"], source_counts["geoip.dat"])
     OUTPUT.mkdir(exist_ok=True)
     (OUTPUT / "index.html").write_text(
-        render_page(template, head, header, data, asset_version, upstream_counts), encoding="utf-8", newline="\n"
+        render_page(template, head, header, data, asset_version, upstream_counts, full), encoding="utf-8", newline="\n"
     )
     for category in PAGES:
         directory = OUTPUT / category
         directory.mkdir(exist_ok=True)
         (directory / "index.html").write_text(
-            render_page(template, head, header, data, asset_version, upstream_counts, category), encoding="utf-8", newline="\n"
+            render_page(template, head, header, data, asset_version, upstream_counts, full, category), encoding="utf-8", newline="\n"
         )
 
     guide_url = SITE + "guide/"
@@ -368,6 +392,8 @@ def main():
         guide.substitute(
             head=render_head(head, "../", *GUIDE, guide_url, "index,follow", asset_version, "guide.js"),
             header=render_header(header, "../", guide=True),
+            geosite="geosite.dat" if full else "ir-geosite.dat",
+            geoip="geoip.dat" if full else "ir-geoip.dat",
         ),
         encoding="utf-8",
         newline="\n",
@@ -382,10 +408,10 @@ def main():
     locations = "\n".join(f"  <url><loc>{escape(link)}</loc></url>" for link in links)
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
-    for filename, _, _ in CATALOG_FILES:
-        target = OUTPUT / filename
-        target.parent.mkdir(exist_ok=True)
-        shutil.copyfile(dataset_path.parent / filename, target)
+    for destination in (OUTPUT, OUTPUT / "curated"):
+        shutil.copytree(dataset_path.parent, destination, dirs_exist_ok=True)
+    if full:
+        build_catalog(data, dataset_path.parent / "v2ray", OUTPUT, args.upstream_dir)
     (OUTPUT / "fonts").mkdir(exist_ok=True)
     for asset in (*SCRIPTS_AND_STYLES, "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):
         shutil.copyfile(SOURCE / asset, OUTPUT / asset)
