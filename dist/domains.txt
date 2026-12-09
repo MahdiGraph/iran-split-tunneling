@@ -152,6 +152,7 @@ cadocat.ir
 cafebazaar.ir
 carpress.ir
 cbi.ir
+cdn.soft98.ir
 centinsur.ir
 chaparnet.com
 chetor.com
@@ -201,6 +202,11 @@ divanedalat.eadl.ir
 divar.ir
 diyareaftab.ir
 dl.farsroid.com
+dl.soft98.ir
+dl2.soft98.ir
+dl2soft98.82.ir.cdn.ir
+dl3.soft98.ir
+dl3soft98.83.ir.cdn.ir
 dlfox.com
 dmk.ir
 docs.hamravesh.com
@@ -272,6 +278,7 @@ fashnews.ir
 fc-perspolis.com
 fcesteghlal.ir
 fidibo.com
+file3.soft98.ir
 filimo.com
 filimo.school
 filmnet.ir
@@ -284,6 +291,7 @@ foodpress.ir
 football360.ir
 footballi.net
 forsatnet.ir
+forum.soft98.ir
 forums.weare.ir
 fstatic.r1-edge-v2.s3mer.net
 fums.ac.ir
@@ -378,6 +386,8 @@ ilna.ir
 imamreza.ac.ir
 ime.co.ir
 imec.ir
+img.soft98.ir
+imgurl.ir
 imidro.gov.ir
 imna.ir
 inn.ir
@@ -496,6 +506,7 @@ liara.zone
 libra-books.com
 limoo.host
 limoonad.com
+linkdoni.soft98.ir
 linkirani.ir
 lisna.ir
 lu.ac.ir
@@ -578,6 +589,8 @@ my.medu.ir
 my.mizbanfa.net
 my.mizbanonline.com
 my.tax.gov.ir
+my.uploadkon.ir
+my.uupload.ir
 mydigipay.com
 myket.ir
 namasha.com
@@ -608,6 +621,7 @@ novininsurance.com
 okala.com
 okcs.com
 okian.ai
+old.picofile.com
 omidbank.ir
 ompfinex.com
 order.persiantools.com
@@ -661,6 +675,7 @@ petzip.ir
 pezeshk24.com
 pgu.ac.ir
 picofile.com
+picoup.ir
 pishgaman.net
 pishgamweb.net
 pnu.ac.ir
@@ -729,7 +744,18 @@ rtl-theme.com
 rubika.ir
 rums.ac.ir
 runflare.com
+s10.picofile.com
+s11.picofile.com
+s2.picofile.com
+s3.picofile.com
 s3mer.net
+s4.picofile.com
+s5.picofile.com
+s6.picofile.com
+s6.uupload.ir
+s7.picofile.com
+s8.picofile.com
+s9.picofile.com
 saba.host
 sabayesalamat.ir
 sabteahval.ir
@@ -914,6 +940,7 @@ uok.ac.ir
 uoz.ac.ir
 upera.tv
 uploadkon.ir
+uplod.ir
 upmusics.com
 urmia.ac.ir
 usb.ac.ir
@@ -1036,6 +1063,7 @@ www.icana.ir
 www.ifnaa.ir
 www.ilna.ir
 www.imec.ir
+www.imgurl.ir
 www.imidro.gov.ir
 www.inn.ir
 www.insf.org
@@ -1143,6 +1171,7 @@ www.shoma-weekly.ir
 www.shomalnews.com
 www.siasatrooz.ir
 www.smtnews.ir
+www.soft98.ir
 www.taadolnewspaper.ir
 www.tabnak.ir
 www.tala.ir
@@ -1156,6 +1185,8 @@ www.time.ir
 www.tinn.ir
 www.unp.ir
 www.upera.tv
+www.uploadkon.ir
+www.uupload.ir
 www.webramz.com
 www.yasdl.com
 www.yazdinews.ir

@@ -370,6 +370,7 @@ ilna.ir
 imamreza.ac.ir
 ime.co.ir
 imec.ir
+imgurl.ir
 imidro.gov.ir
 imna.ir
 inn.ir
@@ -569,6 +570,8 @@ my.medu.ir
 my.mizbanfa.net
 my.mizbanonline.com
 my.tax.gov.ir
+my.uploadkon.ir
+my.uupload.ir
 mydigipay.com
 myket.ir
 namasha.com
@@ -599,6 +602,7 @@ novininsurance.com
 okala.com
 okcs.com
 okian.ai
+old.picofile.com
 omidbank.ir
 ompfinex.com
 order.persiantools.com
@@ -650,6 +654,7 @@ petzip.ir
 pezeshk24.com
 pgu.ac.ir
 picofile.com
+picoup.ir
 pishgaman.net
 pishgamweb.net
 pnu.ac.ir
@@ -717,6 +722,17 @@ rtl-theme.com
 rubika.ir
 rums.ac.ir
 runflare.com
+s10.picofile.com
+s11.picofile.com
+s2.picofile.com
+s3.picofile.com
+s4.picofile.com
+s5.picofile.com
+s6.picofile.com
+s6.uupload.ir
+s7.picofile.com
+s8.picofile.com
+s9.picofile.com
 saba.host
 sabayesalamat.ir
 sabteahval.ir
@@ -896,6 +912,7 @@ uok.ac.ir
 uoz.ac.ir
 upera.tv
 uploadkon.ir
+uplod.ir
 upmusics.com
 urmia.ac.ir
 usb.ac.ir
@@ -1018,6 +1035,7 @@ www.icana.ir
 www.ifnaa.ir
 www.ilna.ir
 www.imec.ir
+www.imgurl.ir
 www.imidro.gov.ir
 www.inn.ir
 www.insf.org
@@ -1138,6 +1156,8 @@ www.time.ir
 www.tinn.ir
 www.unp.ir
 www.upera.tv
+www.uploadkon.ir
+www.uupload.ir
 www.webramz.com
 www.yasdl.com
 www.yazdinews.ir

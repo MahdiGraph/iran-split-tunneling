@@ -12,6 +12,10 @@ for public reports and the [security policy](SECURITY.md) for private reports.
 دسته، دلیل و منبع عمومی را اضافه کنید. برای ضرورت خروجی ایران شواهد قابل بررسی
 ارائه کنید. برای دادهٔ حساس از [مسیر گزارش خصوصی](SECURITY.md) استفاده کنید.
 
+برای دامنهٔ اختصاصی سرویس، پس از بررسی DNS عمومی، دامنهٔ دقیق و قاعدهٔ زیردامنه
+را کنار هم ثبت کنید. برای دامنهٔ اشتراکی، پاسخ‌های ترکیبی ایران و خارج، یا
+زیردامنه‌هایی که نیاز مسیریابی متفاوتی دارند، قواعد دقیق را ثبت کنید.
+
 ## Evidence and scope / شواهد و دامنهٔ پوشش
 
 - **`required`** needs public supporting evidence about the specific hostname,
@@ -23,9 +27,11 @@ for public reports and the [security policy](SECURITY.md) for private reports.
 - **`unknown`** preserves uncertainty where the service is public and there is
   a clear reason to consider Iranian routing. Use this when ownership or the
   provider's public service is established but the routing benefit is unclear.
-- Prefer an exact hostname or the smallest verified network that serves the
-  public feature. Justify the full scope of a wildcard. Include IPs or CIDRs
-  only when evidence establishes a service-specific, public routing use case.
+- For a public service on its own registered domain, keep the exact hostname
+  and normally include a wildcard for its subdomains after checking the
+  operator and public DNS. Use exact rules for shared hosting suffixes, mixed
+  domestic and foreign endpoints, or features with distinct routing needs.
+  Include IPs or CIDRs only when evidence establishes a public routing use case.
   Registry allocation, geolocation, and DNS answers alone provide insufficient
   evidence. Use only public sources and factual identifiers that may be shared.
 - For public hosting prefixes, check the announced BGP origin, the provider's
