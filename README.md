@@ -49,4 +49,6 @@ jq -c '.entries[] | select(.necessity == "required" or .necessity == "recommende
 
 داده‌ها تحت [CC BY 4.0](data/LICENSE) و کد و مستندات تحت [MIT](LICENSE) منتشر می‌شوند.
 
+[منابع بالادستی و روش بررسی دامنه‌ها](data/SOURCES.md)
+
 </div>

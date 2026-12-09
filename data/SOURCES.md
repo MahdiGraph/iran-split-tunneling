@@ -1,0 +1,51 @@
+# منابع بالادستی دامنه‌ها
+
+نشانی‌ها و نام مؤسسه‌ها از چند فهرست عمومی استخراج و به قواعد دقیق دامنه تبدیل شدند. برای هر ورودی، پیوند وب‌سایت عمومی و منابع مرتبط در فیلد `references` داده ثبت شده است.
+
+- [Iran Hosted Domains](https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt) برای تطبیق نام دامنه با فهرست میزبانی ایران. [مجوز MIT](https://github.com/bootmortis/iran-hosted-domains/blob/43b6079ef7abee44cd572630f3bcaf4f19adcf08/LICENSE)
+- [V2Fly Domain List Community](https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-ir) برای دامنه‌های موضوعی ایران. [مجوز MIT](https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/LICENSE)
+- [Hipo University Domains](https://github.com/Hipo/university-domains-list/blob/90b1067126ef2726fb087b965dae5991a5a9777b/world_universities_and_domains.json) برای دامنه و نام دانشگاه‌ها. [مجوز MIT](https://github.com/Hipo/university-domains-list/blob/90b1067126ef2726fb087b965dae5991a5a9777b/LICENSE.txt)
+- [IranianBanks](https://github.com/mehrnet/IranianBanks/blob/eaaa56ee8a9a777271bc375df100182aab44558d/data/banks.json) برای نشانی مؤسسه‌های بانکی. [مجوز MIT](https://github.com/mehrnet/IranianBanks/blob/eaaa56ee8a9a777271bc375df100182aab44558d/LICENSE)
+- [Iranian Internal Domains](https://github.com/amirmojiry/IranianInternalDomains/blob/bc702e42628dcd1e0745665a8600c979dc086595/list.txt) برای پیدا کردن مقصدهای خدمات عمومی. [مجوز MIT](https://github.com/amirmojiry/IranianInternalDomains/blob/bc702e42628dcd1e0745665a8600c979dc086595/LICENSE)
+- [Iranian Vue.js Companies](https://github.com/ms-fadaei/iranian-vuejs-companies/blob/a612e835da64b883d86ff2320e8f18f66913d196/README.md) برای پیدا کردن وب‌سایت شرکت‌ها و خدمات. [مجوز MIT](https://github.com/ms-fadaei/iranian-vuejs-companies/blob/a612e835da64b883d86ff2320e8f18f66913d196/LICENSE)
+- [APIs made in Iran](https://github.com/MahdiMajidzadeh/APIs-made-in-Iran/blob/d3202931928e9bacc3f08aa9042cbf3fcefeca07/README.md) برای شناسایی دامنهٔ عمومی ارائه‌دهندگان خدمات. [مجوز MIT](https://github.com/MahdiMajidzadeh/APIs-made-in-Iran/blob/d3202931928e9bacc3f08aa9042cbf3fcefeca07/LICENSE)
+
+### روش بررسی
+
+نشانی‌های تکراری، نام‌های مستعار قدیمی و مقصدهایی که قاعدهٔ زیردامنهٔ قبلی پوشش می‌داد، از اضافه‌ها کنار گذاشته شدند. برای شناسایی نشانی فعلی از وب‌سایت رسمی، پاسخ DNS عمومی و فهرست موضوعی یا سازمانی مرتبط استفاده شد. بعضی فهرست‌های بالا دادهٔ مشترک دارند، مانند استفادهٔ Iran Hosted Domains از V2Fly.
+
+این بررسی نام میزبان و کاربرد عمومی را پوشش می‌دهد. وضعیت ضرورت خروجی ایران برای هر قاعده با شواهد مخصوص همان مسیر تعیین می‌شود.
+
+### Upstream MIT notices
+
+The following copyright notices apply to material adapted from the respective upstream sources.
+
+```text
+Copyright (c) 2022 bootmortis
+Copyright (c) 2018-2019 V2Ray
+Copyright (c) 2014-2025 Hipo
+Copyright (c) 2026 MehrNet (https://mehrnet.com)
+Copyright (c) 2021 Amirhossein Mojiri Foroushani
+Copyright (c) 2022 Mohammad Saleh Fadaei
+Copyright (c) 2017 Hamed Saeedifard
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
