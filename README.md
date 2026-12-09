@@ -20,6 +20,7 @@
 | [IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4.txt) · [IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6.txt) | آدرس‌های منفرد |
 | [بازه‌های IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4-cidrs.txt) · [بازه‌های IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6-cidrs.txt) · [همهٔ بازه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ip-ranges.txt) | بازه‌های CIDR تأییدشده |
 | [ASNها](https://mahdigraph.github.io/iran-split-tunneling/asns.txt) · [گزارش شبکه](https://mahdigraph.github.io/iran-split-tunneling/network-audit.json) | ASNهای یکتای پاسخ‌های ایرانی و اپراتورهای تأییدشده، همراه با شواهد تاریخ‌دار DNS، ثبت IP و اعلان BGP |
+| [GeoSite](https://mahdigraph.github.io/iran-split-tunneling/v2ray/ir-geosite.dat) · [GeoIP](https://mahdigraph.github.io/iran-split-tunneling/v2ray/ir-geoip.dat) | فایل‌های دامنه و آی‌پی برای V2Ray و Xray |
 | [آمار](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [SHA-256](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/SHA256SUMS) | تعداد قواعد بر اساس نوع، دسته و ضرورت، و جمع‌های کنترلی |
 
 فایل‌های متنی در پوشه‌های [ضروری](dist/required)، [توصیه‌شده](dist/recommended) و [نامشخص](dist/unknown) نیز در دسترس‌اند. هر فایل متنی یک مقصد در هر خط دارد. فایل خالی یعنی هیچ مقصد تأییدشده‌ای در آن گروه وجود ندارد. [بازه‌های عمومی میزبانی](https://mahdigraph.github.io/iran-split-tunneling/hosting/) بر اساس ثبت عمومی اپراتور و اعلان BGP بررسی می‌شوند. [فایل دادهٔ اصلی](data/entries.json) قابل ویرایش است و فایل‌های انتشار از روی آن تولید می‌شوند.
@@ -44,6 +45,19 @@ jq -c '.entries[] | select(.necessity == "required" or .necessity == "recommende
 - **WireGuard**. `AllowedIPs` مقصدهایی را تعیین می‌کند که به همتای WireGuard فرستاده می‌شوند. برای استثنا کردن مقصدها از تونل خارجی، سیاست مسیریابی سیستم‌عامل یا روتر را تنظیم کنید. اگر مسیر ایرانی خودش یک تونل WireGuard است، مقصدها باید در مسیر و تنظیمات همان همتا پوشش داده شوند. [مستندات WireGuard](https://www.wireguard.com/#cryptokey-routing)
 - **IPv4 و IPv6**. مسیر و DNS هر دو خانواده را بررسی کنید. یک قانون IPv4 جلوی استفادهٔ برنامه از مسیر پیش‌فرض IPv6 را نمی‌گیرد.
 - **حریم خصوصی**. خروج مستقیم ممکن است آی‌پی عمومی واقعی شما را به مقصد نشان دهد. خروجی ایران در دسترسی، ورود، پرداخت و پخش تضمین عمومی ایجاد نمی‌کند. نام میزبان و نشانی رسمی پرداخت را مستقل از قواعد مسیریابی بررسی کنید.
+
+## V2Ray و Xray
+
+فایل‌های `ir-geosite.dat` و `ir-geoip.dat` را در پوشهٔ فایل‌های دادهٔ کلاینت قرار دهید. برای دامنه‌ها از `ext:ir-geosite.dat:ir-split-tunneling` و برای IP از `ext:ir-geoip.dat:ir-split-tunneling` استفاده کنید. قاعدهٔ دامنه و IP را جداگانه در `routing.rules` قرار دهید و تگ خروجی مسیر ایران را انتخاب کنید. [راهنمای فارسی و نمونهٔ قابل کپی](https://mahdigraph.github.io/iran-split-tunneling/guide/#v2ray)
+
+نسخهٔ کامل، همهٔ گروه‌های GeoSite و GeoIP نسخهٔ ثابت‌شدهٔ Chocolate4U را با تگ‌های اصلی و گروه‌های این پروژه در دو فایل `geosite.dat` و `geoip.dat` جمع می‌کند. ساخت در مرورگر یا از ریشهٔ مخزن با Python 3.11 به بالا در دسترس است. برای اجرای آفلاین، مسیر فایل‌های اصلی همان نسخه را با `--upstream-dir` بدهید. [ساخت نسخهٔ کامل در مرورگر](https://mahdigraph.github.io/iran-split-tunneling/guide/#v2ray) · [گروه‌ها، نسخه و SHA-256 بالادست](dist/v2ray/upstream.json) · [آرشیو همهٔ خروجی‌های Chocolate4U](https://github.com/Chocolate4U/Iran-v2ray-rules/archive/40bb165ca3a830f7f3fc7b6eeb2703a1b613ce5b.zip)
+
+```sh
+python3 build.py
+python3 v2ray_data.py
+```
+
+فایل‌های کامل در `v2ray-full/` ساخته می‌شوند. در این فایل‌ها تگ `ir-split-tunneling` قواعد این پروژه و تگ‌هایی مثل `ir` و `category-ir` گروه‌های بالادستی را انتخاب می‌کنند.
 
 ## مشارکت و مجوز
 

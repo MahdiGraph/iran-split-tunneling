@@ -240,7 +240,8 @@ class DatasetTests(unittest.TestCase):
     def test_cli_build_and_check(self):
         for name in ("data", "schema", "vendor"):
             shutil.copytree(build.ROOT / name, self.root / name)
-        shutil.copyfile(build.ROOT / "build.py", self.root / "build.py")
+        for name in ("build.py", "v2ray_data.py"):
+            shutil.copyfile(build.ROOT / name, self.root / name)
         script = self.root / "build.py"
         for flags, status in ((["--check"], 1), ([], 0), (["--check"], 0)):
             result = subprocess.run([sys.executable, str(script), *flags], capture_output=True, text=True)

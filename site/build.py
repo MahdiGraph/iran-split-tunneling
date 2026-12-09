@@ -133,6 +133,9 @@ CATALOG_FILES = (
     ("ip-ranges.txt", "بازه‌های هر دو خانواده", "TXT"),
     ("asns.txt", "فهرست ASN", "TXT"),
     ("network-audit.json", "گزارش بررسی شبکه", "JSON"),
+    ("v2ray/ir-geosite.dat", "دامنه‌های V2Ray / Xray", "DAT"),
+    ("v2ray/ir-geoip.dat", "آی‌پی‌های V2Ray / Xray", "DAT"),
+    ("v2ray/upstream.json", "گروه‌های بالادستی V2Ray", "JSON"),
 )
 
 
@@ -211,6 +214,10 @@ def dataset_jsonld(description, stats):
     distributions.extend(
         {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": RAW + name}
         for name in ["all.txt", "ip-ranges.txt", *(name for kind, name in text_lists.items() if stats["by_type"][kind])]
+    )
+    distributions.extend(
+        {"@type": "DataDownload", "encodingFormat": "application/octet-stream", "contentUrl": SITE + "v2ray/" + name}
+        for name in ("ir-geosite.dat", "ir-geoip.dat")
     )
     dataset = {
         "@context": "https://schema.org",
@@ -347,7 +354,9 @@ def main():
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
     for filename, _, _ in CATALOG_FILES:
-        shutil.copyfile(dataset_path.with_name(filename), OUTPUT / filename)
+        target = OUTPUT / filename
+        target.parent.mkdir(exist_ok=True)
+        shutil.copyfile(dataset_path.parent / filename, target)
     (OUTPUT / "fonts").mkdir(exist_ok=True)
     for asset in (*SCRIPTS_AND_STYLES, "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):
         shutil.copyfile(SOURCE / asset, OUTPUT / asset)

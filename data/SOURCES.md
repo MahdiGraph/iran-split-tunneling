@@ -27,6 +27,12 @@
 
 گزارش میان پاسخ ایرانی، پاسخ خارجی، ترکیب هر دو و اختلاف شواهد فرق می‌گذارد. برای مقصدهای پشت CDN، بررسی به لبهٔ عمومی‌ای مربوط است که DNS برمی‌گرداند. فایل ASN مبدأهای یکتای پاسخ‌های دارای شواهد ایرانی و ASN اپراتورهایی را دارد که ثبت RIPE و اعلان فعال BGP آن‌ها جداگانه تأیید شده‌اند. حدود بازه، ثبت ایرانی و کاربرد سازمانی یا میزبانی پیش از افزودن هر CIDR بررسی می‌شوند.
 
+### خروجی V2Ray و Xray
+
+فایل‌های `ir-geosite.dat` و `ir-geoip.dat` از دادهٔ گزینش‌شدهٔ پروژه و بر اساس تعریف Protobuf ابزار V2Ray تولید می‌شوند. [تعریف قالب GeoSite و GeoIP](https://github.com/v2fly/v2ray-core/blob/v5.57.0/app/router/routercommon/common.proto)
+
+نسخهٔ کامل، فایل‌های بالادستی Chocolate4U را با SHA-256 نسخهٔ ثبت‌شده تطبیق می‌دهد و گروه‌های گزینش‌شده را به آن‌ها اضافه می‌کند. داده‌های بالادستی هنگام ساخت مستقیماً از منبع دریافت می‌شوند و تابع مجوزهای همان منابع‌اند. [نسخه و گروه‌های بالادستی](v2ray-upstream.json) · [مجوز پروژهٔ Chocolate4U](https://github.com/Chocolate4U/Iran-v2ray-rules/blob/676695ea3b4c95d5cf48a7c4e2e718bac5b8a099/LICENSE) · [منابع و مجوزهای دادهٔ Chocolate4U](https://github.com/Chocolate4U/Iran-v2ray-rules/blob/676695ea3b4c95d5cf48a7c4e2e718bac5b8a099/README.md#sources)
+
 ### Upstream MIT notices
 
 The following copyright notices apply to material adapted from the respective upstream sources.

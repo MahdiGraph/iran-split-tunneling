@@ -23,6 +23,7 @@ $header
                 <a href="#mikrotik">میکروتیک RouterOS 7</a>
                 <a href="#systems">ویندوز، مک و موبایل</a>
                 <a href="#other-tools">OpenVPN، OpenWrt و قواعد دامنه</a>
+                <a href="#v2ray">V2Ray و Xray</a>
                 <a href="#verify">آزمون و عیب‌یابی</a>
             </nav>
         </aside>
@@ -181,6 +182,30 @@ route 203.0.113.0 255.255.255.0 vpn_gateway</code></pre>
   - MATCH,VPN</code></pre>
                 </div>
                 <p class="guide-sources"><a href="https://wiki.metacubex.one/en/config/rules/">قواعد مسیریابی Mihomo</a></p>
+            </section>
+            <section id="v2ray" class="guide-section" aria-labelledby="v2ray-title">
+                <h2 id="v2ray-title">V2Ray و Xray</h2>
+                <p>فایل‌های دامنه و آی‌پی این پروژه را در پوشهٔ فایل‌های دادهٔ کلاینت قرار دهید. در نمونهٔ زیر، <bdi><code>direct</code></bdi> باید تگ خروجی فعال شما برای مسیر ایران باشد. قواعد دامنه و آی‌پی را جداگانه و بالاتر از قاعدهٔ عمومی در <bdi><code>routing.rules</code></bdi> بگذارید.</p>
+                <ul class="guide-downloads" aria-label="فایل‌های V2Ray و Xray">
+                    <li><a href="../v2ray/ir-geosite.dat" download>دانلود دامنه‌های پروژه</a></li>
+                    <li><a href="../v2ray/ir-geoip.dat" download>دانلود آی‌پی‌های پروژه</a></li>
+                    <li><a href="../v2ray/upstream.json">فهرست گروه‌ها و نسخهٔ Chocolate4U</a></li>
+                </ul>
+                <div class="guide-example">
+                    <div><span>دو قاعده برای بخش routing.rules</span><button class="catalog-button" type="button" hidden>کپی</button></div>
+                    <pre dir="ltr" tabindex="0"><code>[
+  { "type": "field", "domain": ["ext:ir-geosite.dat:ir-split-tunneling"], "outboundTag": "direct" },
+  { "type": "field", "ip": ["ext:ir-geoip.dat:ir-split-tunneling"], "outboundTag": "direct" }
+]</code></pre>
+                </div>
+                <h3>نسخهٔ کامل همراه با Chocolate4U</h3>
+                <p>ساخت بستهٔ کامل در مرورگر، نسخهٔ ثابت‌شدهٔ Chocolate4U را از منبعش دریافت می‌کند و گروه‌های این پروژه را به آن می‌افزاید. در فایل‌های کامل، گروه‌های بالادستی مثل <bdi><code>ir</code></bdi> و فهرست‌های مسدودسازی را با تگ خودشان انتخاب کنید. برای استفاده از گروه این پروژه در فایل‌های کامل، در نمونه نام‌ها را به <bdi><code>geosite.dat</code></bdi> و <bdi><code>geoip.dat</code></bdi> تغییر دهید.</p>
+                <div class="v2ray-actions" data-v2ray-manifest="../v2ray/upstream.json" hidden>
+                    <button class="catalog-button" type="button" data-v2ray-file="geosite.dat" data-local-file="../v2ray/ir-geosite.dat">ساخت geosite.dat کامل</button>
+                    <button class="catalog-button" type="button" data-v2ray-file="geoip.dat" data-local-file="../v2ray/ir-geoip.dat">ساخت geoip.dat کامل</button>
+                    <p role="status"></p>
+                </div>
+                <p class="guide-sources"><a href="https://github.com/MahdiGraph/iran-split-tunneling#v2ray-و-xray">ساخت از خط فرمان</a><a href="https://www.v2fly.org/en_US/config/routing.html">قواعد V2Ray</a><a href="https://xtls.github.io/en/config/routing.html">قواعد Xray</a></p>
             </section>
             <section id="verify" class="guide-section" aria-labelledby="verify-title">
                 <h2 id="verify-title">آزمون مسیر و عیب‌یابی</h2>

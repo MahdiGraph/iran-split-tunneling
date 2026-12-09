@@ -16,6 +16,7 @@ Conventional Iran GeoIP datasets organize address space by geography. This proje
 | [Exact domains](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/domains.txt) · [Wildcards](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/wildcards.txt) | Separate hostname and subdomain rules |
 | [IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4.txt) · [IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6.txt) | Individual IP addresses |
 | [IPv4 CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4-cidrs.txt) · [IPv6 CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6-cidrs.txt) · [All CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ip-ranges.txt) | Verified service-specific prefixes |
+| [GeoSite](https://mahdigraph.github.io/iran-split-tunneling/v2ray/ir-geosite.dat) · [GeoIP](https://mahdigraph.github.io/iran-split-tunneling/v2ray/ir-geoip.dat) | V2Ray and Xray domain and IP assets |
 | [Statistics](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [SHA-256](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/SHA256SUMS) | Totals by type, category, and necessity, plus output checksums |
 
 The text files are also available for the [required](dist/required), [recommended](dist/recommended), and [unknown](dist/unknown) subsets. Text files contain one rule per line. Empty files are zero bytes. [Public hosting prefixes](https://mahdigraph.github.io/iran-split-tunneling/hosting/) are checked against operator registration and BGP announcements. Edit the [canonical dataset](data/entries.json) to change rules. Published outputs are generated from it.
@@ -40,6 +41,12 @@ jq -c '.entries[] | select(.necessity == "required" or .necessity == "recommende
 - **WireGuard.** `AllowedIPs` maps outbound destinations to a WireGuard peer and also checks inbound source addresses. Use policy routing on your host or router to direct selected destinations away from a foreign tunnel. If the Iranian path itself uses WireGuard, its peer and route configuration must cover the relevant destinations. [WireGuard cryptokey routing](https://www.wireguard.com/#cryptokey-routing)
 - **IPv4 and IPv6.** Check both families and DNS handling so an application does not fall back to an unintended default path.
 - **Privacy and access.** A direct route can reveal your real public IP to the destination. Access, sign-in, payments, and playback also depend on the service, account, and network. Verify official payment hostnames independently of your routing rules.
+
+## V2Ray and Xray
+
+Place `ir-geosite.dat` and `ir-geoip.dat` in the client's asset directory. Use `ext:ir-geosite.dat:ir-split-tunneling` in a domain rule and `ext:ir-geoip.dat:ir-split-tunneling` in a separate IP rule. Choose the outbound tag for your Iranian route. [V2Ray routing documentation](https://www.v2fly.org/en_US/config/routing.html) · [Xray routing documentation](https://xtls.github.io/en/config/routing.html)
+
+Build `geosite.dat` and `geoip.dat` with the pinned Chocolate4U snapshot in the browser or with `python3 build.py` followed by `python3 v2ray_data.py`. The full files retain every upstream group and add the curated groups under `ir-split-tunneling`. Local output goes to `v2ray-full/`. Pass `--upstream-dir` to read a verified copy of the pinned upstream inputs from disk. [Browser downloads](https://mahdigraph.github.io/iran-split-tunneling/guide/#v2ray) · [Upstream groups and SHA-256 checksums](dist/v2ray/upstream.json)
 
 ## Contribute
 

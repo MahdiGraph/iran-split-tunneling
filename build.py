@@ -15,6 +15,8 @@ from tempfile import NamedTemporaryFile
 import unicodedata
 from urllib.parse import urlsplit
 
+from v2ray_data import group_sizes, routing_assets
+
 ROOT = Path(__file__).resolve().parent
 SCHEMA_VERSION = 1
 TYPES_TO_MATCH = {
@@ -294,7 +296,7 @@ def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
-def distribution(entries, schema, network_audit=None):
+def distribution(entries, schema, network_audit=None, v2ray_upstream=None):
     properties = schema["$defs"]["entry"]["properties"]
     stats = {"total_entries": len(entries)}
     for field in ("type", "category", "necessity"):
@@ -312,6 +314,20 @@ def distribution(entries, schema, network_audit=None):
         }),
         "stats.json": json_bytes(stats),
     }
+    v2ray_assets = routing_assets(entries)
+    outputs.update(v2ray_assets)
+    if v2ray_upstream is not None:
+        outputs["v2ray/upstream.json"] = json_bytes({
+            **v2ray_upstream,
+            "local_files": {
+                name.rsplit("/", 1)[1]: {
+                    "bytes": len(contents),
+                    "sha256": hashlib.sha256(contents).hexdigest(),
+                    "groups": group_sizes(contents),
+                }
+                for name, contents in v2ray_assets.items()
+            },
+        })
     if network_audit is not None:
         if not isinstance(network_audit, dict) or network_audit.get("schema_version") != 1:
             raise ValueError("expected a version 1 network audit")
@@ -388,7 +404,8 @@ def main():
         schema = read_json(ROOT / "schema/entries.schema.json")
         entries = load_entries(ROOT / "data/entries.json", schema)
         network_audit = read_json(ROOT / "data/network-audit.json")
-        outputs, stats = distribution(entries, schema, network_audit)
+        v2ray_upstream = read_json(ROOT / "data/v2ray-upstream.json")
+        outputs, stats = distribution(entries, schema, network_audit, v2ray_upstream)
         update_distribution(ROOT / "dist", outputs, args.check)
     except (OSError, ValueError, RecursionError) as exc:
         print(f"Build error: {exc}", file=sys.stderr)
