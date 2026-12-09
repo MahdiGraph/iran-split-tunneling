@@ -9,12 +9,12 @@
   "description": "Curated destination rules for routing selected public services through Iranian egress.",
   "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
   "stats": {
-    "total_entries": 1140,
+    "total_entries": 1184,
     "by_type": {
-      "domain": 443,
+      "domain": 474,
       "wildcard": 37,
       "ipv4": 0,
-      "ipv4_cidr": 635,
+      "ipv4_cidr": 648,
       "ipv6": 0,
       "ipv6_cidr": 25
     },
@@ -33,20 +33,20 @@
       "telecommunications": 9,
       "isp": 8,
       "cdn": 16,
-      "hosting": 575,
+      "hosting": 588,
       "dns": 3,
-      "media": 18,
-      "streaming": 11,
+      "media": 22,
+      "streaming": 13,
       "news": 44,
       "social": 12,
       "utilities": 1,
       "public-services": 5,
-      "other": 0
+      "other": 25
     },
     "by_necessity": {
       "required": 5,
-      "recommended": 682,
-      "unknown": 453
+      "recommended": 696,
+      "unknown": 483
     }
   },
   "entries": [
@@ -372,6 +372,38 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "androidha.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Androidha",
+      "name_fa": "اندرویدها",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Androidha. The canonical service is published at www.androidha.com. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به اندرویدها برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.androidha.com است.",
+      "references": [
+        "https://dns.google/resolve?name=androidha.com&type=A",
+        "https://www.androidha.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "androidino.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Androidino",
+      "name_fa": "اندرویدینو",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Androidino. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی اندرویدینو برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://androidino.com/",
+        "https://dns.google/resolve?name=androidino.com&type=A"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "anten.ir",
       "type": "domain",
       "match": "exact",
@@ -535,6 +567,38 @@
         "https://www.arvancloud.ir/en/"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "asandownload.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Asan Download",
+      "name_fa": "آسان دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Asan Download. The canonical service is published at asandownload.ir. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به آسان دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس asandownload.ir است.",
+      "references": [
+        "https://asandownload.ir/",
+        "https://dns.google/resolve?name=asandownload.com&type=A"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "asandownload.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Asan Download",
+      "name_fa": "آسان دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Asan Download. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی آسان دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://asandownload.ir/",
+        "https://dns.google/resolve?name=asandownload.ir&type=A"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "asanpardakht.com",
@@ -1603,6 +1667,72 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "doostihaa.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Doostihaa",
+      "name_fa": "دوستی‌ها",
+      "category": "media",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Doostihaa. The canonical service is published at www.doostihaa.com. Public media catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به دوستی‌ها برای انتشار و دانلود محتوا برای کاربران ایران. نشانی رسمی سرویس www.doostihaa.com است.",
+      "references": [
+        "https://dns.google/resolve?name=doostihaa.com&type=A",
+        "https://t.me/s/doostihair",
+        "https://www.doostihaa.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "download.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Download.ir",
+      "name_fa": "دانلود دات آی‌آر (دانلود فارسی)",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Download.ir. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی دانلود دات آی‌آر (دانلود فارسی) برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=download.ir&type=A",
+        "https://download.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "downloadha.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Downloadha",
+      "name_fa": "دانلودها",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Downloadha. The canonical service is published at www.downloadha.com. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به دانلودها برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.downloadha.com است.",
+      "references": [
+        "https://dns.google/resolve?name=downloadha.com&type=A",
+        "https://www.downloadha.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "downloadly.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Downloadly",
+      "name_fa": "دانلودلی",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Downloadly. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی دانلودلی برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=downloadly.ir&type=A",
+        "https://downloadly.ir/",
+        "https://github.com/amirmojiry/IranianInternalDomains/blob/bc702e42628dcd1e0745665a8600c979dc086595/list.txt"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "drnext.ir",
       "type": "domain",
       "match": "exact",
@@ -1967,6 +2097,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "farsroid.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Farsroid",
+      "name_fa": "فارسروید",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Farsroid. The canonical service is published at www.farsroid.com. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به فارسروید برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.farsroid.com است.",
+      "references": [
+        "https://dns.google/resolve?name=farsroid.com&type=A",
+        "https://www.farsroid.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "fidibo.com",
       "type": "domain",
       "match": "exact",
@@ -2113,6 +2259,22 @@
         "https://github.com/Hipo/university-domains-list/blob/90b1067126ef2726fb087b965dae5991a5a9777b/world_universities_and_domains.json",
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://www.gau.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "getandroid.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "GetAndroid",
+      "name_fa": "گت‌اندروید",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for GetAndroid. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی گت‌اندروید برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=getandroid.ir&type=A",
+        "https://getandroid.ir/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -2773,6 +2935,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-news-ir",
         "https://iqna.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "ir-dl.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "IR-DL",
+      "name_fa": "ایرانیان دانلود",
+      "category": "media",
+      "necessity": "unknown",
+      "reason": "Public destination for IR-DL. Public media catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی ایرانیان دانلود برای انتشار و دانلود محتوا برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=ir-dl.com&type=A",
+        "https://ir-dl.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -3925,6 +4103,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "mihandownload.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Mihan Download",
+      "name_fa": "میهن دانلود",
+      "category": "media",
+      "necessity": "unknown",
+      "reason": "Public destination for Mihan Download. Public media catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی میهن دانلود برای انتشار و دانلود محتوا برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=mihandownload.com&type=A",
+        "https://mihandownload.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "mihanwebhost.com",
       "type": "domain",
       "match": "exact",
@@ -4521,6 +4715,71 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "p30day.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "P30Day",
+      "name_fa": "پی‌سی دی",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for P30Day. The canonical service is published at www.p30day.ir. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به پی‌سی دی برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.p30day.ir است.",
+      "references": [
+        "https://dns.google/resolve?name=p30day.com&type=A",
+        "https://www.p30day.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "p30day.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "P30Day",
+      "name_fa": "پی‌سی دی",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for P30Day. The canonical service is published at www.p30day.ir. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به پی‌سی دی برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.p30day.ir است.",
+      "references": [
+        "https://dns.google/resolve?name=p30day.ir&type=A",
+        "https://www.p30day.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "p30download.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "P30Download",
+      "name_fa": "پی‌سی دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for P30Download. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی پی‌سی دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=p30download.ir&type=A",
+        "https://github.com/amirmojiry/IranianInternalDomains/blob/bc702e42628dcd1e0745665a8600c979dc086595/list.txt",
+        "https://p30download.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "p30world.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "P30World",
+      "name_fa": "پی‌سی ورلد",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for P30World. The canonical service is published at www.p30world.com. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به پی‌سی ورلد برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.p30world.com است.",
+      "references": [
+        "https://dns.google/resolve?name=p30world.com&type=A",
+        "https://www.p30world.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "pana.ir",
       "type": "domain",
       "match": "exact",
@@ -4534,6 +4793,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-news-ir",
         "https://www.pana.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "parandco.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Parand",
+      "name_fa": "پرند استور",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Parand. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی پرند استور برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=parandco.com&type=A",
+        "https://parandco.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -4636,6 +4911,22 @@
         "https://parspack.com/"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "patoghu.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Patoghu",
+      "name_fa": "پاتوق یو",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Patoghu. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی پاتوق یو برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=patoghu.com&type=A",
+        "https://patoghu.com/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "payping.ir",
@@ -5491,6 +5782,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "sarzamindownload.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Sarzamin Download",
+      "name_fa": "سرزمین دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Sarzamin Download. The canonical service is published at www.sarzamindownload.com. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به سرزمین دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.sarzamindownload.com است.",
+      "references": [
+        "https://dns.google/resolve?name=sarzamindownload.com&type=A",
+        "https://www.sarzamindownload.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "sb24.ir",
       "type": "domain",
       "match": "exact",
@@ -6194,6 +6501,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-news-ir",
         "https://snn.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "soft98.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Soft98",
+      "name_fa": "سافت ۹۸",
+      "category": "other",
+      "necessity": "recommended",
+      "reason": "Official software download catalog. Soft98 identifies its traffic as domestic on its website.",
+      "reason_fa": "وب‌سایت رسمی دانلود نرم‌افزار سافت ۹۸، با اعلام ترافیک داخلی در صفحهٔ اصلی.",
+      "references": [
+        "https://dns.google/resolve?name=soft98.ir&type=A",
+        "https://soft98.ir/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -7041,6 +7364,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "upera.tv",
+      "type": "domain",
+      "match": "exact",
+      "name": "Upera",
+      "name_fa": "آپرا",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Public destination for Upera. Public video streaming service for Iranian users.",
+      "reason_fa": "مقصد عمومی آپرا برای تماشای آنلاین برای کاربران ایران.",
+      "references": [
+        "https://cafebazaar.ir/app/techera.upera.app",
+        "https://dns.google/resolve?name=upera.tv&type=A",
+        "https://upera.tv/app"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "urmia.ac.ir",
       "type": "domain",
       "match": "exact",
@@ -7295,6 +7635,103 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "www.androidha.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Androidha",
+      "name_fa": "اندرویدها",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Androidha. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی اندرویدها برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.androidha.com&type=A",
+        "https://www.androidha.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.doostihaa.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Doostihaa",
+      "name_fa": "دوستی‌ها",
+      "category": "media",
+      "necessity": "unknown",
+      "reason": "Public destination for Doostihaa. Public media catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی دوستی‌ها برای انتشار و دانلود محتوا برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.doostihaa.com&type=A",
+        "https://t.me/s/doostihair",
+        "https://www.doostihaa.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.downloadha.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Downloadha",
+      "name_fa": "دانلودها",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Downloadha. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی دانلودها برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.downloadha.com&type=A",
+        "https://www.downloadha.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.farsroid.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Farsroid",
+      "name_fa": "فارسروید",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Farsroid. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی فارسروید برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.farsroid.com&type=A",
+        "https://www.farsroid.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.p30day.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "P30Day",
+      "name_fa": "پی‌سی دی",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for P30Day. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی پی‌سی دی برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.p30day.ir&type=A",
+        "https://www.p30day.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.p30world.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "P30World",
+      "name_fa": "پی‌سی ورلد",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for P30World. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی پی‌سی ورلد برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.p30world.com&type=A",
+        "https://www.p30world.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "www.sanjesh.org",
       "type": "domain",
       "match": "exact",
@@ -7309,6 +7746,73 @@
         "https://www.sanjesh.org/"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "www.sarzamindownload.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Sarzamin Download",
+      "name_fa": "سرزمین دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Sarzamin Download. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی سرزمین دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.sarzamindownload.com&type=A",
+        "https://www.sarzamindownload.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.upera.tv",
+      "type": "domain",
+      "match": "exact",
+      "name": "Upera",
+      "name_fa": "آپرا",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Public destination for Upera. Public video streaming service for Iranian users.",
+      "reason_fa": "مقصد عمومی آپرا برای تماشای آنلاین برای کاربران ایران.",
+      "references": [
+        "https://cafebazaar.ir/app/techera.upera.app",
+        "https://dns.google/resolve?name=www.upera.tv&type=A",
+        "https://upera.tv/app"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.yasdl.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Yas Download",
+      "name_fa": "یاس دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public destination for Yas Download. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "مقصد عمومی یاس دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران.",
+      "references": [
+        "https://dns.google/resolve?name=www.yasdl.com&type=A",
+        "https://ir.linkedin.com/company/yasdl-com",
+        "https://www.yasdl.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "yasdl.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Yas Download",
+      "name_fa": "یاس دانلود",
+      "category": "other",
+      "necessity": "unknown",
+      "reason": "Public entry hostname for Yas Download. The canonical service is published at www.yasdl.com. Public software, app or game catalog for Iranian users.",
+      "reason_fa": "نشانی عمومی ورود به یاس دانلود برای معرفی و دانلود نرم‌افزار، برنامه یا بازی برای کاربران ایران. نشانی رسمی سرویس www.yasdl.com است.",
+      "references": [
+        "https://dns.google/resolve?name=yasdl.com&type=A",
+        "https://ir.linkedin.com/company/yasdl-com",
+        "https://www.yasdl.com/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "yjc.ir",
@@ -9493,6 +9997,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "185.130.50.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Shetaban public hosting",
+      "name_fa": "میزبانی عمومی شتابان هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS201634 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range. Public DNS for androidino.com returned addresses in the range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS201634. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد. پاسخ DNS عمومی androidino.com در همین بازه قرار دارد.",
+      "references": [
+        "https://dns.google/resolve?name=androidino.com&type=A",
+        "https://rdap.db.ripe.net/ip/185.130.50.0/24",
+        "https://shetabanhost.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.130.50.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "185.132.124.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -9524,6 +10046,74 @@
         "https://dns.google/resolve?name=enbank.ir&type=A",
         "https://rdap.db.ripe.net/ip/185.132.212.0/22",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.132.212.0%2F22&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.137.24.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.137.24.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.137.24.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.137.25.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.137.25.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.137.25.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.137.26.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.137.26.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.137.26.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.137.27.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.137.27.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.137.27.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -10200,6 +10790,74 @@
         "https://www.peeringdb.com/asn/60077"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.191.76.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.191.76.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.191.76.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.191.77.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.191.77.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.191.77.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.191.78.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.191.78.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.191.78.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.191.79.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/185.191.79.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.191.79.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "185.192.112.0/24",
@@ -13827,6 +14485,25 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "213.195.22.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range. Public DNS for getandroid.ir, patoghu.com returned addresses in the range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد. پاسخ DNS عمومی getandroid.ir و patoghu.com در همین بازه قرار دارد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://dns.google/resolve?name=getandroid.ir&type=A",
+        "https://dns.google/resolve?name=patoghu.com&type=A",
+        "https://rdap.db.ripe.net/ip/213.195.22.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=213.195.22.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "217.11.21.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -17381,6 +18058,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "87.107.102.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/87.107.102.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.107.102.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "87.107.108.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -17742,6 +18436,23 @@
       "references": [
         "https://rdap.db.ripe.net/ip/87.107.189.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=87.107.189.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "87.107.190.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Shetaban public hosting",
+      "name_fa": "میزبانی عمومی شتابان هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS201634 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS201634. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/87.107.190.0/24",
+        "https://shetabanhost.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.107.190.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -18125,6 +18836,23 @@
       "references": [
         "https://rdap.db.ripe.net/ip/87.248.147.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=87.248.147.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "89.235.79.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Avabarid public hosting",
+      "name_fa": "میزبانی عمومی آوابرید",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public hosting range registered in Iran with AS51431 observed as its exact BGP origin. An Iranian route can avoid a foreign VPN hop to services in this range.",
+      "reason_fa": "بازهٔ میزبانی عمومی ثبت‌شده در ایران با مبدأ BGP مشاهده‌شدهٔ AS51431. مسیر اپراتور ایرانی می‌تواند عبور از تونل خارجی را برای سرویس‌های این بازه کاهش دهد.",
+      "references": [
+        "https://avabarid.com/",
+        "https://rdap.db.ripe.net/ip/89.235.79.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=89.235.79.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },

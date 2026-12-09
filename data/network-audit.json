@@ -17,19 +17,19 @@
     ]
   },
   "summary": {
-    "hostnames": 458,
-    "unique_public_ips": 411,
-    "ipv4_addresses": 394,
+    "hostnames": 491,
+    "unique_public_ips": 433,
+    "ipv4_addresses": 416,
     "ipv6_addresses": 17,
     "hosts_by_classification": {
-      "foreign": 12,
-      "iran": 444,
-      "mixed": 1,
+      "foreign": 14,
+      "iran": 473,
+      "mixed": 3,
       "unresolved": 1
     },
     "rules_removed": 12,
-    "unique_iranian_asns": 135,
-    "ipv4_ranges_added": 393,
+    "unique_iranian_asns": 137,
+    "ipv4_ranges_added": 406,
     "ipv6_ranges_added": 18
   },
   "asns": [
@@ -98,6 +98,7 @@
     "AS51074",
     "AS51241",
     "AS51280",
+    "AS51431",
     "AS51618",
     "AS51777",
     "AS51785",
@@ -140,6 +141,7 @@
     "AS200324",
     "AS200370",
     "AS201259",
+    "AS201634",
     "AS202269",
     "AS202319",
     "AS202798",
@@ -2754,6 +2756,76 @@
       "prefix": "2a10:5740:2::/48",
       "asn": "AS34412",
       "matching_hosts": []
+    },
+    {
+      "prefix": "87.107.102.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "87.107.190.0/24",
+      "asn": "AS201634",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "89.235.79.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.130.50.0/24",
+      "asn": "AS201634",
+      "matching_hosts": [
+        "androidino.com"
+      ]
+    },
+    {
+      "prefix": "185.137.24.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.137.25.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.137.26.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.137.27.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.191.76.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.191.77.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.191.78.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.191.79.0/24",
+      "asn": "AS51431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "213.195.22.0/24",
+      "asn": "AS51431",
+      "matching_hosts": [
+        "getandroid.ir",
+        "patoghu.com"
+      ]
     }
   ],
   "hosts": [
@@ -3077,6 +3149,38 @@
       }
     },
     {
+      "hostname": "androidha.com",
+      "classification": "mixed",
+      "dns_answers": {
+        "system": [
+          "176.9.239.166"
+        ],
+        "google": [
+          "176.9.239.166"
+        ],
+        "cloudflare": [
+          "79.127.126.104"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "androidino.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.130.50.150"
+        ],
+        "google": [
+          "185.130.50.150"
+        ],
+        "cloudflare": [
+          "185.130.50.150"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "anten.ir",
       "classification": "iran",
       "dns_answers": {
@@ -3243,6 +3347,38 @@
           "185.143.235.200"
         ]
       }
+    },
+    {
+      "hostname": "asandownload.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.49.85.39"
+        ],
+        "google": [
+          "185.49.85.39"
+        ],
+        "cloudflare": [
+          "185.49.85.39"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "asandownload.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.49.85.39"
+        ],
+        "google": [
+          "185.49.85.39"
+        ],
+        "cloudflare": [
+          "185.49.85.39"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "asanpardakht.com",
@@ -4372,6 +4508,70 @@
       }
     },
     {
+      "hostname": "doostihaa.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "37.202.229.209"
+        ],
+        "google": [
+          "37.202.229.209"
+        ],
+        "cloudflare": [
+          "37.202.229.209"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "download.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "45.138.133.216"
+        ],
+        "google": [
+          "45.138.133.216"
+        ],
+        "cloudflare": [
+          "45.138.133.216"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "downloadha.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.25"
+        ],
+        "google": [
+          "79.127.127.25"
+        ],
+        "cloudflare": [
+          "79.127.127.25"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "downloadly.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.99"
+        ],
+        "google": [
+          "79.127.127.99"
+        ],
+        "cloudflare": [
+          "79.127.127.99"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "drnext.ir",
       "classification": "iran",
       "dns_answers": {
@@ -4748,6 +4948,22 @@
       }
     },
     {
+      "hostname": "farsroid.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.235.245.49"
+        ],
+        "google": [
+          "185.235.245.49"
+        ],
+        "cloudflare": [
+          "185.235.245.49"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "fidibo.com",
       "classification": "iran",
       "dns_answers": {
@@ -4890,6 +5106,22 @@
           "80.191.248.23"
         ]
       }
+    },
+    {
+      "hostname": "getandroid.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "213.195.22.122"
+        ],
+        "google": [
+          "213.195.22.122"
+        ],
+        "cloudflare": [
+          "213.195.22.122"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "ghabzino.com",
@@ -5568,6 +5800,22 @@
           "194.41.48.54"
         ]
       }
+    },
+    {
+      "hostname": "ir-dl.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "213.176.121.246"
+        ],
+        "google": [
+          "213.176.121.246"
+        ],
+        "cloudflare": [
+          "213.176.121.246"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "iran-newspaper.com",
@@ -6660,6 +6908,22 @@
       }
     },
     {
+      "hostname": "mihandownload.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.94.99.236"
+        ],
+        "google": [
+          "185.94.99.236"
+        ],
+        "cloudflare": [
+          "185.94.99.236"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "mihanwebhost.com",
       "classification": "iran",
       "dns_answers": {
@@ -7264,6 +7528,70 @@
       }
     },
     {
+      "hostname": "p30day.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.32"
+        ],
+        "google": [
+          "79.127.127.32"
+        ],
+        "cloudflare": [
+          "79.127.127.32"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "p30day.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.32"
+        ],
+        "google": [
+          "79.127.127.32"
+        ],
+        "cloudflare": [
+          "79.127.127.32"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "p30download.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "62.60.197.250"
+        ],
+        "google": [
+          "62.60.197.250"
+        ],
+        "cloudflare": [
+          "62.60.197.250"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "p30world.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.129.168.105"
+        ],
+        "google": [
+          "185.129.168.105"
+        ],
+        "cloudflare": [
+          "185.129.168.105"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "pana.ir",
       "classification": "iran",
       "dns_answers": {
@@ -7277,6 +7605,22 @@
           "31.193.186.247"
         ]
       }
+    },
+    {
+      "hostname": "parandco.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.141.106.36"
+        ],
+        "google": [
+          "185.141.106.36"
+        ],
+        "cloudflare": [
+          "185.141.106.36"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "parliran.ir",
@@ -7386,6 +7730,22 @@
           "2606:4700:3037::6815:1494"
         ]
       }
+    },
+    {
+      "hostname": "patoghu.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "213.195.22.122"
+        ],
+        "google": [
+          "213.195.22.122"
+        ],
+        "cloudflare": [
+          "213.195.22.122"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "payping.ir",
@@ -8235,6 +8595,22 @@
       }
     },
     {
+      "hostname": "sarzamindownload.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.126.73"
+        ],
+        "google": [
+          "79.127.126.73"
+        ],
+        "cloudflare": [
+          "79.127.126.73"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "sb24.ir",
       "classification": "iran",
       "dns_answers": {
@@ -8901,6 +9277,38 @@
           "194.41.49.108"
         ]
       }
+    },
+    {
+      "hostname": "soft98.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.35"
+        ],
+        "google": [
+          "79.127.127.35"
+        ],
+        "cloudflare": [
+          "79.127.127.35"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "softgozar.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "185.208.173.17"
+        ],
+        "google": [
+          "185.208.173.17"
+        ],
+        "cloudflare": [
+          "185.208.173.17"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "soroushplus.com",
@@ -9746,6 +10154,38 @@
       }
     },
     {
+      "hostname": "upera.tv",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.49.85.84"
+        ],
+        "google": [
+          "185.49.85.84"
+        ],
+        "cloudflare": [
+          "185.49.85.84"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "uptvs.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "88.198.87.73"
+        ],
+        "google": [
+          "88.198.87.73"
+        ],
+        "cloudflare": [
+          "88.198.87.73"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "hostname": "urmia.ac.ir",
       "classification": "iran",
       "dns_answers": {
@@ -9986,6 +10426,79 @@
       }
     },
     {
+      "hostname": "www.androidha.com",
+      "classification": "mixed",
+      "dns_answers": {
+        "system": [
+          "176.9.239.166"
+        ],
+        "google": [
+          "176.9.239.166"
+        ],
+        "cloudflare": [
+          "79.127.126.104"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "www.doostihaa.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "37.202.229.209"
+        ],
+        "google": [
+          "37.202.229.209"
+        ],
+        "cloudflare": [
+          "37.202.229.209"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "cnames": [
+        "doostihaa.com"
+      ]
+    },
+    {
+      "hostname": "www.downloadha.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.25"
+        ],
+        "google": [
+          "79.127.127.25"
+        ],
+        "cloudflare": [
+          "79.127.127.25"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "cnames": [
+        "downloadha.com"
+      ]
+    },
+    {
+      "hostname": "www.farsroid.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.235.245.49"
+        ],
+        "google": [
+          "185.235.245.49"
+        ],
+        "cloudflare": [
+          "185.235.245.49"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "cnames": [
+        "farsroid.com"
+      ]
+    },
+    {
       "hostname": "www.nikanhc.ir",
       "classification": "iran",
       "dns_answers": {
@@ -10004,6 +10517,44 @@
       }
     },
     {
+      "hostname": "www.p30day.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.32"
+        ],
+        "google": [
+          "79.127.127.32"
+        ],
+        "cloudflare": [
+          "79.127.127.32"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "cnames": [
+        "p30day.ir"
+      ]
+    },
+    {
+      "hostname": "www.p30world.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.129.168.105"
+        ],
+        "google": [
+          "185.129.168.105"
+        ],
+        "cloudflare": [
+          "185.129.168.105"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "cnames": [
+        "p30world.com"
+      ]
+    },
+    {
       "hostname": "www.sanjesh.org",
       "classification": "iran",
       "dns_answers": {
@@ -10020,6 +10571,73 @@
           "185.143.234.65"
         ]
       }
+    },
+    {
+      "hostname": "www.sarzamindownload.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.126.73"
+        ],
+        "google": [
+          "79.127.126.73"
+        ],
+        "cloudflare": [
+          "79.127.126.73"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "www.upera.tv",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.49.85.84"
+        ],
+        "google": [
+          "185.49.85.84"
+        ],
+        "cloudflare": [
+          "185.49.85.84"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "www.yasdl.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.29"
+        ],
+        "google": [
+          "79.127.127.29"
+        ],
+        "cloudflare": [
+          "79.127.127.29"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "cnames": [
+        "yasdl.com"
+      ]
+    },
+    {
+      "hostname": "yasdl.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.29"
+        ],
+        "google": [
+          "79.127.127.29"
+        ],
+        "cloudflare": [
+          "79.127.127.29"
+        ]
+      },
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "hostname": "yjc.ir",
@@ -10452,6 +11070,14 @@
       "classification": "iran"
     },
     {
+      "ip": "37.202.229.209",
+      "origin_asn": "AS213807",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "ip": "45.89.201.10",
       "origin_asn": "AS34947",
       "registry_country": "IR",
@@ -10492,6 +11118,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "45.138.133.216",
+      "origin_asn": "AS59441",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "45.140.225.105",
@@ -10606,6 +11240,14 @@
       "geolocation_country": "IE",
       "classification": "foreign",
       "registry_source": "https://rdap.db.ripe.net/ip/51.89.30.80"
+    },
+    {
+      "ip": "62.60.197.250",
+      "origin_asn": "AS48147",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "62.60.201.137",
@@ -10925,6 +11567,62 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "79.127.126.73",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "79.127.126.104",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "79.127.127.25",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "79.127.127.29",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "79.127.127.32",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "79.127.127.35",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "79.127.127.99",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "79.127.237.132",
@@ -11248,6 +11946,15 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "88.198.87.73",
+      "origin_asn": "AS24940",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign",
+      "registry_source": "https://rdap.db.ripe.net/ip/88.198.87.73",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "89.42.44.80",
@@ -11656,6 +12363,15 @@
       "registry_source": "https://rdap.arin.net/registry/ip/172.67.194.138"
     },
     {
+      "ip": "176.9.239.166",
+      "origin_asn": "AS24940",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign",
+      "registry_source": "https://rdap.db.ripe.net/ip/176.9.239.166",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "ip": "176.56.157.136",
       "origin_asn": "AS43415",
       "registry_country": "IR",
@@ -11831,6 +12547,22 @@
       "classification": "iran"
     },
     {
+      "ip": "185.49.85.39",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "185.49.85.84",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "ip": "185.50.37.15",
       "origin_asn": "AS61173",
       "registry_country": "IR",
@@ -11941,6 +12673,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.94.99.236",
+      "origin_asn": "AS204213",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "185.95.180.80",
@@ -12055,11 +12795,27 @@
       "classification": "iran"
     },
     {
+      "ip": "185.129.168.105",
+      "origin_asn": "AS57687",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "ip": "185.129.169.163",
       "origin_asn": "AS57687",
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.130.50.150",
+      "origin_asn": "AS201634",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "185.132.124.157",
@@ -12088,6 +12844,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.141.106.36",
+      "origin_asn": "AS48715",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "185.141.169.230",
@@ -12517,6 +13281,15 @@
       "classification": "iran"
     },
     {
+      "ip": "185.208.173.17",
+      "origin_asn": "AS202269",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign_cdn",
+      "registry_source": "https://rdap.db.ripe.net/ip/185.208.173.17",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "ip": "185.208.181.158",
       "origin_asn": "AS48147",
       "registry_country": "IR",
@@ -12571,6 +13344,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.235.245.49",
+      "origin_asn": "AS48715",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "185.236.90.15",
@@ -12813,11 +13594,27 @@
       "classification": "iran"
     },
     {
+      "ip": "213.176.121.246",
+      "origin_asn": "AS59441",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
       "ip": "213.195.21.72",
       "origin_asn": "AS47817",
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "213.195.22.122",
+      "origin_asn": "AS51431",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
       "ip": "217.11.21.111",
@@ -13101,6 +13898,57 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    }
+  ],
+  "updates": [
+    {
+      "checked_at": "2026-12-09T04:39:11.664272+00:00",
+      "scope": "Iranian software and media sites",
+      "hostname_count_probed": 54,
+      "added_hostnames": [
+        "androidha.com",
+        "androidino.com",
+        "asandownload.com",
+        "asandownload.ir",
+        "doostihaa.com",
+        "download.ir",
+        "downloadha.com",
+        "downloadly.ir",
+        "farsroid.com",
+        "getandroid.ir",
+        "ir-dl.com",
+        "mihandownload.com",
+        "p30day.com",
+        "p30day.ir",
+        "p30download.ir",
+        "p30world.com",
+        "parandco.com",
+        "patoghu.com",
+        "sarzamindownload.com",
+        "soft98.ir",
+        "upera.tv",
+        "www.androidha.com",
+        "www.doostihaa.com",
+        "www.downloadha.com",
+        "www.farsroid.com",
+        "www.p30day.ir",
+        "www.p30world.com",
+        "www.sarzamindownload.com",
+        "www.upera.tv",
+        "www.yasdl.com",
+        "yasdl.com"
+      ],
+      "domains_reviewed_but_not_published": {
+        "softgozar.com": "foreign_public_answers",
+        "uptvs.com": "foreign_public_answers",
+        "doostihaa.ir": "publisher_identity_unverified",
+        "downloadly.net": "parked_domain"
+      },
+      "asns_added": [
+        "AS51431",
+        "AS201634"
+      ],
+      "prefixes_added": 13
     }
   ]
 }

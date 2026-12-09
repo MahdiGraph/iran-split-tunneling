@@ -118,8 +118,13 @@
 185.129.169.0/24
 185.129.170.0/24
 185.129.171.0/24
+185.130.50.0/24
 185.132.124.0/24
 185.132.212.0/22
+185.137.24.0/24
+185.137.25.0/24
+185.137.26.0/24
+185.137.27.0/24
 185.139.64.0/22
 185.141.168.0/24
 185.141.169.0/24
@@ -158,6 +163,10 @@
 185.188.106.0/24
 185.188.107.0/24
 185.189.120.0/24
+185.191.76.0/24
+185.191.77.0/24
+185.191.78.0/24
+185.191.79.0/24
 185.192.112.0/24
 185.192.113.0/24
 185.192.114.0/24
@@ -370,6 +379,7 @@
 213.176.29.0/24
 213.176.30.0/24
 213.176.31.0/24
+213.195.22.0/24
 217.11.21.0/24
 217.144.104.0/24
 217.144.105.0/24
@@ -603,6 +613,7 @@
 86.107.47.0/24
 87.107.0.0/24
 87.107.1.0/24
+87.107.102.0/24
 87.107.108.0/24
 87.107.109.0/24
 87.107.110.0/24
@@ -625,6 +636,7 @@
 87.107.175.0/24
 87.107.188.0/24
 87.107.189.0/24
+87.107.190.0/24
 87.107.196.0/24
 87.107.197.0/24
 87.107.198.0/24
@@ -648,6 +660,7 @@
 87.247.170.0/23
 87.247.174.0/23
 87.248.147.0/24
+89.235.79.0/24
 89.32.248.0/24
 89.32.249.0/24
 89.32.250.0/24
@@ -714,6 +727,8 @@ alopeyk.com
 alzahra.ac.ir
 amar.org.ir
 amlak.mrud.ir
+androidha.com
+androidino.com
 anten.ir
 aparat.com
 aparatkids.com
@@ -724,6 +739,8 @@ araku.ac.ir
 arakut.ac.ir
 art.ac.ir
 arvancloud.ir
+asandownload.com
+asandownload.ir
 asanpardakht.com
 asiatech.ir
 asriran.com
@@ -788,6 +805,10 @@ doctoreto.com
 doe.ir
 dolat.ir
 donya-e-eqtesad.com
+doostihaa.com
+download.ir
+downloadha.com
+downloadly.ir
 drnext.ir
 du.ac.ir
 ecobourse.ir
@@ -810,6 +831,7 @@ ettelaat.com
 faradars.org
 fararu.com
 farsnews.ir
+farsroid.com
 fidibo.com
 filimo.com
 filimo.school
@@ -819,6 +841,7 @@ fums.ac.ir
 gap.im
 gaplication.com
 gau.ac.ir
+getandroid.ir
 git.ir
 gmu.ac.ir
 goums.ac.ir
@@ -858,6 +881,7 @@ ime.co.ir
 imna.ir
 intamedia.ir
 iqna.ir
+ir-dl.com
 irancell.ir
 iranicard.ir
 iraninsurance.ir
@@ -926,6 +950,7 @@ mehrnews.com
 melalbank.ir
 miare.ir
 middleeastbank.ir
+mihandownload.com
 mihanwebhost.com
 mikhak.mfa.gov.ir
 mimt.gov.ir
@@ -962,13 +987,19 @@ novininsurance.com
 omidbank.ir
 ompfinex.com
 ostadbank.com
+p30day.com
+p30day.ir
+p30download.ir
+p30world.com
 pana.ir
+parandco.com
 parliran.ir
 parsian-bank.ir
 parsianinsurance.ir
 parsine.com
 parsonline.com
 parspack.com
+patoghu.com
 payping.ir
 paystar.ir
 pazhnetwork.com
@@ -1020,6 +1051,7 @@ sahamedalat.ir
 saman.mrud.ir
 samandehi.ir
 sana.adliran.ir
+sarzamindownload.com
 sb24.ir
 sbank.ir
 sbmu.ac.ir
@@ -1062,6 +1094,7 @@ snappfood.ir
 snappshop.ir
 snapptrip.com
 snn.ir
+soft98.ir
 soroushplus.com
 sotoon.ir
 ssu.ac.ir
@@ -1112,6 +1145,7 @@ umsu.ac.ir
 umz.ac.ir
 uok.ac.ir
 uoz.ac.ir
+upera.tv
 urmia.ac.ir
 usb.ac.ir
 usc.ac.ir
@@ -1127,7 +1161,17 @@ vru.ac.ir
 wallex.ir
 webdade.com
 wepod.ir
+www.androidha.com
+www.doostihaa.com
+www.downloadha.com
+www.farsroid.com
+www.p30day.ir
+www.p30world.com
 www.sanjesh.org
+www.sarzamindownload.com
+www.upera.tv
+www.yasdl.com
+yasdl.com
 yjc.ir
 yu.ac.ir
 yums.ac.ir

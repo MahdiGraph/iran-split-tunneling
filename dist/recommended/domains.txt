@@ -4,5 +4,6 @@ bitpin.ir
 cloud.ir
 filimo.com
 my.gov.ir
+soft98.ir
 sotoon.ir
 tapsi.ir
