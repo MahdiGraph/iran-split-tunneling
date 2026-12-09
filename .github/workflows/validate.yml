@@ -60,6 +60,11 @@ jobs:
         working-directory: _site
       - name: Publish Raw GitHub downloads
         run: bash .github/scripts/publish-downloads.sh _site
+      - name: Verify the public Raw URL
+        run: |
+          curl --fail --silent --show-error --location --retry 5 --retry-all-errors --max-time 20 \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/codex%2Fdownloads/SHA256SUMS?revision=${GITHUB_SHA}" \
+            | cmp - _site/SHA256SUMS
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: _site

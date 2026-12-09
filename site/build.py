@@ -19,7 +19,7 @@ REPO = "https://github.com/MahdiGraph/iran-split-tunneling"
 SITE = "https://mahdigraph.github.io/iran-split-tunneling/"
 RAW_REPO = "https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/"
 RAW = RAW_REPO + "main/dist/"
-RAW_DOWNLOADS = RAW_REPO + "refs/heads/codex/downloads/"
+RAW_DOWNLOADS = RAW_REPO + "codex%2Fdownloads/"
 CATEGORIES = {
     "banking": "بانکداری",
     "payment": "درگاه پرداخت",
