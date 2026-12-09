@@ -229,7 +229,7 @@ class DatasetTests(unittest.TestCase):
         outputs, _ = build.distribution(entries, SCHEMA, v2ray_upstream=snapshot)
         dataset = json.loads(outputs["iran.json"])
         self.assertEqual(dataset["entries"], entries)
-        self.assertEqual(dataset["catalog"]["total_rules"], 8)
+        self.assertEqual(dataset["catalog"]["source_rule_count"], 8)
         self.assertEqual(dataset["catalog"]["sources"]["chocolate4u"]["manifest"], "v2ray/upstream.json")
 
     def test_check_mode_detects_stale_files_without_writing(self):

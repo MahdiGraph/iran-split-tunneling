@@ -31,16 +31,25 @@ class RoutingAssetsTest(unittest.TestCase):
         def network(address, prefix):
             return v2ray.blob(1, bytes.fromhex(address)) + v2ray.integer(2, prefix)
 
-        attribute = v2ray.blob(1, b"flag") + v2ray.integer(2, 0)
+        flag = v2ray.blob(1, b"flag")
+        with_false = v2ray.blob(3, flag + v2ray.integer(2, 0))
+        with_true = v2ray.blob(3, flag + v2ray.integer(2, 1))
         upstream_snapshot = {
             "geosite.dat": v2ray.encode_group("IR", [
-                domain(2, b"sample.ir") + v2ray.blob(3, attribute),
+                domain(2, b"sample.ir") + with_false,
+                domain(2, b"SAMPLE.IR") + with_false,
+                domain(2, b"sample.ir"),
                 domain(1, rb"\.ir$"),
                 domain(0, b"sample"),
+                domain(3, b"SAMPLE.IR"),
+            ]) + v2ray.encode_group("ADS", [
+                domain(3, b"sample.ir"), domain(2, b"sample.ir") + with_true,
             ]),
             "geoip.dat": v2ray.blob(1, v2ray.blob(1, b"EXAMPLE")
                 + v2ray.blob(2, network("c0000204", 32))
+                + v2ray.blob(2, network("c0000204", 32))
                 + v2ray.blob(2, network("20010db8" + "00" * 12, 32))
+                + v2ray.blob(2, network("20010db8" + "00" * 11 + "0f", 32))
                 + v2ray.integer(3, 1)),
         }
         curated = [{"type": "domain", "value": "sample.ir", "match": "exact", "necessity": "required"}]
@@ -61,32 +70,41 @@ class RoutingAssetsTest(unittest.TestCase):
             (local / "upstream.json").write_text(json.dumps(manifest))
             (output / "SHA256SUMS").touch()
 
-            build_catalog({
+            index_path, counts = build_catalog({
                 "name": "Test catalog", "entries": curated,
-                "catalog": {"total_rules": 6, "sources": {
+                "catalog": {"source_rule_count": 13, "sources": {
                     "curated": {"entry_count": 1},
-                    "chocolate4u": {"rule_counts": {"geosite.dat": 3, "geoip.dat": 2}},
+                    "chocolate4u": {"rule_counts": {"geosite.dat": 8, "geoip.dat": 4}},
                 }},
             }, local, output, upstream)
 
-            entries = json.loads((output / "iran.json").read_text())["entries"]
+            export = json.loads((output / "iran.json").read_text())
+            entries = export["entries"]
             self.assertEqual(len(entries), 6)
-            self.assertEqual(entries[0]["group"], v2ray.TAG)
+            self.assertEqual(export["catalog"]["duplicates_removed"], 7)
+            self.assertEqual(entries[0]["groups"], ["ADS", "IR", v2ray.TAG])
             self.assertEqual(entries[1], {
-                "type": "domain_suffix", "value": "sample.ir", "group": "IR",
-                "attributes": [{"key": "flag", "bool": False}],
+                "type": "domain_suffix", "value": "sample.ir", "groups": ["ADS", "IR"],
+                "group_attributes": {
+                    "ADS": [[{"key": "flag", "bool": True}]],
+                    "IR": [[{"key": "flag", "bool": False}], []],
+                },
             })
             self.assertTrue(entries[-1]["inverse"])
+            self.assertEqual(entries[-1]["value"], "2001:db8::/32")
+            index = json.loads((output / index_path).read_text())
+            self.assertEqual(index["shared"]["domain:sample.ir"]["groups"], ["ADS", "IR"])
+            self.assertEqual(sum(shard["count"] for shard in index["shards"]), 5)
+            self.assertEqual(counts, (3, 2))
             self.assertEqual((output / "all.txt").read_text().splitlines(), [
                 "*.sample.ir", "192.0.2.4", "2001:db8::/32", "keyword:sample", r"regexp:\.ir$", "sample.ir",
             ])
             self.assertEqual((output / "ipv4-cidrs.txt").read_text(), "192.0.2.4/32\n")
             self.assertEqual((output / "ipv6-cidrs.txt").read_text(), "2001:db8::/32\n")
-            for filename, local_name in v2ray.FILES.items():
-                self.assertEqual(
-                    (output / "v2ray" / filename).read_bytes(),
-                    upstream_snapshot[filename] + curated_files[f"v2ray/{local_name}"],
-                )
+            site_data = (output / "v2ray/geosite.dat").read_bytes()
+            self.assertEqual(v2ray.group_sizes(site_data), {"IR": 5, "ADS": 2, v2ray.TAG: 1, v2ray.TAG + "-REQUIRED": 1})
+            geoip_data = (output / "v2ray/geoip.dat").read_bytes()
+            self.assertEqual(v2ray.group_sizes(geoip_data), {"EXAMPLE": 2})
 
     def test_domain_scope_and_necessity(self):
         data = v2ray.routing_assets([
@@ -119,13 +137,15 @@ class RoutingAssetsTest(unittest.TestCase):
             manifest = {"files": {}, "local_files": {}}
             expected = {}
             for filename, local_name in v2ray.FILES.items():
-                original = v2ray.encode_group("IR", [b"original"])
-                local = v2ray.encode_group(v2ray.TAG, [b"local"])
+                old = v2ray.blob(2, b"original") if filename == "geosite.dat" else v2ray.blob(1, b"\x01\x02\x03\x04")
+                new = v2ray.blob(2, b"local") if filename == "geosite.dat" else v2ray.blob(1, b"\x04\x03\x02\x01")
+                original = v2ray.encode_group("IR", [old, old])
+                local = v2ray.encode_group(v2ray.TAG, [new])
                 (upstream / filename).write_bytes(original)
                 (root / local_name).write_bytes(local)
                 manifest["files"][filename] = profile(original)
                 manifest["local_files"][local_name] = profile(local)
-                expected[filename] = original + local
+                expected[filename] = v2ray.encode_group("IR", [old]) + local
             (root / "upstream.json").write_text(json.dumps(manifest), encoding="utf-8")
             v2ray.merge_snapshot(root, output, upstream)
             for filename, contents in expected.items():

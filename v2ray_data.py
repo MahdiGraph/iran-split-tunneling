@@ -115,6 +115,51 @@ def group_sizes(data):
     return sizes
 
 
+def domain_value(kind, value):
+    return value if kind == 1 else value.lower()
+
+
+def prefix_address(packed, prefix):
+    shift = len(packed) * 8 - prefix
+    if shift < 0 or len(packed) not in (4, 16):
+        raise ValueError("invalid CIDR in GeoIP asset")
+    address = int.from_bytes(packed, "big")
+    return ((address >> shift) << shift).to_bytes(len(packed), "big")
+
+
+def rule_key(filename, rule):
+    if filename == "geosite.dat":
+        parts = list(fields(rule))
+        values = dict(parts)
+        kind = values.get(1, 0)
+        name = domain_value(kind, bytes(values[2]).decode("utf-8"))
+        attributes = frozenset(
+            tuple(sorted((key, bytes(item) if isinstance(item, memoryview) else item) for key, item in fields(value)))
+            for field, value in parts if field == 3
+        )
+        return kind, name, attributes
+    values = dict(fields(rule))
+    prefix = values.get(2, 0)
+    return prefix_address(values[1], prefix), prefix
+
+
+def unique_asset(filename, contents):
+    """Remove equivalent members within each tag while retaining every tag."""
+    output = bytearray()
+    for _, group in fields(memoryview(contents)):
+        seen = set()
+        members = bytearray()
+        for field, payload in fields(group):
+            if field == 2:
+                key = rule_key(filename, payload)
+                if key in seen:
+                    continue
+                seen.add(key)
+            members.extend(integer(field, payload) if isinstance(payload, int) else blob(field, payload))
+        output.extend(blob(1, members))
+    return output
+
+
 def check_asset(data, info, filename):
     if len(data) != info["bytes"] or hashlib.sha256(data).hexdigest() != info["sha256"]:
         raise ValueError(f"checksum mismatch for {filename}")
@@ -154,7 +199,10 @@ def verified_assets(local_dir, source_dir=None):
 
 
 def merge_snapshot(local_dir, output, source_dir=None):
-    outputs = {filename: upstream + local for filename, upstream, local in verified_assets(local_dir, source_dir)}
+    outputs = {
+        filename: unique_asset(filename, upstream + local)
+        for filename, upstream, local in verified_assets(local_dir, source_dir)
+    }
     output.mkdir(parents=True, exist_ok=True)
     for filename, data in outputs.items():
         (output / filename).write_bytes(data)

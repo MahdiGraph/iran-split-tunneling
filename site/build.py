@@ -294,7 +294,7 @@ def render_header(template, prefix, guide=False):
     )
 
 
-def render_page(template, head, header, data, asset_version, upstream_counts, full, raw_downloads, category=None):
+def render_page(template, head, header, data, asset_version, catalog_index, upstream_counts, raw_downloads, category=None):
     entries = data["entries"]
     if category:
         label, title, description, intro = PAGES[category]
@@ -318,7 +318,7 @@ def render_page(template, head, header, data, asset_version, upstream_counts, fu
     )
     exact = sum(entry["type"] == "domain" for entry in shown)
     wild = sum(entry["type"] == "wildcard" for entry in shown)
-    if category:
+    if category or not catalog_index:
         overview_label = "قواعد گزینش‌شدهٔ ایران"
         overview_count = len(shown)
         breakdown = (("دامنهٔ دقیق", exact), ("قاعدهٔ زیردامنه", wild), ("آدرس یا بازهٔ IP", len(shown) - exact - wild))
@@ -327,9 +327,9 @@ def render_page(template, head, header, data, asset_version, upstream_counts, fu
         type_keys = {entry["type"] for entry in shown}
     else:
         domains, addresses = upstream_counts
-        overview_label = "همهٔ قواعد فهرست"
+        overview_label = "قواعد یکتای فهرست"
         overview_count = len(shown) + domains + addresses
-        breakdown = (("قواعد گزینش‌شدهٔ ایران", len(shown)), ("قواعد دامنهٔ Chocolate4U", domains), ("قواعد IP در Chocolate4U", addresses))
+        breakdown = (("قواعد گزینش‌شدهٔ ایران", len(shown)), ("قواعد دامنهٔ افزوده‌شده", domains), ("قواعد IP افزوده‌شده", addresses))
         group_filter = (
             '<label class="filter catalog-group">منبع یا گروه <select name="group">'
             '<option value="">همهٔ قواعد</option>'
@@ -346,17 +346,17 @@ def render_page(template, head, header, data, asset_version, upstream_counts, fu
         intro=escape(intro),
         repo=REPO,
         current_category=category or "",
-        manifest_url="" if category else "./v2ray/upstream.json",
-        worker_url="" if category else f"./upstream-worker.js?v={asset_version}",
+        manifest_url="" if category or not catalog_index else download_url(catalog_index, "./", raw_downloads),
+        worker_url="" if category or not catalog_index else f"./upstream-worker.js?v={asset_version}",
         all_link=(
             f'<a href="{prefix}" class="all-link">همهٔ مقصدها</a>'
             if category else '<a href="./" aria-current="page">همهٔ مقصدها</a>'
         ),
         category_links=category_links(prefix, category, entries),
-        catalog_files=render_catalog_files(prefix, full, raw_downloads),
+        catalog_files=render_catalog_files(prefix, bool(catalog_index), raw_downloads),
         downloads_note=(
             '<p>TXT فهرست یکتای نشانی‌هاست. برای انتخاب گروه‌های ایران، کشورهای دیگر یا مسدودسازی، از JSON یا DAT استفاده کنید.</p>'
-            if full else ""
+            if catalog_index else ""
         ),
         count=persian_number(len(shown)),
         overview_label=overview_label,
@@ -387,18 +387,21 @@ def main():
     ).hexdigest()[:12]
     dataset_path = ROOT / "dist/iran.json"
     data = json.loads(dataset_path.read_text(encoding="utf-8"))
-    source_counts = data["catalog"]["sources"]["chocolate4u"]["rule_counts"]
-    upstream_counts = (source_counts["geosite.dat"], source_counts["geoip.dat"])
     OUTPUT.mkdir(exist_ok=True)
+    for destination in (OUTPUT, OUTPUT / "curated"):
+        shutil.copytree(dataset_path.parent, destination, dirs_exist_ok=True)
+    catalog_index, upstream_counts = (
+        build_catalog(data, dataset_path.parent / "v2ray", OUTPUT, args.upstream_dir) if full else ("", (0, 0))
+    )
     (OUTPUT / "index.html").write_text(
-        render_page(template, head, header, data, asset_version, upstream_counts, full, args.raw_downloads),
+        render_page(template, head, header, data, asset_version, catalog_index, upstream_counts, args.raw_downloads),
         encoding="utf-8", newline="\n",
     )
     for category in PAGES:
         directory = OUTPUT / category
         directory.mkdir(exist_ok=True)
         (directory / "index.html").write_text(
-            render_page(template, head, header, data, asset_version, upstream_counts, full, args.raw_downloads, category),
+            render_page(template, head, header, data, asset_version, catalog_index, upstream_counts, args.raw_downloads, category),
             encoding="utf-8", newline="\n",
         )
 
@@ -427,10 +430,6 @@ def main():
     locations = "\n".join(f"  <url><loc>{escape(link)}</loc></url>" for link in links)
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
-    for destination in (OUTPUT, OUTPUT / "curated"):
-        shutil.copytree(dataset_path.parent, destination, dirs_exist_ok=True)
-    if full:
-        build_catalog(data, dataset_path.parent / "v2ray", OUTPUT, args.upstream_dir)
     (OUTPUT / "fonts").mkdir(exist_ok=True)
     for asset in (*SCRIPTS_AND_STYLES, "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):
         shutil.copyfile(SOURCE / asset, OUTPUT / asset)

@@ -50687,7 +50687,7 @@
     }
   ],
   "catalog": {
-    "total_rules": 1424600,
+    "source_rule_count": 1424600,
     "sources": {
       "curated": {
         "entry_count": 2982

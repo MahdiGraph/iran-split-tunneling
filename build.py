@@ -318,7 +318,7 @@ def distribution(entries, schema, network_audit=None, v2ray_upstream=None):
         source = v2ray_upstream["source"]
         counts = {file: v2ray_upstream["files"][file]["rule_count"] for file in ("geosite.dat", "geoip.dat")}
         dataset["catalog"] = {
-            "total_rules": len(entries) + sum(counts.values()),
+            "source_rule_count": len(entries) + sum(counts.values()),
             "sources": {
                 "curated": {"entry_count": len(entries)},
                 "chocolate4u": {"release": source["release"], "manifest": "v2ray/upstream.json", "rule_counts": counts},

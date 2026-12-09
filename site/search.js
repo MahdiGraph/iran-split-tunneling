@@ -62,46 +62,64 @@ upstreamTemplate.innerHTML = `
             <button class="copy-link catalog-button" type="button">کپی</button>
         </div>`;
 
-function upstreamRow(rule) {
-    const row = upstreamTemplate.content.firstElementChild.cloneNode(true);
-    const kinds = { 0: "عبارت", 1: "الگوی منظم", 2: "دامنه و زیردامنه", 3: "دامنهٔ دقیق" };
-    const kind = rule.domainType === undefined ? labelFor("type", rule.type) : kinds[rule.domainType];
-    row.dataset.entry = `upstream:${rule.tag}:${rule.type}:${rule.value}`;
-    row.querySelector("bdi").textContent = rule.tag;
-    row.querySelector("code").textContent = rule.value;
-    row.querySelector(".entry-address .entry-meta").textContent = kind;
-    const details = row.querySelector(".entry-detail p");
-    details.textContent = `گروه ${rule.tag} در نسخهٔ ثبت‌شدهٔ Chocolate4U.`;
-    if (rule.inverse) details.append(" این گروه با تطبیق معکوس به کار می‌رود.");
-    if (rule.attributes?.length) {
-        const attributes = document.createElement("bdi");
-        attributes.textContent = rule.attributes.join("، ");
-        details.append(" ویژگی‌ها ", attributes);
+function appendMemberships(detail, groups, groupAttributes) {
+    const membership = document.createElement("p");
+    const tags = document.createElement("bdi");
+    tags.textContent = groups.join("، ");
+    membership.append("گروه‌های Chocolate4U ", tags);
+    detail.append(membership);
+    if (!groupAttributes) return;
+
+    const list = document.createElement("ul");
+    for (const [tag, variants] of Object.entries(groupAttributes)) {
+        const item = document.createElement("li");
+        const label = document.createElement("bdi");
+        label.textContent = tag;
+        const attributes = variants.map(variant => variant.map(attribute => {
+            const value = attribute.bool ?? attribute.int;
+            return value === undefined ? attribute.key : `${attribute.key}=${value}`;
+        }).join("، ") || "بدون ویژگی");
+        item.append(label, " · ", attributes.join(" / "));
+        list.append(item);
     }
+    detail.append(list);
+}
+
+function upstreamRow([type, value, groups, inverse, groupAttributes]) {
+    const row = upstreamTemplate.content.firstElementChild.cloneNode(true);
+    const kinds = { domain_keyword: "عبارت", domain_regex: "الگوی منظم", domain_suffix: "دامنه و زیردامنه" };
+    const kind = kinds[type] ?? labelFor("type", type);
+    row.dataset.entry = `upstream:${inverse ? "inverse:" : ""}${type}:${value}`;
+    row.dataset.groups = groups.join(" ");
+    row.querySelector("bdi").textContent = groups.length === 1 ? groups[0]
+        : `${groups[0]} · +${formatNumber.format(groups.length - 1)}`;
+    row.querySelector("code").textContent = value;
+    row.querySelector(".entry-address .entry-meta").textContent = kind;
+    const detail = row.querySelector(".entry-detail");
+    if (inverse) {
+        detail.querySelector("p").textContent = "این قاعده با تطبیق معکوس به کار می‌رود.";
+        row.querySelector(".badge").textContent = "تطبیق معکوس";
+    } else detail.querySelector("p").remove();
+    appendMemberships(detail, groups, groupAttributes);
     const copy = row.querySelector("button");
     copy.hidden = !navigator.clipboard?.writeText;
-    copy.dataset.copy = rule.value;
-    copy.setAttribute("aria-label", `کپی ${rule.value}`);
+    copy.dataset.copy = value;
+    copy.setAttribute("aria-label", `کپی ${value}`);
     return row;
 }
 
 async function loadUpstream() {
     const response = await fetch(document.body.dataset.manifest, { cache: "no-cache" });
     if (!response.ok) throw new Error("Upstream index could not be loaded");
-    const manifest = await response.json();
-    const profiles = [["site", "geosite.dat"], ["ip", "geoip.dat"]].map(([kind, file]) => {
-        const { bytes, sha256, groups } = manifest.files[file];
-        return { kind, url: manifest.source.asset_base + file, bytes, sha256, groups };
-    });
-    const tags = [...new Set(profiles.flatMap(profile => Object.keys(profile.groups)))].sort();
+    const { groups: tags, shards, shared } = await response.json();
     const pinned = ["IR", "CATEGORY-IR"].filter(tag => tags.includes(tag));
     for (const tag of [...pinned, ...tags.filter(tag => !pinned.includes(tag))]) {
         const label = tag === "IR" ? "ایران · IR" : tag === "CATEGORY-IR" ? "دستهٔ ایران · CATEGORY-IR" : tag;
         group.add(new Option(label, tag));
     }
     const worker = new Worker(document.body.dataset.worker, { type: "module" });
-    worker.postMessage({ profiles });
-    return worker;
+    worker.postMessage({ shards: shards.map(shard => ({ ...shard, url: new URL(shard.url, response.url).href })) });
+    return { worker, shared };
 }
 
 async function activateSearch() {
@@ -111,9 +129,11 @@ async function activateSearch() {
     const { entries } = await response.json();
     const scope = document.body.dataset.category;
     const rows = new Map(Array.from(staticRows.querySelectorAll("[data-entry]"), (row) => [row.dataset.entry, row]));
+    const { worker, shared = {} } = await upstream ?? {};
     const index = entries.filter((entry) => !scope || entry.category === scope).map((entry) => ({
         entry,
         row: rows.get(entry.type + ":" + entry.value),
+        memberships: shared[entry.type + ":" + entry.value],
         range: indexedRange(entry),
         suffix: entry.type === "wildcard" ? entry.value.slice(1) : null,
         text: normalized([
@@ -124,8 +144,12 @@ async function activateSearch() {
     if (index.length !== rows.size || index.some(({ row }) => !row)) {
         throw new Error("The published dataset and catalog differ");
     }
+    for (const { row, memberships } of index) {
+        if (!memberships) continue;
+        row.dataset.groups = memberships.groups.join(" ");
+        appendMemberships(row.querySelector(".entry-detail"), memberships.groups, memberships.attributes);
+    }
 
-    const worker = await upstream;
     const defaultPageSize = pageSize.value;
     let page;
     let values;
@@ -162,14 +186,17 @@ async function activateSearch() {
         values = Object.fromEntries(fields.map((name) => [name, form.elements.namedItem(name).value.trim()]));
         terms = normalized(values.q).split(/\s+/).filter(Boolean)
             .map((text) => ({ text, address: parseAddress(text), hostname: hostnameTerm(text) }));
-        const includeLocal = !values.group || values.group === "local";
-        matches = includeLocal ? index.filter(({ entry, text, range, suffix }) => (!values.category || values.category === entry.category)
+        matches = index.filter(({ entry, text, range, suffix, memberships }) =>
+            (!values.group || values.group === "local" || (values.group === "upstream"
+                ? Boolean(memberships) : memberships?.groups.includes(values.group)))
+            && (!values.category || values.category === entry.category)
             && (!values.type || values.type === entry.type || (values.type === "ip" && range) || (values.type === "site" && !range))
             && (wildcards.checked || entry.type !== "wildcard")
             && (!values.necessity || values.necessity === entry.necessity)
             && terms.every((term) => term.address
                 ? range?.bits === term.address.bits && (term.address.number >> range.shift) === range.network
-                : text.includes(term.text) || Boolean(suffix && term.hostname?.endsWith(suffix)))) : [];
+                : text.includes(term.text) || Boolean(suffix && term.hostname?.endsWith(suffix))
+                    || (range?.shift === 0n && term.text === `${entry.value}/${range.bits}`)));
     }
 
     function urlForPage(number) {
