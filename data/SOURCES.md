@@ -9,12 +9,15 @@
 - [Iranian Internal Domains](https://github.com/amirmojiry/IranianInternalDomains/blob/bc702e42628dcd1e0745665a8600c979dc086595/list.txt) برای پیدا کردن مقصدهای خدمات عمومی. [مجوز MIT](https://github.com/amirmojiry/IranianInternalDomains/blob/bc702e42628dcd1e0745665a8600c979dc086595/LICENSE)
 - [Iranian Vue.js Companies](https://github.com/ms-fadaei/iranian-vuejs-companies/blob/a612e835da64b883d86ff2320e8f18f66913d196/README.md) برای پیدا کردن وب‌سایت شرکت‌ها و خدمات. [مجوز MIT](https://github.com/ms-fadaei/iranian-vuejs-companies/blob/a612e835da64b883d86ff2320e8f18f66913d196/LICENSE)
 - [APIs made in Iran](https://github.com/MahdiMajidzadeh/APIs-made-in-Iran/blob/d3202931928e9bacc3f08aa9042cbf3fcefeca07/README.md) برای شناسایی دامنهٔ عمومی ارائه‌دهندگان خدمات. [مجوز MIT](https://github.com/MahdiMajidzadeh/APIs-made-in-Iran/blob/d3202931928e9bacc3f08aa9042cbf3fcefeca07/LICENSE)
+- دایرکتوری‌های موضوعی و فهرست رسانه‌های فارسی برای یافتن نامزدهای خبری، آموزشی، درمانی، فروشگاهی و خدمات عمومی. [فهرست آرما](https://lordarma.com/links/) · [فهرست خبر فارسی](https://khabarfarsi.com/farsi-news-site) · [وب‌سایت‌های فارسی در Piperic](https://piperic.com/language/fa) · [فهرست خدمات رسیس](https://www.ressis.net/essential-websites-during-internet-outages/)
 
 ### روش بررسی
 
 نشانی‌های تکراری، نام‌های مستعار قدیمی و مقصدهایی که قاعدهٔ زیردامنهٔ قبلی پوشش می‌داد، از اضافه‌ها کنار گذاشته شدند. برای شناسایی نشانی فعلی از وب‌سایت رسمی، پاسخ DNS عمومی و فهرست موضوعی یا سازمانی مرتبط استفاده شد. بعضی فهرست‌های بالا دادهٔ مشترک دارند، مانند استفادهٔ Iran Hosted Domains از V2Fly.
 
 این بررسی نام میزبان و کاربرد عمومی را پوشش می‌دهد. وضعیت ضرورت خروجی ایران برای هر قاعده با شواهد مخصوص همان مسیر تعیین می‌شود.
+
+برای گسترش پوشش وب فارسی، صفحهٔ عمومی فعال و پاسخ‌های A و AAAA هر نامزد بررسی شدند. نشانی‌های دارای صفحهٔ فارسی و پاسخ‌های عمومی با ثبت و موقعیت ایران پذیرفته شدند. مواردی مانند پنل یا سرور دانلود به استناد پیوند عمومی سایت اصلی بررسی شدند. حضور در یک دایرکتوری یا نتیجهٔ جست‌وجو فقط برای یافتن نامزدها به‌کار رفت.
 
 ### بررسی IP و ASN
 

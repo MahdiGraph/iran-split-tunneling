@@ -1,41 +1,41 @@
 {
-  "total_entries": 1382,
+  "total_entries": 2081,
   "by_type": {
-    "domain": 537,
+    "domain": 1183,
     "wildcard": 38,
     "ipv4": 0,
-    "ipv4_cidr": 767,
+    "ipv4_cidr": 818,
     "ipv6": 0,
-    "ipv6_cidr": 40
+    "ipv6_cidr": 42
   },
   "by_category": {
-    "banking": 64,
+    "banking": 69,
     "payment": 29,
-    "finance": 33,
-    "government": 55,
-    "healthcare": 8,
-    "insurance": 18,
-    "education": 170,
-    "ecommerce": 19,
-    "marketplace": 16,
-    "transportation": 16,
-    "delivery": 10,
+    "finance": 48,
+    "government": 94,
+    "healthcare": 34,
+    "insurance": 23,
+    "education": 196,
+    "ecommerce": 65,
+    "marketplace": 31,
+    "transportation": 48,
+    "delivery": 12,
     "telecommunications": 9,
     "isp": 9,
     "cdn": 19,
-    "hosting": 775,
+    "hosting": 840,
     "dns": 3,
-    "media": 22,
-    "streaming": 20,
-    "news": 44,
-    "social": 12,
+    "media": 55,
+    "streaming": 24,
+    "news": 329,
+    "social": 20,
     "utilities": 1,
-    "public-services": 5,
-    "other": 25
+    "public-services": 38,
+    "other": 85
   },
   "by_necessity": {
     "required": 5,
-    "recommended": 836,
-    "unknown": 541
+    "recommended": 889,
+    "unknown": 1187
   }
 }
