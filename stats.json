@@ -1,0 +1,41 @@
+{
+  "total_entries": 2982,
+  "by_type": {
+    "domain": 1215,
+    "wildcard": 907,
+    "ipv4": 0,
+    "ipv4_cidr": 818,
+    "ipv6": 0,
+    "ipv6_cidr": 42
+  },
+  "by_category": {
+    "banking": 98,
+    "payment": 39,
+    "finance": 82,
+    "government": 147,
+    "healthcare": 59,
+    "insurance": 37,
+    "education": 349,
+    "ecommerce": 111,
+    "marketplace": 53,
+    "transportation": 82,
+    "delivery": 20,
+    "telecommunications": 12,
+    "isp": 15,
+    "cdn": 20,
+    "hosting": 880,
+    "dns": 5,
+    "media": 102,
+    "streaming": 34,
+    "news": 548,
+    "social": 35,
+    "utilities": 2,
+    "public-services": 63,
+    "other": 189
+  },
+  "by_necessity": {
+    "required": 5,
+    "recommended": 901,
+    "unknown": 2076
+  }
+}

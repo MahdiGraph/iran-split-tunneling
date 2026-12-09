@@ -1,0 +1,16 @@
+*.bankmellat.ir
+*.bitpin.ir
+*.blubank.com
+*.bmi.ir
+*.bpi.ir
+*.cdn.edge.sotoon.ir
+*.cloud.ir
+*.digikala.com
+*.filimo.com
+*.iranserver.com
+*.my.gov.ir
+*.rb24.ir
+*.s3mer.net
+*.sb24.ir
+*.soft98.ir
+*.sotoon.ir
