@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+$head
+<body class="upstream-page" data-manifest="../v2ray/upstream.json" data-worker="../upstream-worker.js?v=$asset_version">
+    <a class="skip-link" href="#catalog">رفتن به فهرست</a>
+    <div class="masthead">
+$header
+        <section class="shell hero" aria-labelledby="heading">
+            <div class="hero-copy">
+                <h1 id="heading">فهرست کامل <bdi>Chocolate4U</bdi></h1>
+                <p>گروه‌های اصلی GeoSite و GeoIP را مرور کنید. هر گروه مشخص می‌کند قواعدش برای ایران، یک کشور یا سرویس دیگر، یا مسدودسازی است.</p>
+                <div class="hero-actions">
+                    <a class="primary" href="#catalog">مرور گروه‌ها</a>
+                    <a class="guide-catalog-link" href="../guide/#v2ray">دانلود V2Ray و Xray</a>
+                </div>
+            </div>
+            <aside class="overview" aria-label="آمار مجموعهٔ Chocolate4U">
+                <div class="overview-top"><span>قواعد نسخهٔ بالادستی</span><strong>$upstream_count</strong></div>
+                <dl>
+                    <div><dt>قواعد دامنه</dt><dd>$domains</dd></div>
+                    <div><dt>قواعد آی‌پی</dt><dd>$addresses</dd></div>
+                    <div><dt>گروه‌ها</dt><dd>$groups</dd></div>
+                </dl>
+            </aside>
+        </section>
+    </div>
+    <main class="shell">
+        <nav class="categories" aria-label="فهرست‌های مسیریابی">
+            <a href="../#catalog">فهرست گزینش‌شدهٔ ایران</a>
+            <a href="./" aria-current="page">فهرست کامل Chocolate4U</a>
+        </nav>
+        <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+            <div class="catalog-heading">
+                <h2 id="catalog-title">جست‌وجو در گروه‌ها</h2>
+                <a href="$release" class="catalog-button upstream-release" aria-label="نسخهٔ Chocolate4U"><bdi>$version</bdi></a>
+            </div>
+            <form class="filters upstream-filters" aria-label="جست‌وجوی دادهٔ Chocolate4U">
+                <fieldset disabled>
+                    <legend class="sr-only">انتخاب گروه و جست‌وجو</legend>
+                    <label class="filter">نوع داده
+                        <select name="type"><option value="site">دامنه · GeoSite</option><option value="ip">آی‌پی · GeoIP</option></select>
+                    </label>
+                    <label class="filter upstream-group">گروه
+                        <select name="group"></select>
+                    </label>
+                    <label class="search">
+                        <span>جست‌وجو در گروه</span>
+                        <span class="search-field"><i aria-hidden="true"></i><input type="search" name="q" dir="auto" placeholder="دامنه یا متن قاعده" autocomplete="off"></span>
+                    </label>
+                </fieldset>
+                <div class="results-bar"><p id="result-count" role="status" tabindex="-1"></p></div>
+            </form>
+            <div class="results">
+                <p class="notice" id="inverse-note" hidden>قواعد این گروه در V2Ray با تطبیق معکوس به کار می‌روند.</p>
+                <ul class="upstream-results" id="upstream-results" aria-label="قواعد گروه انتخاب‌شده"></ul>
+                <p class="empty" id="empty-results" hidden>در این گروه قاعدهٔ منطبقی پیدا نشد.</p>
+                <div class="empty" id="upstream-error" hidden>
+                    <p>دریافت یا بررسی فایل بالادستی انجام نشد.</p>
+                    <button type="button" id="upstream-retry" class="catalog-button">تلاش دوباره</button>
+                </div>
+                <div class="pagination" hidden>
+                    <nav class="page-navigation" aria-label="صفحه‌بندی نتایج">
+                        <a class="page-link page-step" data-page-step="previous" aria-label="صفحهٔ قبل"><span>قبلی</span></a>
+                        <div class="page-numbers"></div>
+                        <a class="page-link page-step" data-page-step="next" aria-label="صفحهٔ بعد"><span>بعدی</span></a>
+                    </nav>
+                    <label class="page-size">تعداد در صفحه
+                        <select id="page-size"><option value="25">۲۵</option><option value="50">۵۰</option><option value="100">۱۰۰</option></select>
+                    </label>
+                </div>
+                <noscript><p class="notice">برای مرور قواعد جاوااسکریپت را فعال کنید. <a href="../v2ray/upstream.json">فهرست کامل گروه‌ها</a></p></noscript>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="shell">
+            <span>Iran Split Tunneling</span>
+            <nav aria-label="منابع داده">
+                <a href="$repo" lang="en">GitHub</a>
+                <a href="$release">نسخهٔ منبع</a>
+                <a href="../v2ray/upstream.json">فهرست گروه‌ها</a>
+                <a href="$licenses">منابع و مجوزها</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
