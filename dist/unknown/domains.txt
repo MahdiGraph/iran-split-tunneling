@@ -827,6 +827,7 @@ snapp-box.com
 snapp.doctor
 snapp.ir
 snapp.market
+snapp.taxi
 snappfood.ir
 snappshop.ir
 snapptrip.com

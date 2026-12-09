@@ -9,10 +9,10 @@
   "description": "Curated destination rules for routing selected public services through Iranian egress.",
   "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
   "stats": {
-    "total_entries": 2980,
+    "total_entries": 2982,
     "by_type": {
-      "domain": 1214,
-      "wildcard": 906,
+      "domain": 1215,
+      "wildcard": 907,
       "ipv4": 0,
       "ipv4_cidr": 818,
       "ipv6": 0,
@@ -28,7 +28,7 @@
       "education": 349,
       "ecommerce": 111,
       "marketplace": 53,
-      "transportation": 80,
+      "transportation": 82,
       "delivery": 20,
       "telecommunications": 12,
       "isp": 15,
@@ -46,7 +46,7 @@
     "by_necessity": {
       "required": 5,
       "recommended": 901,
-      "unknown": 2074
+      "unknown": 2076
     }
   },
   "entries": [
@@ -14320,6 +14320,22 @@
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/snapp",
         "https://snapp.express/",
         "https://snapp.market/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "snapp.taxi",
+      "type": "domain",
+      "match": "exact",
+      "name": "Snapp Taxi",
+      "name_fa": "اسنپ",
+      "category": "transportation",
+      "necessity": "unknown",
+      "reason": "Public Snapp ride-hailing and super-app website with Iranian DNS addresses.",
+      "reason_fa": "وب‌سایت عمومی تاکسی اینترنتی و سوپراپ اسنپ با آی‌پی‌های عمومی ایران.",
+      "references": [
+        "https://dns.google/resolve?name=snapp.taxi&type=A",
+        "https://snapp.taxi/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -33589,6 +33605,24 @@
         "https://dns.google/resolve?name=snapp.market&type=A",
         "https://dns.google/resolve?name=www.snapp.market&type=A",
         "https://snapp.market/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "*.snapp.taxi",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Snapp Taxi",
+      "name_fa": "اسنپ",
+      "category": "transportation",
+      "necessity": "unknown",
+      "reason": "Covers official Snapp service subdomains, including its web app.",
+      "reason_fa": "زیردامنه‌های رسمی اسنپ از جمله برنامهٔ تحت وب را پوشش می‌دهد.",
+      "references": [
+        "https://app.snapp.taxi/",
+        "https://dns.google/resolve?name=app.snapp.taxi&type=A",
+        "https://dns.google/resolve?name=snapp.taxi&type=A",
+        "https://snapp.taxi/"
       ],
       "last_verified": "2026-12-09"
     },

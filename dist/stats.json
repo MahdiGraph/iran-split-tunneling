@@ -1,8 +1,8 @@
 {
-  "total_entries": 2980,
+  "total_entries": 2982,
   "by_type": {
-    "domain": 1214,
-    "wildcard": 906,
+    "domain": 1215,
+    "wildcard": 907,
     "ipv4": 0,
     "ipv4_cidr": 818,
     "ipv6": 0,
@@ -18,7 +18,7 @@
     "education": 349,
     "ecommerce": 111,
     "marketplace": 53,
-    "transportation": 80,
+    "transportation": 82,
     "delivery": 20,
     "telecommunications": 12,
     "isp": 15,
@@ -36,6 +36,6 @@
   "by_necessity": {
     "required": 5,
     "recommended": 901,
-    "unknown": 2074
+    "unknown": 2076
   }
 }

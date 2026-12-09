@@ -17,13 +17,13 @@
     ]
   },
   "summary": {
-    "hostnames": 1905,
+    "hostnames": 1908,
     "unique_public_ips": 900,
     "ipv4_addresses": 868,
     "ipv6_addresses": 32,
     "hosts_by_classification": {
       "foreign": 31,
-      "iran": 1864,
+      "iran": 1867,
       "mixed": 5,
       "unresolved": 5
     },
@@ -4743,6 +4743,22 @@
         ]
       },
       "checked_at": "2026-12-09T05:05:05.735208+00:00"
+    },
+    {
+      "hostname": "app.snapp.taxi",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.233.122"
+        ],
+        "google": [
+          "185.143.234.122"
+        ],
+        "cloudflare": [
+          "185.143.234.122"
+        ]
+      },
+      "checked_at": "2026-12-09T05:29:52.686985+00:00"
     },
     {
       "hostname": "arakmu.ac.ir",
@@ -18951,6 +18967,22 @@
           "185.143.234.122"
         ]
       }
+    },
+    {
+      "hostname": "snapp.taxi",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.234.122"
+        ],
+        "google": [
+          "185.143.233.122"
+        ],
+        "cloudflare": [
+          "185.143.233.122"
+        ]
+      },
+      "checked_at": "2026-12-09T05:29:52.686985+00:00"
     },
     {
       "hostname": "snappfood.ir",
@@ -34451,6 +34483,26 @@
       "checked_at": "2026-12-09T05:23:32.285110+00:00"
     },
     {
+      "hostname": "www.snapp.taxi",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.234.122"
+        ],
+        "google": [
+          "185.143.233.122"
+        ],
+        "cloudflare": [
+          "185.143.233.122",
+          "185.143.234.122"
+        ]
+      },
+      "checked_at": "2026-12-09T05:29:52.686985+00:00",
+      "cnames": [
+        "snapp.taxi"
+      ]
+    },
+    {
       "hostname": "www.snappfood.ir",
       "classification": "iran",
       "dns_answers": {
@@ -46639,6 +46691,22 @@
       "asns_added": [
         "AS201150"
       ],
+      "prefixes_added": 0
+    },
+    {
+      "checked_at": "2026-12-09T05:29:52.686985+00:00",
+      "scope": "Official Snapp ride-hailing domain and web app",
+      "hostname_count_probed": 3,
+      "added_hostnames": [
+        "snapp.taxi"
+      ],
+      "added_wildcards": [
+        "*.snapp.taxi"
+      ],
+      "domains_reviewed_but_not_published": {
+        "www.snapp.taxi": "public_hostname_returns_404"
+      },
+      "asns_added": [],
       "prefixes_added": 0
     }
   ]
