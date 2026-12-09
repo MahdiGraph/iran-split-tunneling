@@ -146,6 +146,12 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
 .site-header nav a { color: #d6e9de; text-decoration: none; font-size: .9rem; padding-block: .55rem; white-space: nowrap; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--bright); }
 .site-header nav a[aria-current="page"] { text-decoration: underline; }
+.site-header .nav-github {
+    padding: .3rem .68rem;
+    border: 1px solid #83bc9e74;
+    border-radius: .45rem;
+    font-weight: 750;
+}
 .theme-switch {
     position: relative;
     display: grid;
@@ -712,9 +718,10 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
 
 @media (max-width: 570px) {
     .shell { width: calc(100% - 1.6rem); }
-    .site-header { min-height: 3.55rem; gap: .55rem; }
-    .site-header nav { gap: .55rem; }
+    .site-header { min-height: 3.55rem; gap: .35rem; }
+    .site-header nav { gap: .05rem .3rem; flex-wrap: wrap; justify-content: flex-end; }
     .site-header nav a { font-size: .78rem; }
+    .site-header .nav-github { padding: .55rem .12rem; border-color: transparent; }
     body:not(.guide-page) .site-header .nav-catalog,
     .guide-page .site-header .nav-guide,
     .guide-page .site-header .nav-contribute { display: none; }

@@ -227,6 +227,7 @@ def render_head(template, prefix, title, description, canonical, crawl, asset_ve
 def render_header(template, prefix, guide=False):
     return template.substitute(
         prefix=prefix,
+        repo=REPO,
         catalog_link="../#catalog" if guide else "#catalog",
         contribute_link="../#contribute" if guide else "#contribute",
         guide_link="./" if guide else prefix + "guide/",
