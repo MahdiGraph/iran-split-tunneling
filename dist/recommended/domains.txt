@@ -2,8 +2,13 @@ app.blubank.com
 baam.bmi.ir
 bitpin.ir
 cloud.ir
+entertainment-api.r1-edge-v2.s3mer.net
 filimo.com
+fstatic.r1-edge-v2.s3mer.net
 my.gov.ir
+rpl.r1-edge-v2.s3mer.net
+s3mer.net
 soft98.ir
 sotoon.ir
+static.r1-edge-v2.s3mer.net
 tapsi.ir

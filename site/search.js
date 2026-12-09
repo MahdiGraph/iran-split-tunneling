@@ -59,6 +59,11 @@ function indexedRange(entry) {
     return { bits: address.bits, shift, network: address.number >> shift };
 }
 
+function hostnameTerm(text) {
+    const hostname = text.replace(/\.$/, "");
+    return /^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(hostname) ? hostname : null;
+}
+
 function labelFor(field, value) {
     const options = form.elements.namedItem(field)?.options;
     return Array.from(options ?? []).find((option) => option.value === value)?.text ?? "";
@@ -74,6 +79,7 @@ async function activateSearch() {
         entry,
         row: rows.get(entry.type + ":" + entry.value),
         range: indexedRange(entry),
+        suffix: entry.type === "wildcard" ? entry.value.slice(1) : null,
         text: normalized([
             entry.value, entry.name, entry.name_fa, entry.reason_fa,
             labelFor("category", entry.category),
@@ -101,16 +107,16 @@ async function activateSearch() {
         if (!wildcards.checked && type.value === "wildcard") type.value = "";
         const values = Object.fromEntries(fields.map((name) => [name, form.elements.namedItem(name).value.trim()]));
         const terms = normalized(values.q).split(/\s+/).filter(Boolean)
-            .map((text) => ({ text, address: parseAddress(text) }));
+            .map((text) => ({ text, address: parseAddress(text), hostname: hostnameTerm(text) }));
         let shown = 0;
-        for (const { entry, row, text, range } of index) {
+        for (const { entry, row, text, range, suffix } of index) {
             const matches = (!values.category || values.category === entry.category)
                 && (!values.type || values.type === entry.type)
                 && (wildcards.checked || entry.type !== "wildcard")
                 && (!values.necessity || values.necessity === entry.necessity)
                 && terms.every((term) => term.address
                     ? range?.bits === term.address.bits && (term.address.number >> range.shift) === range.network
-                    : text.includes(term.text));
+                    : text.includes(term.text) || Boolean(suffix && term.hostname?.endsWith(suffix)));
             row.hidden = !matches;
             if (matches) shown += 1;
         }

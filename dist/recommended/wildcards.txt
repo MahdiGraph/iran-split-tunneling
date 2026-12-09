@@ -10,5 +10,6 @@
 *.iranserver.com
 *.my.gov.ir
 *.rb24.ir
+*.s3mer.net
 *.sb24.ir
 *.sotoon.ir

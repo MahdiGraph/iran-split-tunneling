@@ -54,6 +54,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "abramad.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Abramad",
+      "name_fa": "ابرامد",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Abramad.",
+      "reason_fa": "وب‌سایت عمومی ابرامد.",
+      "references": [
+        "https://dns.google/resolve?name=abramad.com&type=A",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "achareh.co",
       "type": "domain",
       "match": "exact",
@@ -419,6 +435,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "api.liara.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public API endpoint for Liara.",
+      "reason_fa": "نشانی عمومی API لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=api.liara.ir&type=A",
+        "https://github.com/liara-cloud/openapi/blob/main/index.mdx"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "app.blubank.com",
       "type": "domain",
       "match": "exact",
@@ -434,6 +466,23 @@
         "https://factnameh.com/fa/fact-checks/2026-06-30-iran-2026-bank-disruptions"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "app.derak.cloud",
+      "type": "domain",
+      "match": "exact",
+      "name": "Derak Cloud",
+      "name_fa": "ابر دراک",
+      "category": "cdn",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for Derak Cloud.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی ابر دراک.",
+      "references": [
+        "https://derak.cloud/",
+        "https://dns.google/resolve?name=app.derak.cloud&type=A",
+        "https://dns.google/resolve?name=app.derak.cloud&type=AAAA"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "arakmu.ac.ir",
@@ -484,6 +533,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://irangaah.ir/universities/arakut",
         "https://www.arakut.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "ariyaserver.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "AriyaServer",
+      "name_fa": "آریاسرور",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for AriyaServer.",
+      "reason_fa": "وب‌سایت عمومی آریاسرور.",
+      "references": [
+        "https://ariyaserver.com/",
+        "https://dns.google/resolve?name=ariyaserver.com&type=A"
       ],
       "last_verified": "2026-12-09"
     },
@@ -1318,6 +1383,38 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "console.hamravesh.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Hamravesh",
+      "name_fa": "همروش",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for Hamravesh.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی همروش.",
+      "references": [
+        "https://dns.google/resolve?name=console.hamravesh.com&type=A",
+        "https://hamravesh.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "console.liara.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for Liara.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=console.liara.ir&type=A",
+        "https://liara.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "dana-insurance.com",
       "type": "domain",
       "match": "exact",
@@ -1383,6 +1480,23 @@
         "https://dekapost.com/",
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-ir"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "derak.cloud",
+      "type": "domain",
+      "match": "exact",
+      "name": "Derak Cloud",
+      "name_fa": "ابر دراک",
+      "category": "cdn",
+      "necessity": "unknown",
+      "reason": "Public website for Derak Cloud.",
+      "reason_fa": "وب‌سایت عمومی ابر دراک.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://dns.google/resolve?name=derak.cloud&type=A",
+        "https://dns.google/resolve?name=derak.cloud&type=AAAA"
       ],
       "last_verified": "2026-12-09"
     },
@@ -1551,6 +1665,38 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "docs.hamravesh.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Hamravesh",
+      "name_fa": "همروش",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public documentation for Hamravesh.",
+      "reason_fa": "مستندات عمومی همروش.",
+      "references": [
+        "https://dns.google/resolve?name=docs.hamravesh.com&type=A",
+        "https://docs.hamravesh.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "docs.liara.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public documentation for Liara.",
+      "reason_fa": "مستندات عمومی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=docs.liara.ir&type=A",
+        "https://docs.liara.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "doctoreto.com",
       "type": "domain",
       "match": "exact",
@@ -1597,6 +1743,22 @@
         "https://dolat.ir/",
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-gov-ir"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "domaincheck.persiantools.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public API endpoint for PersianTools.",
+      "reason_fa": "نشانی عمومی API پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=domaincheck.persiantools.com&type=A",
+        "https://www.persiantools.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -1884,6 +2046,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "entertainment-api.r1-edge-v2.s3mer.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten streaming infrastructure",
+      "name_fa": "زیرساخت پخش آنتن",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Anten’s official site references this host for streaming content, assets or related API requests.",
+      "reason_fa": "وب‌سایت رسمی آنتن برای محتوای پخش، فایل‌های همراه یا درخواست‌های API از این میزبان استفاده می‌کند.",
+      "references": [
+        "https://dns.google/resolve?name=entertainment-api.r1-edge-v2.s3mer.net&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "epolice.ir",
       "type": "domain",
       "match": "exact",
@@ -2033,6 +2211,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "faraso.org",
+      "type": "domain",
+      "match": "exact",
+      "name": "Faraso Samaneh Pasargad",
+      "name_fa": "فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Faraso Samaneh Pasargad.",
+      "reason_fa": "وب‌سایت عمومی فراسو سامانه پاسارگاد.",
+      "references": [
+        "https://dns.google/resolve?name=faraso.org&type=A",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "farsnews.ir",
       "type": "domain",
       "match": "exact",
@@ -2146,6 +2340,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "fstatic.r1-edge-v2.s3mer.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten streaming infrastructure",
+      "name_fa": "زیرساخت پخش آنتن",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Anten’s official site references this host for streaming content, assets or related API requests.",
+      "reason_fa": "وب‌سایت رسمی آنتن برای محتوای پخش، فایل‌های همراه یا درخواست‌های API از این میزبان استفاده می‌کند.",
+      "references": [
+        "https://dns.google/resolve?name=fstatic.r1-edge-v2.s3mer.net&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "fums.ac.ir",
       "type": "domain",
       "match": "exact",
@@ -2159,6 +2369,22 @@
         "https://github.com/Hipo/university-domains-list/blob/90b1067126ef2726fb087b965dae5991a5a9777b/world_universities_and_domains.json",
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://www.fums.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "ganje.host",
+      "type": "domain",
+      "match": "exact",
+      "name": "GanjeHost",
+      "name_fa": "گنجه هاست",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for GanjeHost.",
+      "reason_fa": "وب‌سایت عمومی گنجه هاست.",
+      "references": [
+        "https://dns.google/resolve?name=ganje.host&type=A",
+        "https://ganje.host/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -2349,6 +2575,54 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "hamgit.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Hamravesh",
+      "name_fa": "همروش",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public managed Git service from Hamravesh.",
+      "reason_fa": "نشانی عمومی سرویس گیت همروش.",
+      "references": [
+        "https://dns.google/resolve?name=hamgit.ir&type=A",
+        "https://docs.hamravesh.com/products/hamgit/intro/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "hamravesh.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Hamravesh",
+      "name_fa": "همروش",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Hamravesh.",
+      "reason_fa": "وب‌سایت عمومی همروش.",
+      "references": [
+        "https://dns.google/resolve?name=hamravesh.com&type=A",
+        "https://hamravesh.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "hamravesh.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Hamravesh",
+      "name_fa": "همروش",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Hamravesh.",
+      "reason_fa": "وب‌سایت عمومی همروش.",
+      "references": [
+        "https://dns.google/resolve?name=hamravesh.ir&type=A",
+        "https://hamravesh.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "hamshahrionline.ir",
       "type": "domain",
       "match": "exact",
@@ -2417,6 +2691,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "hostdl.co",
+      "type": "domain",
+      "match": "exact",
+      "name": "HostDL",
+      "name_fa": "هاست دی ال",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for HostDL.",
+      "reason_fa": "وب‌سایت عمومی هاست دی ال.",
+      "references": [
+        "https://dns.google/resolve?name=hostdl.co&type=A",
+        "https://hostdl.co/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "hostiran.net",
       "type": "domain",
       "match": "exact",
@@ -2429,6 +2719,22 @@
       "references": [
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://hostiran.net/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "hostnegar.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "HostNegar",
+      "name_fa": "هاست نگار",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for HostNegar.",
+      "reason_fa": "وب‌سایت عمومی هاست نگار.",
+      "references": [
+        "https://dns.google/resolve?name=hostnegar.com&type=A",
+        "https://hostnegar.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -2919,6 +3225,38 @@
         "https://irancell.ir/"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "iranhost.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "IranHost",
+      "name_fa": "ایران‌هاست",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for IranHost.",
+      "reason_fa": "وب‌سایت عمومی ایران‌هاست.",
+      "references": [
+        "https://dns.google/resolve?name=iranhost.com&type=A",
+        "https://iranhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "iranic.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Iranic (Ravand Tazeh)",
+      "name_fa": "ایرانیک (روند تازه)",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Iranic (Ravand Tazeh).",
+      "reason_fa": "وب‌سایت عمومی ایرانیک (روند تازه).",
+      "references": [
+        "https://dns.google/resolve?name=iranic.com&type=A",
+        "https://iranic.com/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "iranicard.ir",
@@ -3771,6 +4109,70 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "liara.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Liara.",
+      "reason_fa": "وب‌سایت عمومی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=liara.ir&type=A",
+        "https://liara.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "liara.run",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Liara.",
+      "reason_fa": "وب‌سایت عمومی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=liara.run&type=A",
+        "https://liara.run/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "liara.space",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Liara.",
+      "reason_fa": "وب‌سایت عمومی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=liara.space&type=A",
+        "https://liara.space/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "liara.zone",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Liara.",
+      "reason_fa": "وب‌سایت عمومی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=liara.zone&type=A",
+        "https://liara.zone/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "limoo.host",
       "type": "domain",
       "match": "exact",
@@ -4135,6 +4537,54 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "mizbanfa.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "MizbanFa",
+      "name_fa": "میزبان فا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for MizbanFa.",
+      "reason_fa": "وب‌سایت عمومی میزبان فا.",
+      "references": [
+        "https://dns.google/resolve?name=mizbanfa.net&type=A",
+        "https://mizbanfa.net/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "mizbanonline.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Mizban Online",
+      "name_fa": "میزبان آنلاین",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Mizban Online.",
+      "reason_fa": "وب‌سایت عمومی میزبان آنلاین.",
+      "references": [
+        "https://dns.google/resolve?name=mizbanonline.com&type=A",
+        "https://mizbanonline.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "mizbanyou.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Mizban You",
+      "name_fa": "میزبان شما",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Mizban You.",
+      "reason_fa": "وب‌سایت عمومی میزبان شما.",
+      "references": [
+        "https://dns.google/resolve?name=mizbanyou.com&type=A",
+        "https://mizbanyou.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "mobinnet.ir",
       "type": "domain",
       "match": "exact",
@@ -4404,6 +4854,38 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "my.mizbanfa.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "MizbanFa",
+      "name_fa": "میزبان فا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for MizbanFa.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی میزبان فا.",
+      "references": [
+        "https://dns.google/resolve?name=my.mizbanfa.net&type=A",
+        "https://my.mizbanfa.net/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "my.mizbanonline.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Mizban Online",
+      "name_fa": "میزبان آنلاین",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for Mizban Online.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی میزبان آنلاین.",
+      "references": [
+        "https://dns.google/resolve?name=my.mizbanonline.com&type=A",
+        "https://my.mizbanonline.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "my.tax.gov.ir",
       "type": "domain",
       "match": "exact",
@@ -4649,6 +5131,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "order.persiantools.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for PersianTools.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=order.persiantools.com&type=A",
+        "https://www.persiantools.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "ostadbank.com",
       "type": "domain",
       "match": "exact",
@@ -4777,6 +5275,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/category-gov-ir",
         "https://parliran.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "parsdev.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "ParsDev",
+      "name_fa": "پارس‌دو",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for ParsDev.",
+      "reason_fa": "وب‌سایت عمومی پارس‌دو.",
+      "references": [
+        "https://dns.google/resolve?name=parsdev.com&type=A",
+        "https://parsdev.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -5012,6 +5526,54 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "persiantools.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for PersianTools.",
+      "reason_fa": "وب‌سایت عمومی پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=persiantools.com&type=A",
+        "https://www.persiantools.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "persiantools.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for PersianTools.",
+      "reason_fa": "وب‌سایت عمومی پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=persiantools.ir&type=A",
+        "https://persiantools.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "persiantools.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for PersianTools.",
+      "reason_fa": "وب‌سایت عمومی پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=persiantools.net&type=A",
+        "https://persiantools.net/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "pgu.ac.ir",
       "type": "domain",
       "match": "exact",
@@ -5044,6 +5606,22 @@
         "https://t.me/s/pishgamandsl/1255"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "pishgamweb.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Pishgam Web",
+      "name_fa": "پیشگام وب",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Pishgam Web.",
+      "reason_fa": "وب‌سایت عمومی پیشگام وب.",
+      "references": [
+        "https://dns.google/resolve?name=pishgamweb.net&type=A",
+        "https://pishgamweb.net/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "pnu.ac.ir",
@@ -5160,6 +5738,22 @@
         "https://www.postbank.ir/"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "pouyanit.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Pouyan IT",
+      "name_fa": "پویان آی تی",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Iranian entry hostname for Pouyan IT. Its public website redirects to pouyanit.com.",
+      "reason_fa": "نشانی ورودی پویان آی تی با IP ایران که به وب‌سایت اصلی pouyanit.com هدایت می‌کند.",
+      "references": [
+        "https://dns.google/resolve?name=pouyanit.ir&type=A",
+        "https://pouyanit.com/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "president.ir",
@@ -5281,6 +5875,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://irangaah.ir/universities/qut",
         "https://www.qut.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "radib.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Radib",
+      "name_fa": "رادیب",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Radib.",
+      "reason_fa": "وب‌سایت عمومی رادیب.",
+      "references": [
+        "https://dns.google/resolve?name=radib.com&type=A",
+        "https://radib.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -5516,6 +6126,22 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "rpl.r1-edge-v2.s3mer.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten streaming infrastructure",
+      "name_fa": "زیرساخت پخش آنتن",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Anten’s official site references this host for streaming content, assets or related API requests.",
+      "reason_fa": "وب‌سایت رسمی آنتن برای محتوای پخش، فایل‌های همراه یا درخواست‌های API از این میزبان استفاده می‌کند.",
+      "references": [
+        "https://dns.google/resolve?name=rpl.r1-edge-v2.s3mer.net&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "rqbank.ir",
       "type": "domain",
       "match": "exact",
@@ -5564,6 +6190,38 @@
         "https://github.com/Hipo/university-domains-list/blob/90b1067126ef2726fb087b965dae5991a5a9777b/world_universities_and_domains.json",
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://www.rums.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "s3mer.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten streaming infrastructure",
+      "name_fa": "زیرساخت پخش آنتن",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Base domain for hosts referenced by Anten’s official streaming site. Public DNS returns an Iranian address.",
+      "reason_fa": "دامنهٔ پایهٔ میزبان‌هایی که وب‌سایت رسمی پخش آنتن از آن‌ها استفاده می‌کند. DNS عمومی برای این دامنه آی‌پی ایران برمی‌گرداند.",
+      "references": [
+        "https://dns.google/resolve?name=s3mer.net&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "saba.host",
+      "type": "domain",
+      "match": "exact",
+      "name": "Saba Host",
+      "name_fa": "صباهاست",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Saba Host.",
+      "reason_fa": "وب‌سایت عمومی صباهاست.",
+      "references": [
+        "https://dns.google/resolve?name=saba.host&type=A",
+        "https://saba.host/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -6148,6 +6806,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "shetabanhost.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Shetaban Host",
+      "name_fa": "شتابان هاست",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Shetaban Host.",
+      "reason_fa": "وب‌سایت عمومی شتابان هاست.",
+      "references": [
+        "https://dns.google/resolve?name=shetabanhost.com&type=A",
+        "https://shetabanhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "sheypoor.com",
       "type": "domain",
       "match": "exact",
@@ -6523,6 +7197,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "static.r1-edge-v2.s3mer.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten streaming infrastructure",
+      "name_fa": "زیرساخت پخش آنتن",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Anten’s official site references this host for streaming content, assets or related API requests.",
+      "reason_fa": "وب‌سایت رسمی آنتن برای محتوای پخش، فایل‌های همراه یا درخواست‌های API از این میزبان استفاده می‌کند.",
+      "references": [
+        "https://dns.google/resolve?name=static.r1-edge-v2.s3mer.net&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "sukuk.ir",
       "type": "domain",
       "match": "exact",
@@ -6553,6 +7243,22 @@
         "https://github.com/Hipo/university-domains-list/blob/90b1067126ef2726fb087b965dae5991a5a9777b/world_universities_and_domains.json",
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://www.sums.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "support.persiantools.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public client or support endpoint for PersianTools.",
+      "reason_fa": "نشانی عمومی پنل کاربری یا پشتیبانی پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=support.persiantools.com&type=A",
+        "https://www.persiantools.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -6656,6 +7362,22 @@
         "https://github.com/bootmortis/iran-hosted-domains/blob/646b6914b7b82ea4d52c112cb59d4ceb1f3ebbca/domains.txt",
         "https://irangaah.ir/universities/tabrizu",
         "https://www.tabrizu.ac.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "talashnet.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Talash Net",
+      "name_fa": "تلاش نت",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Talash Net.",
+      "reason_fa": "وب‌سایت عمومی تلاش نت.",
+      "references": [
+        "https://dns.google/resolve?name=talashnet.com&type=A",
+        "https://talashnet.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -7569,6 +8291,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "webramz.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Webramz",
+      "name_fa": "وب رمز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Webramz.",
+      "reason_fa": "وب‌سایت عمومی وب رمز.",
+      "references": [
+        "https://dns.google/resolve?name=webramz.com&type=A",
+        "https://webramz.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "wepod.ir",
       "type": "domain",
       "match": "exact",
@@ -7586,6 +8324,38 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "www.abramad.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Abramad",
+      "name_fa": "ابرامد",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Abramad.",
+      "reason_fa": "وب‌سایت عمومی ابرامد.",
+      "references": [
+        "https://dns.google/resolve?name=www.abramad.com&type=A",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.afranet.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Afranet",
+      "name_fa": "افرانت",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Afranet.",
+      "reason_fa": "وب‌سایت عمومی افرانت.",
+      "references": [
+        "https://dns.google/resolve?name=www.afranet.com&type=A",
+        "https://www.afranet.com/fa"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "www.androidha.com",
       "type": "domain",
       "match": "exact",
@@ -7598,6 +8368,55 @@
       "references": [
         "https://dns.google/resolve?name=www.androidha.com&type=A",
         "https://www.androidha.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.anten.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Anten",
+      "name_fa": "آنتن",
+      "category": "streaming",
+      "necessity": "unknown",
+      "reason": "Official sports streaming website for Anten.",
+      "reason_fa": "وب‌سایت رسمی پخش مسابقات آنتن.",
+      "references": [
+        "https://dns.google/resolve?name=www.anten.ir&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.bertina.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Bertina",
+      "name_fa": "برتینا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Bertina.",
+      "reason_fa": "وب‌سایت عمومی برتینا.",
+      "references": [
+        "https://dns.google/resolve?name=www.bertina.ir&type=A",
+        "https://www.bertina.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.derak.cloud",
+      "type": "domain",
+      "match": "exact",
+      "name": "Derak Cloud",
+      "name_fa": "ابر دراک",
+      "category": "cdn",
+      "necessity": "unknown",
+      "reason": "Public website for Derak Cloud.",
+      "reason_fa": "وب‌سایت عمومی ابر دراک.",
+      "references": [
+        "https://derak.cloud/",
+        "https://dns.google/resolve?name=www.derak.cloud&type=A",
+        "https://dns.google/resolve?name=www.derak.cloud&type=AAAA"
       ],
       "last_verified": "2026-12-09"
     },
@@ -7635,6 +8454,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "www.faraso.org",
+      "type": "domain",
+      "match": "exact",
+      "name": "Faraso Samaneh Pasargad",
+      "name_fa": "فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Faraso Samaneh Pasargad.",
+      "reason_fa": "وب‌سایت عمومی فراسو سامانه پاسارگاد.",
+      "references": [
+        "https://dns.google/resolve?name=www.faraso.org&type=A",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "www.farsroid.com",
       "type": "domain",
       "match": "exact",
@@ -7647,6 +8482,86 @@
       "references": [
         "https://dns.google/resolve?name=www.farsroid.com&type=A",
         "https://www.farsroid.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.hostdl.co",
+      "type": "domain",
+      "match": "exact",
+      "name": "HostDL",
+      "name_fa": "هاست دی ال",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for HostDL.",
+      "reason_fa": "وب‌سایت عمومی هاست دی ال.",
+      "references": [
+        "https://dns.google/resolve?name=www.hostdl.co&type=A",
+        "https://hostdl.co/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.hostnegar.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "HostNegar",
+      "name_fa": "هاست نگار",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for HostNegar.",
+      "reason_fa": "وب‌سایت عمومی هاست نگار.",
+      "references": [
+        "https://dns.google/resolve?name=www.hostnegar.com&type=A",
+        "https://hostnegar.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.liara.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Liara",
+      "name_fa": "لیارا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Liara.",
+      "reason_fa": "وب‌سایت عمومی لیارا.",
+      "references": [
+        "https://dns.google/resolve?name=www.liara.ir&type=A",
+        "https://liara.ir/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.mizbanfa.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "MizbanFa",
+      "name_fa": "میزبان فا",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for MizbanFa.",
+      "reason_fa": "وب‌سایت عمومی میزبان فا.",
+      "references": [
+        "https://dns.google/resolve?name=www.mizbanfa.net&type=A",
+        "https://mizbanfa.net/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.mizbanonline.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Mizban Online",
+      "name_fa": "میزبان آنلاین",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Mizban Online.",
+      "reason_fa": "وب‌سایت عمومی میزبان آنلاین.",
+      "references": [
+        "https://dns.google/resolve?name=www.mizbanonline.com&type=A",
+        "https://mizbanonline.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -7683,6 +8598,54 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "www.persiantools.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "PersianTools",
+      "name_fa": "پرشین تولز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for PersianTools.",
+      "reason_fa": "وب‌سایت عمومی پرشین تولز.",
+      "references": [
+        "https://dns.google/resolve?name=www.persiantools.com&type=A",
+        "https://www.persiantools.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.pouyanit.ir",
+      "type": "domain",
+      "match": "exact",
+      "name": "Pouyan IT",
+      "name_fa": "پویان آی تی",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Iranian entry hostname for Pouyan IT. Its public website redirects to pouyanit.com.",
+      "reason_fa": "نشانی ورودی پویان آی تی با IP ایران که به وب‌سایت اصلی pouyanit.com هدایت می‌کند.",
+      "references": [
+        "https://dns.google/resolve?name=www.pouyanit.ir&type=A",
+        "https://pouyanit.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.respina.net",
+      "type": "domain",
+      "match": "exact",
+      "name": "Respina",
+      "name_fa": "رسپینا",
+      "category": "isp",
+      "necessity": "unknown",
+      "reason": "Public website for Respina.",
+      "reason_fa": "وب‌سایت عمومی رسپینا.",
+      "references": [
+        "https://dns.google/resolve?name=www.respina.net&type=A",
+        "https://www.respina.net/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "www.sanjesh.org",
       "type": "domain",
       "match": "exact",
@@ -7715,6 +8678,22 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "www.shetabanhost.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Shetaban Host",
+      "name_fa": "شتابان هاست",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Shetaban Host.",
+      "reason_fa": "وب‌سایت عمومی شتابان هاست.",
+      "references": [
+        "https://dns.google/resolve?name=www.shetabanhost.com&type=A",
+        "https://shetabanhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "www.upera.tv",
       "type": "domain",
       "match": "exact",
@@ -7728,6 +8707,22 @@
         "https://cafebazaar.ir/app/techera.upera.app",
         "https://dns.google/resolve?name=www.upera.tv&type=A",
         "https://upera.tv/app"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "www.webramz.com",
+      "type": "domain",
+      "match": "exact",
+      "name": "Webramz",
+      "name_fa": "وب رمز",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Webramz.",
+      "reason_fa": "وب‌سایت عمومی وب رمز.",
+      "references": [
+        "https://dns.google/resolve?name=www.webramz.com&type=A",
+        "https://webramz.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -7847,6 +8842,22 @@
         "https://www.zarinpal.com/"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "zhaket.cloud",
+      "type": "domain",
+      "match": "exact",
+      "name": "Zhaket Cloud",
+      "name_fa": "ژاکت کلود",
+      "category": "hosting",
+      "necessity": "unknown",
+      "reason": "Public website for Zhaket Cloud.",
+      "reason_fa": "وب‌سایت عمومی ژاکت کلود.",
+      "references": [
+        "https://dns.google/resolve?name=zhaket.cloud&type=A",
+        "https://zhaket.cloud/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "zhaket.com",
@@ -8343,6 +9354,24 @@
         "https://www.tasnimnews.ir/fa/news/1405/06/03/3680032"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "*.s3mer.net",
+      "type": "wildcard",
+      "match": "subdomains",
+      "name": "Anten streaming infrastructure",
+      "name_fa": "زیرساخت پخش آنتن",
+      "category": "streaming",
+      "necessity": "recommended",
+      "reason": "Covers all subdomains of the streaming infrastructure used by Anten, including nested streaming and asset hosts.",
+      "reason_fa": "همهٔ زیردامنه‌های زیرساخت پخش آنتن، از جمله میزبان‌های چندسطحی استریم، فایل‌ها و API را پوشش می‌دهد.",
+      "references": [
+        "https://dns.google/resolve?name=r1-edge-v2.s3mer.net&type=A",
+        "https://dns.google/resolve?name=rpl.r1-edge-v2.s3mer.net&type=A",
+        "https://dns.google/resolve?name=s3mer.net&type=A",
+        "https://www.anten.ir/"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "*.sb24.ir",
@@ -8951,6 +9980,251 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "158.58.184.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/158.58.184.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=158.58.184.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "158.58.185.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/158.58.185.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=158.58.185.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "158.58.186.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/158.58.186.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=158.58.186.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "158.58.188.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/158.58.188.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=158.58.188.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "158.58.190.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/158.58.190.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=158.58.190.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "158.58.191.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/158.58.191.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=158.58.191.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.16.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=iranic.com&type=A",
+        "https://rdap.db.ripe.net/ip/164.138.16.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.16.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.17.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.17.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.17.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.18.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.18.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.18.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.19.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.19.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.19.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.20.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.20.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.20.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.21.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.21.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.21.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.22.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.22.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.22.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "164.138.23.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/164.138.23.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=164.138.23.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "164.215.56.0/21",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -9295,6 +10569,79 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "185.10.72.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=iranhost.com&type=A",
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/185.10.72.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.10.72.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.10.73.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/185.10.73.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.10.73.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.10.74.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/185.10.74.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.10.74.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.10.75.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/185.10.75.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.10.75.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "185.105.120.0/22",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -9586,6 +10933,62 @@
         "https://dns.google/resolve?name=codal.ir&type=A",
         "https://rdap.db.ripe.net/ip/185.117.205.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.117.205.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.119.240.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60014 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60014 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.119.240.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60014.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.119.240.0%2F24&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.119.241.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60014 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60014 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=abramad.com&type=A",
+        "https://dns.google/resolve?name=www.abramad.com&type=A",
+        "https://rdap.db.ripe.net/ip/185.119.241.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60014.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.119.241.0%2F24&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.119.242.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60014 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60014 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.119.242.0/23",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60014.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.119.242.0%2F23&min_peers_seeing=5",
+        "https://www.abramad.com/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -10653,6 +12056,42 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "185.179.90.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.179.90.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.179.90.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.187.85.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60014 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60014 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.187.85.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60014.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.187.85.0%2F24&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "185.188.104.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -10927,6 +12366,60 @@
         "https://dns.google/resolve?name=ihio.gov.ir&type=A",
         "https://rdap.db.ripe.net/ip/185.198.160.0/22",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.198.160.0%2F22&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.2.12.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.2.12.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.2.12.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.2.13.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.2.13.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.2.13.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.2.15.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.2.15.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.2.15.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -11284,6 +12777,23 @@
         "https://dns.google/resolve?name=izbank.ir&type=A",
         "https://rdap.db.ripe.net/ip/185.222.180.0/22",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.222.180.0%2F22&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.222.210.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.222.210.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.222.210.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -11706,6 +13216,78 @@
         "https://rdap.db.ripe.net/ip/185.24.139.0/24",
         "https://rightel.ir/",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.24.139.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.24.252.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/185.24.252.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.24.252.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.24.253.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/185.24.253.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.24.253.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.24.254.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/185.24.254.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.24.254.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.24.255.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/185.24.255.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.24.255.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -12217,6 +13799,24 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "185.53.140.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost public hosting",
+      "name_fa": "میزبانی عمومی مبین هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS204544 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS204544 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.53.140.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS204544.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.53.140.0%2F24&min_peers_seeing=5",
+        "https://www.mobinhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "185.53.141.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -12368,6 +13968,42 @@
       "references": [
         "https://rdap.db.ripe.net/ip/185.7.212.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.7.212.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.73.112.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.73.112.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.73.112.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.73.114.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.73.114.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.73.114.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -12659,6 +14295,57 @@
         "https://rdap.db.ripe.net/ip/185.86.181.0/24",
         "https://sindad.com/",
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.86.181.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.86.36.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.86.36.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.86.36.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.86.37.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.86.37.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.86.37.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.86.38.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Ravand Tazeh public network",
+      "name_fa": "شبکهٔ عمومی روند تازه",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS59431 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS59431 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.86.38.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS59431.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.86.38.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -13146,6 +14833,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "193.106.190.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS211325 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS211325 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/193.106.190.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS211325.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=193.106.190.0%2F24&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "193.141.126.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -13618,6 +15323,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "194.225.135.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/194.225.135.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.225.135.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "194.225.166.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -13699,6 +15422,24 @@
         "https://dns.google/resolve?name=nic.ir&type=A",
         "https://rdap.db.ripe.net/ip/194.225.70.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=194.225.70.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "194.225.91.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/194.225.91.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.225.91.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -13862,6 +15603,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "194.62.17.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/194.62.17.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=194.62.17.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "195.114.4.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -13944,6 +15703,24 @@
         "https://dns.google/resolve?name=gaplication.com&type=A",
         "https://rdap.db.ripe.net/ip/195.225.232.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=195.225.232.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "195.226.223.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/195.226.223.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=195.226.223.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -15322,6 +17099,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "45.135.243.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.135.243.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.135.243.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "45.138.132.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -15752,6 +17547,96 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "45.89.222.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.89.222.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.89.222.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "45.89.236.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.89.236.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.89.236.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "45.89.237.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.89.237.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.89.237.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "45.89.238.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.89.238.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.89.238.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "45.89.239.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.89.239.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.89.239.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "45.91.153.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -15995,6 +17880,24 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "46.34.163.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/46.34.163.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=46.34.163.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "5.144.128.0/21",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -16011,6 +17914,81 @@
         "https://www.peeringdb.com/asn/59441"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "5.145.113.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/5.145.113.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.145.113.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.145.114.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/5.145.114.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.145.114.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.145.117.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/5.145.117.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.145.117.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.145.118.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://dns.google/resolve?name=app.derak.cloud&type=A",
+        "https://dns.google/resolve?name=derak.cloud&type=A",
+        "https://dns.google/resolve?name=www.derak.cloud&type=A",
+        "https://rdap.db.ripe.net/ip/5.145.118.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.145.118.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "5.159.49.0/24",
@@ -16497,6 +18475,207 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "5.61.24.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.61.24.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.24.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.61.25.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.61.25.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.25.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.61.26.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=parsdev.com&type=A",
+        "https://rdap.db.ripe.net/ip/5.61.26.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.26.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.61.28.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.61.28.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.28.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.61.29.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.61.29.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.29.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.61.30.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.61.30.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.30.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.61.31.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.61.31.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.61.31.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.63.10.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.63.10.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.10.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.63.12.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.63.12.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.12.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.63.13.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.63.13.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.13.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.63.14.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=faraso.org&type=A",
+        "https://dns.google/resolve?name=www.faraso.org&type=A",
+        "https://rdap.db.ripe.net/ip/5.63.14.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.14.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "5.63.15.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -16510,6 +18689,42 @@
         "https://dns.google/resolve?name=kums.ac.ir&type=A",
         "https://rdap.db.ripe.net/ip/5.63.15.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.15.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.63.8.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.63.8.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.8.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "5.63.9.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/5.63.9.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=5.63.9.0%2F24&min_peers_seeing=5",
+        "https://www.faraso.org/"
       ],
       "last_verified": "2026-12-09"
     },
@@ -16615,6 +18830,24 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "62.220.126.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost public hosting",
+      "name_fa": "میزبانی عمومی مبین هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS204544 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS204544 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/62.220.126.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS204544.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.220.126.0%2F24&min_peers_seeing=5",
+        "https://www.mobinhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "62.220.127.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -16665,6 +18898,24 @@
         "https://www.peeringdb.com/asn/59441"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "62.60.160.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Mizban Online public hosting",
+      "name_fa": "میزبانی عمومی میزبان آنلاین",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS219142 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS219142 را در BGP ثبت کرده است.",
+      "references": [
+        "https://mizbanonline.com/",
+        "https://rdap.db.ripe.net/ip/62.60.160.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS219142.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.160.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
     },
     {
       "value": "62.60.162.0/24",
@@ -16772,6 +19023,42 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "62.60.189.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/62.60.189.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.189.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "62.60.191.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/62.60.191.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.191.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "62.60.192.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -16784,6 +19071,24 @@
       "references": [
         "https://rdap.db.ripe.net/ip/62.60.192.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.192.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "62.60.194.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/62.60.194.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.194.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -16816,6 +19121,24 @@
       "references": [
         "https://rdap.db.ripe.net/ip/62.60.197.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.197.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "62.60.198.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/62.60.198.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.198.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -17068,6 +19391,45 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "62.60.219.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Mizban Online public hosting",
+      "name_fa": "میزبانی عمومی میزبان آنلاین",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS219142 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS219142 را در BGP ثبت کرده است.",
+      "references": [
+        "https://mizbanonline.com/",
+        "https://rdap.db.ripe.net/ip/62.60.219.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS219142.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.219.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "62.60.220.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=liara.run&type=A",
+        "https://dns.google/resolve?name=liara.space&type=A",
+        "https://dns.google/resolve?name=liara.zone&type=A",
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/62.60.220.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=62.60.220.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "77.104.80.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -17281,6 +19643,536 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "78.157.32.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.32.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.32.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.34.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.34.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.34.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.35.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.35.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.35.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.36.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.36.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.36.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.37.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.37.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.37.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.38.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=talashnet.com&type=A",
+        "https://rdap.db.ripe.net/ip/78.157.38.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.38.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.39.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.39.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.39.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.40.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.40.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.40.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.41.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.41.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.41.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.42.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.42.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.42.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.43.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.43.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.43.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.44.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.44.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.44.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.45.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.45.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.45.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.46.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.46.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.46.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.47.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.47.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.47.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.48.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.48.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.48.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.49.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.49.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.49.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.50.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.50.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.50.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.51.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.51.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.51.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.52.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.52.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.52.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.53.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.53.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.53.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.54.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.54.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.54.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.56.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.56.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.56.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.57.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.57.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.57.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.58.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.58.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.58.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.59.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.59.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.59.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.60.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.60.0/23",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.60.0%2F23&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.62.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.62.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.62.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.157.63.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.157.63.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.157.63.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.31.232.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60014 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60014 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.31.232.0/23",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60014.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.31.232.0%2F23&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "78.31.234.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60014 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60014 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/78.31.234.0/23",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60014.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=78.31.234.0%2F23&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "78.38.239.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -17466,6 +20358,24 @@
       "references": [
         "https://rdap.db.ripe.net/ip/81.12.24.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=81.12.24.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "81.12.25.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Hamravesh public cloud",
+      "name_fa": "ابر عمومی همروش",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS214735 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS214735 را در BGP ثبت کرده است.",
+      "references": [
+        "https://hamravesh.com/",
+        "https://rdap.db.ripe.net/ip/81.12.25.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS214735.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=81.12.25.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -18294,6 +21204,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "87.107.167.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost public hosting",
+      "name_fa": "میزبانی عمومی مبین هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS204544 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS204544 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/87.107.167.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS204544.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=87.107.167.0%2F24&min_peers_seeing=5",
+        "https://www.mobinhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "87.107.172.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -18791,6 +21719,44 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "88.135.68.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MizbanFa public hosting",
+      "name_fa": "میزبانی عمومی میزبان فا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS212296 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS212296 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=mizbanfa.net&type=A",
+        "https://dns.google/resolve?name=my.mizbanfa.net&type=A",
+        "https://dns.google/resolve?name=www.mizbanfa.net&type=A",
+        "https://mizbanfa.net/",
+        "https://rdap.db.ripe.net/ip/88.135.68.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS212296.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=88.135.68.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "89.221.92.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/89.221.92.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=89.221.92.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "89.235.79.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -18970,6 +21936,24 @@
       "references": [
         "https://rdap.db.ripe.net/ip/89.42.196.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=89.42.196.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "89.42.199.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/89.42.199.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=89.42.199.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -19247,6 +22231,96 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "92.114.51.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/92.114.51.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=92.114.51.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "92.119.57.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/92.119.57.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=92.119.57.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "92.119.58.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/92.119.58.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=92.119.58.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "92.119.59.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "ParsDev public hosting",
+      "name_fa": "میزبانی عمومی پارس‌دو",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS58262 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS58262 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/92.119.59.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS58262.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=92.119.59.0%2F24&min_peers_seeing=5",
+        "https://www.ripe.net/membership/member-support/list-of-members/ir/parsdev1/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "92.61.180.0/22",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Abramad public cloud",
+      "name_fa": "ابر عمومی ابرامد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS211325 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS211325 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/92.61.180.0/22",
+        "https://rest.db.ripe.net/ripe/aut-num/AS211325.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=92.61.180.0%2F22&min_peers_seeing=5",
+        "https://www.abramad.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "93.115.150.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -19368,6 +22442,24 @@
       "last_verified": "2026-12-08"
     },
     {
+      "value": "94.184.13.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Pouyan IT public hosting",
+      "name_fa": "میزبانی عمومی پویان آی تی",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS212607 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS212607 را در BGP ثبت کرده است.",
+      "references": [
+        "https://pouyanit.ir/",
+        "https://rdap.db.ripe.net/ip/94.184.13.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS212607.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=94.184.13.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "94.184.176.0/21",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -19465,6 +22557,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "94.184.29.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Pouyan IT public hosting",
+      "name_fa": "میزبانی عمومی پویان آی تی",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS212607 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS212607 را در BGP ثبت کرده است.",
+      "references": [
+        "https://pouyanit.ir/",
+        "https://rdap.db.ripe.net/ip/94.184.29.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS212607.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=94.184.29.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "94.184.32.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -19493,6 +22603,26 @@
       "references": [
         "https://rdap.db.ripe.net/ip/94.184.36.0/24",
         "https://stat.ripe.net/data/routing-status/data.json?resource=94.184.36.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "94.184.4.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Pouyan IT public hosting",
+      "name_fa": "میزبانی عمومی پویان آی تی",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS212607 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS212607 را در BGP ثبت کرده است.",
+      "references": [
+        "https://dns.google/resolve?name=pouyanit.ir&type=A",
+        "https://dns.google/resolve?name=www.pouyanit.ir&type=A",
+        "https://pouyanit.ir/",
+        "https://rdap.db.ripe.net/ip/94.184.4.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS212607.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=94.184.4.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -19628,6 +22758,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "95.128.194.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "MobinHost public hosting",
+      "name_fa": "میزبانی عمومی مبین هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS204544 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS204544 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/95.128.194.0/24",
+        "https://rest.db.ripe.net/ripe/aut-num/AS204544.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=95.128.194.0%2F24&min_peers_seeing=5",
+        "https://www.mobinhost.com/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "2001:4188:1a::/48",
       "type": "ipv6_cidr",
       "match": "cidr",
@@ -19642,6 +22790,243 @@
         "https://dns.google/resolve?name=ito.gov.ir&type=A",
         "https://rdap.db.ripe.net/ip/2001:4188:1a::/48",
         "https://stat.ripe.net/data/routing-status/data.json?resource=2001%3A4188%3A1a%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a01:4ac0:1::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/2a01:4ac0:1::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a01%3A4ac0%3A1%3A%3A%2F48&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a01:4ac0:2::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/2a01:4ac0:2::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a01%3A4ac0%3A2%3A%3A%2F48&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a01:4ac0:4::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/2a01:4ac0:4::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a01%3A4ac0%3A4%3A%3A%2F48&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a01:4ac0:5::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Faraso Samaneh Pasargad public network",
+      "name_fa": "شبکهٔ عمومی فراسو سامانه پاسارگاد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS57497 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS57497 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/2a01:4ac0:5::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS57497.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a01%3A4ac0%3A5%3A%3A%2F48&min_peers_seeing=5",
+        "https://www.faraso.org/"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a02:dfc0:1::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/2a02:dfc0:1::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a02%3Adfc0%3A1%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a02:dfc0:2::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/2a02:dfc0:2::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a02%3Adfc0%3A2%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a02:dfc0:3::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/2a02:dfc0:3::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a02%3Adfc0%3A3%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a02:dfc0:4::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "IranHost public hosting",
+      "name_fa": "میزبانی عمومی ایران‌هاست",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS61055 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS61055 را در BGP ثبت کرده است.",
+      "references": [
+        "https://iranhost.com/",
+        "https://rdap.db.ripe.net/ip/2a02:dfc0:4::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS61055.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a02%3Adfc0%3A4%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a04:2f00:3::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/2a04:2f00:3::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a04%3A2f00%3A3%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a04:2f00:d::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/2a04:2f00:d::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a04%3A2f00%3Ad%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a04:2f00:e::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://dns.google/resolve?name=app.derak.cloud&type=AAAA",
+        "https://dns.google/resolve?name=derak.cloud&type=AAAA",
+        "https://dns.google/resolve?name=www.derak.cloud&type=AAAA",
+        "https://rdap.db.ripe.net/ip/2a04:2f00:e::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a04%3A2f00%3Ae%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a04:2f01:3::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/2a04:2f01:3::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a04%3A2f01%3A3%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "value": "2a04:2f01:4::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Derak Cloud infrastructure",
+      "name_fa": "زیرساخت عمومی ابر دراک",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS60423 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS60423 را در BGP ثبت کرده است.",
+      "references": [
+        "https://derak.cloud/docs/",
+        "https://rdap.db.ripe.net/ip/2a04:2f01:4::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS60423.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a04%3A2f01%3A4%3A%3A%2F48&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
     },
@@ -20033,6 +23418,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "2a10:8180::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Fanava data center public network",
+      "name_fa": "شبکهٔ عمومی دیتاسنتر فناوا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS62442 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS62442 را در BGP ثبت کرده است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/2a10:8180::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS62442.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a10%3A8180%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
       "value": "2a11:8a85:400::/38",
       "type": "ipv6_cidr",
       "match": "cidr",
@@ -20048,6 +23450,24 @@
         "https://www.peeringdb.com/asn/216344"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "2a13:bf00:16::/48",
+      "type": "ipv6_cidr",
+      "match": "cidr",
+      "name": "Liara public cloud",
+      "name_fa": "ابر عمومی لیارا",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public infrastructure range registered in Iran for this operator. RIPE RIS observes AS213852 as its exact BGP origin.",
+      "reason_fa": "بازهٔ عمومی زیرساخت این اپراتور در ایران ثبت شده و RIPE RIS مبدأ دقیق AS213852 را در BGP ثبت کرده است.",
+      "references": [
+        "https://liara.ir/",
+        "https://rdap.db.ripe.net/ip/2a13:bf00:16::/48",
+        "https://rest.db.ripe.net/ripe/aut-num/AS213852.json",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=2a13%3Abf00%3A16%3A%3A%2F48&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-09"
     }
   ]
 }

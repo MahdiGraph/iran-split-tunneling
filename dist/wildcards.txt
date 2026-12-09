@@ -23,6 +23,7 @@
 *.nobitex.ir
 *.post.ir
 *.rb24.ir
+*.s3mer.net
 *.sb24.ir
 *.shaparak.ir
 *.shatel.ir

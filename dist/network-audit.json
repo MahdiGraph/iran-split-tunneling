@@ -17,20 +17,20 @@
     ]
   },
   "summary": {
-    "hostnames": 491,
-    "unique_public_ips": 433,
-    "ipv4_addresses": 416,
-    "ipv6_addresses": 17,
+    "hostnames": 567,
+    "unique_public_ips": 495,
+    "ipv4_addresses": 468,
+    "ipv6_addresses": 27,
     "hosts_by_classification": {
-      "foreign": 14,
-      "iran": 473,
-      "mixed": 3,
-      "unresolved": 1
+      "foreign": 23,
+      "iran": 536,
+      "mixed": 5,
+      "unresolved": 3
     },
     "rules_removed": 12,
-    "unique_iranian_asns": 137,
-    "ipv4_ranges_added": 406,
-    "ipv6_ranges_added": 18
+    "unique_iranian_asns": 153,
+    "ipv4_ranges_added": 525,
+    "ipv6_ranges_added": 33
   },
   "asns": [
     "AS5542",
@@ -56,6 +56,7 @@
     "AS34947",
     "AS35043",
     "AS35285",
+    "AS35372",
     "AS35615",
     "AS35690",
     "AS39308",
@@ -109,23 +110,29 @@
     "AS56765",
     "AS57241",
     "AS57457",
+    "AS57497",
     "AS57563",
     "AS57574",
     "AS57687",
     "AS57745",
     "AS58224",
+    "AS58262",
+    "AS59431",
     "AS59441",
     "AS59754",
     "AS59794",
     "AS59912",
     "AS59962",
+    "AS60014",
     "AS60077",
     "AS60148",
     "AS60407",
+    "AS60423",
     "AS60516",
     "AS60627",
     "AS60631",
     "AS60976",
+    "AS61055",
     "AS61129",
     "AS61173",
     "AS61209",
@@ -134,6 +141,7 @@
     "AS62140",
     "AS62198",
     "AS62229",
+    "AS62442",
     "AS64422",
     "AS197207",
     "AS197946",
@@ -148,6 +156,7 @@
     "AS203102",
     "AS203694",
     "AS204213",
+    "AS204544",
     "AS204813",
     "AS204904",
     "AS205550",
@@ -164,12 +173,19 @@
     "AS210470",
     "AS210877",
     "AS211081",
+    "AS211325",
     "AS211491",
     "AS211703",
     "AS212216",
+    "AS212296",
+    "AS212607",
     "AS213807",
+    "AS213852",
     "AS214475",
-    "AS215708"
+    "AS214735",
+    "AS215708",
+    "AS216344",
+    "AS219142"
   ],
   "removed_rules": [
     {
@@ -2826,6 +2842,709 @@
         "getandroid.ir",
         "patoghu.com"
       ]
+    },
+    {
+      "prefix": "92.61.180.0/22",
+      "asn": "AS211325",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.31.232.0/23",
+      "asn": "AS60014",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.31.234.0/23",
+      "asn": "AS60014",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.60.0/23",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.119.242.0/23",
+      "asn": "AS60014",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.61.24.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.61.25.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.61.26.0/24",
+      "asn": "AS58262",
+      "matching_hosts": [
+        "parsdev.com"
+      ]
+    },
+    {
+      "prefix": "5.61.28.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.61.29.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.61.30.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.61.31.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.63.8.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.63.9.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.63.10.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.63.12.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.63.13.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.63.14.0/24",
+      "asn": "AS57497",
+      "matching_hosts": [
+        "faraso.org",
+        "www.faraso.org"
+      ]
+    },
+    {
+      "prefix": "5.145.113.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.145.114.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.145.117.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "5.145.118.0/24",
+      "asn": "AS60423",
+      "matching_hosts": [
+        "app.derak.cloud",
+        "derak.cloud",
+        "www.derak.cloud"
+      ]
+    },
+    {
+      "prefix": "45.89.222.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "45.89.236.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "45.89.237.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "45.89.238.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "45.89.239.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "45.135.243.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "46.34.163.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.160.0/24",
+      "asn": "AS219142",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.189.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.191.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.194.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.198.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.219.0/24",
+      "asn": "AS219142",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "62.60.220.0/24",
+      "asn": "AS213852",
+      "matching_hosts": [
+        "liara.run",
+        "liara.space",
+        "liara.zone"
+      ]
+    },
+    {
+      "prefix": "62.220.126.0/24",
+      "asn": "AS204544",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.32.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.34.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.35.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.36.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.37.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.38.0/24",
+      "asn": "AS62442",
+      "matching_hosts": [
+        "talashnet.com"
+      ]
+    },
+    {
+      "prefix": "78.157.39.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.40.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.41.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.42.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.43.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.44.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.45.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.46.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.47.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.48.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.49.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.50.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.51.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.52.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.53.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.54.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.56.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.57.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.58.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.59.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.62.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "78.157.63.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "81.12.25.0/24",
+      "asn": "AS214735",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "87.107.167.0/24",
+      "asn": "AS204544",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "88.135.68.0/24",
+      "asn": "AS212296",
+      "matching_hosts": [
+        "mizbanfa.net",
+        "my.mizbanfa.net",
+        "www.mizbanfa.net"
+      ]
+    },
+    {
+      "prefix": "89.42.199.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "89.221.92.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "92.114.51.0/24",
+      "asn": "AS213852",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "92.119.57.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "92.119.58.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "92.119.59.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "94.184.4.0/24",
+      "asn": "AS212607",
+      "matching_hosts": [
+        "pouyanit.ir",
+        "www.pouyanit.ir"
+      ]
+    },
+    {
+      "prefix": "94.184.13.0/24",
+      "asn": "AS212607",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "94.184.29.0/24",
+      "asn": "AS212607",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "95.128.194.0/24",
+      "asn": "AS204544",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "158.58.184.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "158.58.185.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "158.58.186.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "158.58.188.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "158.58.190.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "158.58.191.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.16.0/24",
+      "asn": "AS59431",
+      "matching_hosts": [
+        "iranic.com"
+      ]
+    },
+    {
+      "prefix": "164.138.17.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.18.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.19.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.20.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.21.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.22.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "164.138.23.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.2.12.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.2.13.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.2.15.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.10.72.0/24",
+      "asn": "AS61055",
+      "matching_hosts": [
+        "iranhost.com"
+      ]
+    },
+    {
+      "prefix": "185.10.73.0/24",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.10.74.0/24",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.10.75.0/24",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.24.252.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.24.253.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.24.254.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.24.255.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.53.140.0/24",
+      "asn": "AS204544",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.73.112.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.73.114.0/24",
+      "asn": "AS58262",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.86.36.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.86.37.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.86.38.0/24",
+      "asn": "AS59431",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.119.240.0/24",
+      "asn": "AS60014",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.119.241.0/24",
+      "asn": "AS60014",
+      "matching_hosts": [
+        "abramad.com",
+        "www.abramad.com"
+      ]
+    },
+    {
+      "prefix": "185.179.90.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.187.85.0/24",
+      "asn": "AS60014",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "185.222.210.0/24",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "193.106.190.0/24",
+      "asn": "AS211325",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "194.62.17.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "194.225.91.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "194.225.135.0/24",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "195.226.223.0/24",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a01:4ac0:1::/48",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a01:4ac0:2::/48",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a01:4ac0:4::/48",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a01:4ac0:5::/48",
+      "asn": "AS57497",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a02:dfc0:1::/48",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a02:dfc0:2::/48",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a02:dfc0:3::/48",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a02:dfc0:4::/48",
+      "asn": "AS61055",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a04:2f00:3::/48",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a04:2f00:d::/48",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a04:2f00:e::/48",
+      "asn": "AS60423",
+      "matching_hosts": [
+        "app.derak.cloud",
+        "derak.cloud",
+        "www.derak.cloud"
+      ]
+    },
+    {
+      "prefix": "2a04:2f01:3::/48",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a04:2f01:4::/48",
+      "asn": "AS60423",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a10:8180::/48",
+      "asn": "AS62442",
+      "matching_hosts": []
+    },
+    {
+      "prefix": "2a13:bf00:16::/48",
+      "asn": "AS213852",
+      "matching_hosts": []
     }
   ],
   "hosts": [
@@ -2888,6 +3607,22 @@
           "185.143.234.65"
         ]
       }
+    },
+    {
+      "hostname": "abramad.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.119.241.3"
+        ],
+        "google": [
+          "185.119.241.3"
+        ],
+        "cloudflare": [
+          "185.119.241.3"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "abrha.com",
@@ -3244,6 +3979,28 @@
       }
     },
     {
+      "hostname": "api.liara.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "google": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "cloudflare": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "app.blubank.com",
       "classification": "iran",
       "dns_answers": {
@@ -3263,6 +4020,27 @@
           "193.56.118.253"
         ]
       }
+    },
+    {
+      "hostname": "app.derak.cloud",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.145.118.1",
+          "5.145.118.2"
+        ],
+        "google": [
+          "5.145.118.1",
+          "5.145.118.2",
+          "2a04:2f00:e:1::a2"
+        ],
+        "cloudflare": [
+          "5.145.118.1",
+          "5.145.118.2",
+          "2a04:2f00:e:1::a2"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "arakmu.ac.ir",
@@ -3308,6 +4086,22 @@
           "78.38.174.16"
         ]
       }
+    },
+    {
+      "hostname": "ariyaserver.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.212.51.114"
+        ],
+        "google": [
+          "185.212.51.114"
+        ],
+        "cloudflare": [
+          "185.212.51.114"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "art.ac.ir",
@@ -3454,6 +4248,34 @@
           "185.211.88.131"
         ]
       }
+    },
+    {
+      "hostname": "azaronline.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "104.26.2.204",
+          "104.26.3.204",
+          "172.67.72.160"
+        ],
+        "google": [
+          "104.26.2.204",
+          "104.26.3.204",
+          "172.67.72.160",
+          "2606:4700:20::681a:2cc",
+          "2606:4700:20::681a:3cc",
+          "2606:4700:20::ac43:48a0"
+        ],
+        "cloudflare": [
+          "104.26.2.204",
+          "104.26.3.204",
+          "172.67.72.160",
+          "2606:4700:20::681a:2cc",
+          "2606:4700:20::681a:3cc",
+          "2606:4700:20::ac43:48a0"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "azki.com",
@@ -4185,6 +5007,44 @@
       }
     },
     {
+      "hostname": "console.hamravesh.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "46.102.129.179"
+        ],
+        "google": [
+          "46.102.129.179"
+        ],
+        "cloudflare": [
+          "46.102.129.179"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "console.liara.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "google": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "cloudflare": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "dana-insurance.com",
       "classification": "iran",
       "dns_answers": {
@@ -4239,6 +5099,27 @@
           "78.111.7.101"
         ]
       }
+    },
+    {
+      "hostname": "derak.cloud",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.145.118.1",
+          "5.145.118.2"
+        ],
+        "google": [
+          "5.145.118.1",
+          "5.145.118.2",
+          "2a04:2f00:e:1::a2"
+        ],
+        "cloudflare": [
+          "5.145.118.1",
+          "5.145.118.2",
+          "2a04:2f00:e:1::a2"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "deylaman.ac.ir",
@@ -4436,6 +5317,64 @@
       }
     },
     {
+      "hostname": "docker.pouyanit.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "104.21.76.198",
+          "172.67.200.46"
+        ],
+        "google": [
+          "104.21.76.198",
+          "172.67.200.46",
+          "2606:4700:3033::ac43:c82e",
+          "2606:4700:3037::6815:4cc6"
+        ],
+        "cloudflare": [
+          "104.21.76.198",
+          "172.67.200.46",
+          "2606:4700:3033::ac43:c82e",
+          "2606:4700:3037::6815:4cc6"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "docs.hamravesh.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "46.102.138.35"
+        ],
+        "google": [
+          "46.102.138.35"
+        ],
+        "cloudflare": [
+          "46.102.138.35"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "c18.hamravesh.hamserver.ir"
+      ]
+    },
+    {
+      "hostname": "docs.liara.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.208.181.166"
+        ],
+        "google": [
+          "185.208.181.166"
+        ],
+        "cloudflare": [
+          "185.208.181.166"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "doctoreto.com",
       "classification": "iran",
       "dns_answers": {
@@ -4482,6 +5421,22 @@
           "185.143.234.65"
         ]
       }
+    },
+    {
+      "hostname": "domaincheck.persiantools.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.175.169.120"
+        ],
+        "google": [
+          "79.175.169.120"
+        ],
+        "cloudflare": [
+          "79.175.169.120"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "donya-e-eqtesad.com",
@@ -4764,6 +5719,25 @@
       }
     },
     {
+      "hostname": "entertainment-api.r1-edge-v2.s3mer.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "google": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "cloudflare": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "epolice.ir",
       "classification": "iran",
       "dns_answers": {
@@ -4933,6 +5907,22 @@
       }
     },
     {
+      "hostname": "faraso.org",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.63.14.250"
+        ],
+        "google": [
+          "5.63.14.250"
+        ],
+        "cloudflare": [
+          "5.63.14.250"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "farsnews.ir",
       "classification": "iran",
       "dns_answers": {
@@ -5048,6 +6038,25 @@
       }
     },
     {
+      "hostname": "fstatic.r1-edge-v2.s3mer.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "google": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "cloudflare": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "fums.ac.ir",
       "classification": "iran",
       "dns_answers": {
@@ -5061,6 +6070,22 @@
           "5.190.209.199"
         ]
       }
+    },
+    {
+      "hostname": "ganje.host",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.202.6.195"
+        ],
+        "google": [
+          "5.202.6.195"
+        ],
+        "cloudflare": [
+          "5.202.6.195"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "gap.im",
@@ -5247,6 +6272,54 @@
       }
     },
     {
+      "hostname": "hamgit.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "46.102.138.36"
+        ],
+        "google": [
+          "46.102.138.36"
+        ],
+        "cloudflare": [
+          "46.102.138.36"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "hamravesh.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "46.102.138.35"
+        ],
+        "google": [
+          "46.102.138.35"
+        ],
+        "cloudflare": [
+          "46.102.138.35"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "hamravesh.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "81.12.25.2"
+        ],
+        "google": [
+          "81.12.25.2"
+        ],
+        "cloudflare": [
+          "81.12.25.2"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "hamshahrionline.ir",
       "classification": "iran",
       "dns_answers": {
@@ -5309,6 +6382,48 @@
       }
     },
     {
+      "hostname": "hostdl.co",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.40"
+        ],
+        "google": [
+          "79.127.127.40"
+        ],
+        "cloudflare": [
+          "79.127.127.40"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "hostdl.com",
+      "classification": "unresolved",
+      "dns_answers": {
+        "system": [],
+        "google": [],
+        "cloudflare": []
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "hostdl.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "93.95.27.23"
+        ],
+        "google": [
+          "93.95.27.23"
+        ],
+        "cloudflare": [
+          "93.95.27.23"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "hostiran.net",
       "classification": "iran",
       "dns_answers": {
@@ -5325,6 +6440,22 @@
           "185.143.234.65"
         ]
       }
+    },
+    {
+      "hostname": "hostnegar.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "158.58.187.124"
+        ],
+        "google": [
+          "158.58.187.124"
+        ],
+        "cloudflare": [
+          "158.58.187.124"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "hrtc.ir",
@@ -5846,6 +6977,38 @@
           "92.42.50.130"
         ]
       }
+    },
+    {
+      "hostname": "iranhost.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.10.72.20"
+        ],
+        "google": [
+          "185.10.72.20"
+        ],
+        "cloudflare": [
+          "185.10.72.20"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "iranic.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "164.138.16.205"
+        ],
+        "google": [
+          "164.138.16.205"
+        ],
+        "cloudflare": [
+          "164.138.16.205"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "iranicard.ir",
@@ -6642,6 +7805,76 @@
       }
     },
     {
+      "hostname": "liara.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "google": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "cloudflare": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "liara.run",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "62.60.220.7"
+        ],
+        "google": [
+          "62.60.220.7"
+        ],
+        "cloudflare": [
+          "62.60.220.7"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "liara.space",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "62.60.220.7"
+        ],
+        "google": [
+          "62.60.220.7"
+        ],
+        "cloudflare": [
+          "62.60.220.7"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "liara.zone",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "62.60.220.7"
+        ],
+        "google": [
+          "62.60.220.7"
+        ],
+        "cloudflare": [
+          "62.60.220.7"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "limoo.host",
       "classification": "iran",
       "dns_answers": {
@@ -6655,6 +7888,22 @@
           "185.166.104.4"
         ]
       }
+    },
+    {
+      "hostname": "live.pouyanit.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "65.108.27.214"
+        ],
+        "google": [
+          "65.108.27.214"
+        ],
+        "cloudflare": [
+          "65.108.27.214"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "lu.ac.ir",
@@ -6987,6 +8236,100 @@
       }
     },
     {
+      "hostname": "mizbanfa.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "104.21.29.20",
+          "172.67.171.66"
+        ],
+        "google": [
+          "104.21.29.20",
+          "172.67.171.66",
+          "2606:4700:3035::ac43:ab42",
+          "2606:4700:3036::6815:1d14"
+        ],
+        "cloudflare": [
+          "104.21.29.20",
+          "172.67.171.66",
+          "2606:4700:3035::ac43:ab42",
+          "2606:4700:3036::6815:1d14"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "mizbanfa.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "88.135.68.100"
+        ],
+        "google": [
+          "88.135.68.100"
+        ],
+        "cloudflare": [
+          "88.135.68.100"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "mizbanonline.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "37.152.173.170"
+        ],
+        "google": [
+          "37.152.173.170"
+        ],
+        "cloudflare": [
+          "37.152.173.170"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "mizbanonline.ir",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "104.21.60.12",
+          "172.67.186.216"
+        ],
+        "google": [
+          "104.21.60.12",
+          "172.67.186.216",
+          "2606:4700:3034::6815:3c0c",
+          "2606:4700:3037::ac43:bad8"
+        ],
+        "cloudflare": [
+          "104.21.60.12",
+          "172.67.186.216",
+          "2606:4700:3034::6815:3c0c",
+          "2606:4700:3037::ac43:bad8"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "mizbanyou.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "193.5.44.154"
+        ],
+        "google": [
+          "193.5.44.154"
+        ],
+        "cloudflare": [
+          "193.5.44.154"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "mobinhost.com",
       "classification": "foreign",
       "dns_answers": {
@@ -7244,6 +8587,38 @@
         ],
         "cloudflare": []
       }
+    },
+    {
+      "hostname": "my.mizbanfa.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "88.135.68.100"
+        ],
+        "google": [
+          "88.135.68.100"
+        ],
+        "cloudflare": [
+          "88.135.68.100"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "my.mizbanonline.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "37.152.173.170"
+        ],
+        "google": [
+          "37.152.173.170"
+        ],
+        "cloudflare": [
+          "37.152.173.170"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "my.tax.gov.ir",
@@ -7513,6 +8888,22 @@
       }
     },
     {
+      "hostname": "order.persiantools.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.175.169.120"
+        ],
+        "google": [
+          "79.175.169.120"
+        ],
+        "cloudflare": [
+          "79.175.169.120"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "ostadbank.com",
       "classification": "iran",
       "dns_answers": {
@@ -7636,6 +9027,22 @@
           "2.188.15.11"
         ]
       }
+    },
+    {
+      "hostname": "parsdev.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.61.26.5"
+        ],
+        "google": [
+          "5.61.26.5"
+        ],
+        "cloudflare": [
+          "5.61.26.5"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "parsian-bank.ir",
@@ -7877,6 +9284,70 @@
       }
     },
     {
+      "hostname": "persianmizban.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "51.68.188.188"
+        ],
+        "google": [
+          "51.68.188.188"
+        ],
+        "cloudflare": [
+          "51.68.188.188"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "persiantools.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.175.169.119"
+        ],
+        "google": [
+          "79.175.169.119"
+        ],
+        "cloudflare": [
+          "79.175.169.119"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "persiantools.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.129.168.60"
+        ],
+        "google": [
+          "185.129.168.60"
+        ],
+        "cloudflare": [
+          "185.129.168.60"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "persiantools.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.129.168.60"
+        ],
+        "google": [
+          "185.129.168.60"
+        ],
+        "cloudflare": [
+          "185.129.168.60"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "pgu.ac.ir",
       "classification": "iran",
       "dns_answers": {
@@ -7905,6 +9376,22 @@
           "185.126.18.154"
         ]
       }
+    },
+    {
+      "hostname": "pishgamweb.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.144.130.116"
+        ],
+        "google": [
+          "5.144.130.116"
+        ],
+        "cloudflare": [
+          "5.144.130.116"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "pnu.ac.ir",
@@ -8016,6 +9503,38 @@
           "217.218.106.150"
         ]
       }
+    },
+    {
+      "hostname": "pouyanit.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "157.180.108.53"
+        ],
+        "google": [
+          "157.180.108.53"
+        ],
+        "cloudflare": [
+          "157.180.108.53"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "pouyanit.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "94.184.4.240"
+        ],
+        "google": [
+          "94.184.4.240"
+        ],
+        "cloudflare": [
+          "94.184.4.240"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "president.ir",
@@ -8155,6 +9674,41 @@
           "185.143.234.65"
         ]
       }
+    },
+    {
+      "hostname": "r1-edge-v2.s3mer.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "google": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "cloudflare": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "radib.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.202.15.246"
+        ],
+        "google": [
+          "5.202.15.246"
+        ],
+        "cloudflare": [
+          "5.202.15.246"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "radio.ir",
@@ -8394,6 +9948,25 @@
       }
     },
     {
+      "hostname": "rpl.r1-edge-v2.s3mer.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "google": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "cloudflare": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "rqbank.ir",
       "classification": "iran",
       "dns_answers": {
@@ -8437,6 +10010,41 @@
           "80.191.163.191"
         ]
       }
+    },
+    {
+      "hostname": "s3mer.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.166.104.3"
+        ],
+        "google": [
+          "185.166.104.3"
+        ],
+        "cloudflare": [
+          "185.166.104.3"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "saba.host",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.226.140.140",
+          "185.226.142.142"
+        ],
+        "google": [
+          "185.226.140.140",
+          "185.226.142.142"
+        ],
+        "cloudflare": [
+          "185.226.140.140",
+          "185.226.142.142"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "sabteahval.ir",
@@ -8767,6 +10375,22 @@
       }
     },
     {
+      "hostname": "server.ir",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "5.75.202.87"
+        ],
+        "google": [
+          "5.75.202.87"
+        ],
+        "cloudflare": [
+          "5.75.202.87"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "setare.com",
       "classification": "iran",
       "dns_answers": {
@@ -8980,6 +10604,22 @@
           "46.102.139.51"
         ]
       }
+    },
+    {
+      "hostname": "shetabanhost.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.130.50.180"
+        ],
+        "google": [
+          "185.130.50.180"
+        ],
+        "cloudflare": [
+          "185.130.50.180"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "sheypoor.com",
@@ -9359,6 +10999,25 @@
       }
     },
     {
+      "hostname": "static.r1-edge-v2.s3mer.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "google": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ],
+        "cloudflare": [
+          "185.143.232.220",
+          "185.143.235.220"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "sukuk.ir",
       "classification": "iran",
       "dns_answers": {
@@ -9390,6 +11049,22 @@
           "185.143.234.65"
         ]
       }
+    },
+    {
+      "hostname": "support.persiantools.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.175.169.120"
+        ],
+        "google": [
+          "79.175.169.120"
+        ],
+        "cloudflare": [
+          "79.175.169.120"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "sut.ac.ir",
@@ -9489,6 +11164,22 @@
           "95.80.190.154"
         ]
       }
+    },
+    {
+      "hostname": "talashnet.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "78.157.38.87"
+        ],
+        "google": [
+          "78.157.38.87"
+        ],
+        "cloudflare": [
+          "78.157.38.87"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "taliya.ir",
@@ -10411,6 +12102,25 @@
       }
     },
     {
+      "hostname": "webramz.com",
+      "classification": "mixed",
+      "dns_answers": {
+        "system": [
+          "81.88.19.153",
+          "157.90.108.191"
+        ],
+        "google": [
+          "81.88.19.153",
+          "157.90.108.191"
+        ],
+        "cloudflare": [
+          "94.182.172.237",
+          "188.75.78.185"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "wepod.ir",
       "classification": "iran",
       "dns_answers": {
@@ -10424,6 +12134,38 @@
           "213.195.21.72"
         ]
       }
+    },
+    {
+      "hostname": "www.abramad.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.119.241.3"
+        ],
+        "google": [
+          "185.119.241.3"
+        ],
+        "cloudflare": [
+          "185.119.241.3"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.afranet.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "80.75.12.17"
+        ],
+        "google": [
+          "80.75.12.17"
+        ],
+        "cloudflare": [
+          "80.75.12.17"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "www.androidha.com",
@@ -10440,6 +12182,65 @@
         ]
       },
       "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "www.anten.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.143.232.253",
+          "185.143.235.253"
+        ],
+        "google": [
+          "185.143.232.253",
+          "185.143.235.253"
+        ],
+        "cloudflare": [
+          "185.143.232.253",
+          "185.143.235.253"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.bertina.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.88.155.36"
+        ],
+        "google": [
+          "185.88.155.36"
+        ],
+        "cloudflare": [
+          "185.88.155.36"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "bertina.ir"
+      ]
+    },
+    {
+      "hostname": "www.derak.cloud",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.145.118.1",
+          "5.145.118.2"
+        ],
+        "google": [
+          "5.145.118.1",
+          "5.145.118.2",
+          "2a04:2f00:e:1::a2"
+        ],
+        "cloudflare": [
+          "5.145.118.1",
+          "5.145.118.2",
+          "2a04:2f00:e:1::a2"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "www.doostihaa.com",
@@ -10480,6 +12281,22 @@
       ]
     },
     {
+      "hostname": "www.faraso.org",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "5.63.14.250"
+        ],
+        "google": [
+          "5.63.14.250"
+        ],
+        "cloudflare": [
+          "5.63.14.250"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "www.farsroid.com",
       "classification": "iran",
       "dns_answers": {
@@ -10496,6 +12313,111 @@
       "checked_at": "2026-12-09T04:39:11.664272+00:00",
       "cnames": [
         "farsroid.com"
+      ]
+    },
+    {
+      "hostname": "www.hostdl.co",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.127.127.40"
+        ],
+        "google": [
+          "79.127.127.40"
+        ],
+        "cloudflare": [
+          "79.127.127.40"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "hostdl.co"
+      ]
+    },
+    {
+      "hostname": "www.hostdl.com",
+      "classification": "unresolved",
+      "dns_answers": {
+        "system": [],
+        "google": [],
+        "cloudflare": []
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.hostnegar.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "158.58.187.124"
+        ],
+        "google": [
+          "158.58.187.124"
+        ],
+        "cloudflare": [
+          "158.58.187.124"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "hostnegar.com"
+      ]
+    },
+    {
+      "hostname": "www.liara.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "google": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ],
+        "cloudflare": [
+          "185.208.181.174",
+          "185.208.181.175",
+          "185.208.181.176"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.mizbanfa.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "88.135.68.100"
+        ],
+        "google": [
+          "88.135.68.100"
+        ],
+        "cloudflare": [
+          "88.135.68.100"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.mizbanonline.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "37.152.173.170"
+        ],
+        "google": [
+          "37.152.173.170"
+        ],
+        "cloudflare": [
+          "37.152.173.170"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "mizbanonline.com"
       ]
     },
     {
@@ -10555,6 +12477,80 @@
       ]
     },
     {
+      "hostname": "www.persiantools.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "79.175.169.119"
+        ],
+        "google": [
+          "79.175.169.119"
+        ],
+        "cloudflare": [
+          "79.175.169.119"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.pouyanit.com",
+      "classification": "foreign",
+      "dns_answers": {
+        "system": [
+          "104.21.76.198",
+          "172.67.200.46"
+        ],
+        "google": [
+          "104.21.76.198",
+          "172.67.200.46",
+          "2606:4700:3033::ac43:c82e",
+          "2606:4700:3037::6815:4cc6"
+        ],
+        "cloudflare": [
+          "104.21.76.198",
+          "172.67.200.46",
+          "2606:4700:3033::ac43:c82e",
+          "2606:4700:3037::6815:4cc6"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "hostname": "www.pouyanit.ir",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "94.184.4.240"
+        ],
+        "google": [
+          "94.184.4.240"
+        ],
+        "cloudflare": [
+          "94.184.4.240"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "pouyanit.ir"
+      ]
+    },
+    {
+      "hostname": "www.respina.net",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "77.104.74.208"
+        ],
+        "google": [
+          "77.104.74.208"
+        ],
+        "cloudflare": [
+          "77.104.74.208"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "hostname": "www.sanjesh.org",
       "classification": "iran",
       "dns_answers": {
@@ -10589,6 +12585,25 @@
       "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
+      "hostname": "www.shetabanhost.com",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "185.130.50.180"
+        ],
+        "google": [
+          "185.130.50.180"
+        ],
+        "cloudflare": [
+          "185.130.50.180"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "cnames": [
+        "shetabanhost.com"
+      ]
+    },
+    {
       "hostname": "www.upera.tv",
       "classification": "iran",
       "dns_answers": {
@@ -10603,6 +12618,25 @@
         ]
       },
       "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "hostname": "www.webramz.com",
+      "classification": "mixed",
+      "dns_answers": {
+        "system": [
+          "81.88.19.153",
+          "157.90.108.191"
+        ],
+        "google": [
+          "81.88.19.153",
+          "157.90.108.191"
+        ],
+        "cloudflare": [
+          "94.182.172.237",
+          "188.75.78.185"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "www.yasdl.com",
@@ -10716,6 +12750,22 @@
           "185.143.234.1"
         ]
       }
+    },
+    {
+      "hostname": "zhaket.cloud",
+      "classification": "iran",
+      "dns_answers": {
+        "system": [
+          "94.182.105.213"
+        ],
+        "google": [
+          "94.182.105.213"
+        ],
+        "cloudflare": [
+          "94.182.105.213"
+        ]
+      },
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "hostname": "zhaket.com",
@@ -10836,11 +12886,36 @@
       "classification": "iran"
     },
     {
+      "ip": "5.61.26.5",
+      "origin_asn": "AS58262",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "5.63.14.250",
+      "origin_asn": "AS57497",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "5.63.15.94",
       "origin_asn": "AS16292",
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "5.75.202.87",
+      "origin_asn": "AS24940",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.db.ripe.net/ip/5.75.202.87"
     },
     {
       "ip": "5.106.4.1",
@@ -10855,6 +12930,30 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "5.144.130.116",
+      "origin_asn": "AS59441",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "5.145.118.1",
+      "origin_asn": "AS60423",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "5.145.118.2",
+      "origin_asn": "AS60423",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "5.160.104.60",
@@ -10940,6 +13039,22 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "5.202.6.195",
+      "origin_asn": "AS34918",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "5.202.15.246",
+      "origin_asn": "AS34918",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "5.202.255.14",
@@ -11063,6 +13178,14 @@
       "classification": "iran"
     },
     {
+      "ip": "37.152.173.170",
+      "origin_asn": "AS35372",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "37.156.145.182",
       "origin_asn": "AS43754",
       "registry_country": "IR",
@@ -11177,11 +13300,35 @@
       "classification": "iran"
     },
     {
+      "ip": "46.102.129.179",
+      "origin_asn": "AS25184",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "46.102.134.46",
       "origin_asn": "AS25184",
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "46.102.138.35",
+      "origin_asn": "AS25184",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "46.102.138.36",
+      "origin_asn": "AS25184",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "46.102.139.51",
@@ -11234,6 +13381,15 @@
       "classification": "iran"
     },
     {
+      "ip": "51.68.188.188",
+      "origin_asn": "AS16276",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.db.ripe.net/ip/51.68.188.188"
+    },
+    {
       "ip": "51.89.30.80",
       "origin_asn": "AS16276",
       "registry_country": "NL",
@@ -11255,6 +13411,23 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "62.60.220.7",
+      "origin_asn": "AS213852",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "65.108.27.214",
+      "origin_asn": "AS24940",
+      "registry_country": "DE",
+      "geolocation_country": "FI",
+      "classification": "foreign",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.db.ripe.net/ip/65.108.27.214"
     },
     {
       "ip": "77.36.149.70",
@@ -11569,6 +13742,14 @@
       "classification": "iran"
     },
     {
+      "ip": "78.157.38.87",
+      "origin_asn": "AS62442",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "79.127.126.73",
       "origin_asn": "AS43754",
       "registry_country": "IR",
@@ -11617,6 +13798,14 @@
       "checked_at": "2026-12-09T04:39:11.664272+00:00"
     },
     {
+      "ip": "79.127.127.40",
+      "origin_asn": "AS43754",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "79.127.127.99",
       "origin_asn": "AS43754",
       "registry_country": "IR",
@@ -11645,6 +13834,22 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "79.175.169.119",
+      "origin_asn": "AS25184",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "79.175.169.120",
+      "origin_asn": "AS25184",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "79.175.191.78",
@@ -11787,6 +13992,14 @@
       "classification": "iran"
     },
     {
+      "ip": "81.12.25.2",
+      "origin_asn": "AS204544",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "81.12.29.32",
       "origin_asn": "AS51777",
       "registry_country": "IR",
@@ -11806,6 +14019,15 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "81.88.19.153",
+      "origin_asn": "AS8648",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.db.ripe.net/ip/81.88.19.153"
     },
     {
       "ip": "82.99.224.164",
@@ -11946,6 +14168,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "88.135.68.100",
+      "origin_asn": "AS212296",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "88.198.87.73",
@@ -12093,6 +14323,14 @@
       "classification": "iran"
     },
     {
+      "ip": "93.95.27.23",
+      "origin_asn": "AS212216",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "94.101.136.136",
       "origin_asn": "AS50810",
       "registry_country": "IR",
@@ -12121,6 +14359,14 @@
       "classification": "iran"
     },
     {
+      "ip": "94.182.105.213",
+      "origin_asn": "AS213807",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "94.182.113.107",
       "origin_asn": "AS31549",
       "registry_country": "IR",
@@ -12133,6 +14379,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "94.182.172.237",
+      "origin_asn": "AS31549",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "94.182.176.33",
@@ -12161,6 +14415,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "94.184.4.240",
+      "origin_asn": "AS212607",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "94.184.176.129",
@@ -12242,6 +14504,24 @@
       "registry_source": "https://rdap.arin.net/registry/ip/104.21.26.6"
     },
     {
+      "ip": "104.21.29.20",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/104.21.29.20"
+    },
+    {
+      "ip": "104.21.60.12",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/104.21.60.12"
+    },
+    {
       "ip": "104.21.73.98",
       "origin_asn": "AS13335",
       "registry_country": "US",
@@ -12250,12 +14530,38 @@
       "registry_source": "https://rdap.arin.net/registry/ip/104.21.73.98"
     },
     {
+      "ip": "104.21.76.198",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/104.21.76.198"
+    },
+    {
       "ip": "104.21.90.36",
       "origin_asn": "AS13335",
       "registry_country": "US",
       "geolocation_country": "US",
       "classification": "foreign_cdn",
       "registry_source": "https://rdap.arin.net/registry/ip/104.21.90.36"
+    },
+    {
+      "ip": "104.26.2.204",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/104.26.2.204"
+    },
+    {
+      "ip": "104.26.3.204",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "109.72.197.19",
@@ -12309,12 +14615,46 @@
       "classification": "iran"
     },
     {
+      "ip": "157.90.108.191",
+      "origin_asn": "AS24940",
+      "registry_country": "DE",
+      "geolocation_country": "DE",
+      "classification": "foreign",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.db.ripe.net/ip/157.90.108.191"
+    },
+    {
       "ip": "157.90.137.88",
       "origin_asn": "AS24940",
       "registry_country": "DE",
       "geolocation_country": "DE",
       "classification": "foreign",
       "registry_source": "https://rdap.db.ripe.net/ip/157.90.137.88"
+    },
+    {
+      "ip": "157.180.108.53",
+      "origin_asn": "AS24940",
+      "registry_country": "FI",
+      "geolocation_country": "FI",
+      "classification": "foreign",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.db.ripe.net/ip/157.180.108.53"
+    },
+    {
+      "ip": "158.58.187.124",
+      "origin_asn": "AS57497",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "164.138.16.205",
+      "origin_asn": "AS59431",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "164.215.57.47",
@@ -12329,6 +14669,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "172.67.72.160",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "172.67.135.24",
@@ -12347,6 +14695,14 @@
       "registry_source": "https://rdap.arin.net/registry/ip/172.67.160.233"
     },
     {
+      "ip": "172.67.171.66",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "172.67.180.112",
       "origin_asn": "AS13335",
       "registry_country": "US",
@@ -12355,12 +14711,28 @@
       "registry_source": "https://rdap.arin.net/registry/ip/172.67.180.112"
     },
     {
+      "ip": "172.67.186.216",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "172.67.194.138",
       "origin_asn": "AS13335",
       "registry_country": "US",
       "geolocation_country": "US",
       "classification": "foreign_cdn",
       "registry_source": "https://rdap.arin.net/registry/ip/172.67.194.138"
+    },
+    {
+      "ip": "172.67.200.46",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "176.9.239.166",
@@ -12454,6 +14826,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.10.72.20",
+      "origin_asn": "AS61055",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "185.12.101.49",
@@ -12753,6 +15133,14 @@
       "classification": "iran"
     },
     {
+      "ip": "185.119.241.3",
+      "origin_asn": "AS60014",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "185.120.220.179",
       "origin_asn": "AS43754",
       "registry_country": "IR",
@@ -12788,6 +15176,14 @@
       "classification": "iran"
     },
     {
+      "ip": "185.129.168.60",
+      "origin_asn": "AS57687",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "185.129.168.87",
       "origin_asn": "AS57687",
       "registry_country": "IR",
@@ -12816,6 +15212,14 @@
       "geolocation_country": "IR",
       "classification": "iran",
       "checked_at": "2026-12-09T04:39:11.664272+00:00"
+    },
+    {
+      "ip": "185.130.50.180",
+      "origin_asn": "AS201634",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "185.132.124.157",
@@ -12873,6 +15277,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.143.232.220",
+      "origin_asn": "AS205585",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "185.143.232.253",
@@ -12992,6 +15404,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.143.235.220",
+      "origin_asn": "AS205585",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "185.143.235.253",
@@ -13297,6 +15717,38 @@
       "classification": "iran"
     },
     {
+      "ip": "185.208.181.166",
+      "origin_asn": "AS48147",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "185.208.181.174",
+      "origin_asn": "AS48147",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "185.208.181.175",
+      "origin_asn": "AS48147",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "185.208.181.176",
+      "origin_asn": "AS48147",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "185.208.182.139",
       "origin_asn": "AS48147",
       "registry_country": "IR",
@@ -13309,6 +15761,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "185.212.51.114",
+      "origin_asn": "AS216344",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "185.222.182.65",
@@ -13368,6 +15828,14 @@
       "classification": "iran"
     },
     {
+      "ip": "188.75.78.185",
+      "origin_asn": "AS51431",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "188.213.72.112",
       "origin_asn": "AS50810",
       "registry_country": "IR",
@@ -13381,6 +15849,14 @@
       "geolocation_country": "NL",
       "classification": "foreign",
       "registry_source": "https://rdap.db.ripe.net/ip/190.2.147.83"
+    },
+    {
+      "ip": "193.5.44.154",
+      "origin_asn": "AS60631",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "193.8.139.22",
@@ -13807,6 +16283,33 @@
       "registry_source": "https://rdap.apnic.net/ip/2400:52e0:1e03::1486:1"
     },
     {
+      "ip": "2606:4700:20::681a:2cc",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/2606:4700:20::681a:2cc"
+    },
+    {
+      "ip": "2606:4700:20::681a:3cc",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/2606:4700:20::681a:3cc"
+    },
+    {
+      "ip": "2606:4700:20::ac43:48a0",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/2606:4700:20::ac43:48a0"
+    },
+    {
       "ip": "2606:4700:3031::6815:4962",
       "origin_asn": "AS13335",
       "registry_country": "US",
@@ -13822,11 +16325,28 @@
       "classification": "foreign_cdn"
     },
     {
+      "ip": "2606:4700:3033::ac43:c82e",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "registry_source": "https://rdap.arin.net/registry/ip/2606:4700:3033::ac43:c82e"
+    },
+    {
       "ip": "2606:4700:3034::6815:123b",
       "origin_asn": "AS13335",
       "registry_country": "US",
       "geolocation_country": "US",
       "classification": "foreign_cdn"
+    },
+    {
+      "ip": "2606:4700:3034::6815:3c0c",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "2606:4700:3034::ac43:c124",
@@ -13851,6 +16371,22 @@
       "registry_source": "https://rdap.arin.net/registry/ip/2606:4700:3035::6815:5a24"
     },
     {
+      "ip": "2606:4700:3035::ac43:ab42",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
+      "ip": "2606:4700:3036::6815:1d14",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "2606:4700:3037::6815:1494",
       "origin_asn": "AS13335",
       "registry_country": "US",
@@ -13863,6 +16399,14 @@
       "registry_country": "US",
       "geolocation_country": "US",
       "classification": "foreign_cdn"
+    },
+    {
+      "ip": "2606:4700:3037::6815:4cc6",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "2606:4700:3037::ac43:8718",
@@ -13879,6 +16423,14 @@
       "classification": "foreign_cdn"
     },
     {
+      "ip": "2606:4700:3037::ac43:bad8",
+      "origin_asn": "AS13335",
+      "registry_country": "US",
+      "geolocation_country": "US",
+      "classification": "foreign_cdn",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
+    },
+    {
       "ip": "2a02:16c0:0:10::44",
       "origin_asn": null,
       "registry_country": "IR",
@@ -13891,6 +16443,14 @@
       "registry_country": "IR",
       "geolocation_country": "IR",
       "classification": "iran"
+    },
+    {
+      "ip": "2a04:2f00:e:1::a2",
+      "origin_asn": "AS60423",
+      "registry_country": "IR",
+      "geolocation_country": "IR",
+      "classification": "iran",
+      "checked_at": "2026-12-09T04:54:21.135614+00:00"
     },
     {
       "ip": "2a0e:0:1:8::1",
@@ -13949,6 +16509,314 @@
         "AS201634"
       ],
       "prefixes_added": 13
+    },
+    {
+      "checked_at": "2026-12-09T04:54:21.135614+00:00",
+      "scope": "Iranian public hosting providers and Anten streaming infrastructure",
+      "hostname_count_probed": 114,
+      "added_hostnames": [
+        "abramad.com",
+        "api.liara.ir",
+        "app.derak.cloud",
+        "ariyaserver.com",
+        "console.hamravesh.com",
+        "console.liara.ir",
+        "derak.cloud",
+        "docs.hamravesh.com",
+        "docs.liara.ir",
+        "domaincheck.persiantools.com",
+        "entertainment-api.r1-edge-v2.s3mer.net",
+        "faraso.org",
+        "fstatic.r1-edge-v2.s3mer.net",
+        "ganje.host",
+        "hamgit.ir",
+        "hamravesh.com",
+        "hamravesh.ir",
+        "hostdl.co",
+        "hostnegar.com",
+        "iranhost.com",
+        "iranic.com",
+        "liara.ir",
+        "liara.run",
+        "liara.space",
+        "liara.zone",
+        "mizbanfa.net",
+        "mizbanonline.com",
+        "mizbanyou.com",
+        "my.mizbanfa.net",
+        "my.mizbanonline.com",
+        "order.persiantools.com",
+        "parsdev.com",
+        "persiantools.com",
+        "persiantools.ir",
+        "persiantools.net",
+        "pishgamweb.net",
+        "pouyanit.ir",
+        "radib.com",
+        "rpl.r1-edge-v2.s3mer.net",
+        "s3mer.net",
+        "saba.host",
+        "shetabanhost.com",
+        "static.r1-edge-v2.s3mer.net",
+        "support.persiantools.com",
+        "talashnet.com",
+        "webramz.com",
+        "www.abramad.com",
+        "www.afranet.com",
+        "www.anten.ir",
+        "www.bertina.ir",
+        "www.derak.cloud",
+        "www.faraso.org",
+        "www.hostdl.co",
+        "www.hostnegar.com",
+        "www.liara.ir",
+        "www.mizbanfa.net",
+        "www.mizbanonline.com",
+        "www.persiantools.com",
+        "www.pouyanit.ir",
+        "www.respina.net",
+        "www.shetabanhost.com",
+        "www.webramz.com",
+        "zhaket.cloud"
+      ],
+      "added_wildcards": [
+        "*.s3mer.net"
+      ],
+      "domains_reviewed_but_not_published": {
+        "hostdl.com": "no_public_dns_answers_use_hostdl.co",
+        "www.hostdl.com": "no_public_dns_answers_use_hostdl.co",
+        "hostdl.ir": "domain_is_for_sale_and_unrelated_to_the_current_service",
+        "pouyanit.com": "foreign_public_answers_provider_asn_checked_separately",
+        "www.pouyanit.com": "foreign_cdn_answers",
+        "live.pouyanit.com": "foreign_public_answers",
+        "docker.pouyanit.com": "foreign_cdn_answers",
+        "mizbanfa.com": "foreign_cdn_alias_to_mizbanfa.net",
+        "mizbanonline.ir": "official_service_uses_mizbanonline.com",
+        "netafraz.com": "foreign_public_answers",
+        "mobinhost.com": "foreign_public_answers_provider_asn_checked_separately",
+        "server.ir": "foreign_public_answers",
+        "azaronline.com": "foreign_cdn_answers",
+        "persianmizban.com": "foreign_public_answers"
+      },
+      "rechecked_hosts": [
+        {
+          "hostname": "afranet.com",
+          "classification": "iran",
+          "dns_answers": {
+            "system": [
+              "80.75.12.17"
+            ],
+            "google": [
+              "80.75.12.17"
+            ],
+            "cloudflare": [
+              "80.75.12.17"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        },
+        {
+          "hostname": "anten.ir",
+          "classification": "iran",
+          "dns_answers": {
+            "system": [
+              "185.143.232.253",
+              "185.143.235.253"
+            ],
+            "google": [
+              "185.143.232.253",
+              "185.143.235.253"
+            ],
+            "cloudflare": [
+              "185.143.232.253",
+              "185.143.235.253"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        },
+        {
+          "hostname": "bertina.ir",
+          "classification": "iran",
+          "dns_answers": {
+            "system": [
+              "185.88.155.36"
+            ],
+            "google": [
+              "185.88.155.36"
+            ],
+            "cloudflare": [
+              "185.88.155.36"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        },
+        {
+          "hostname": "mobinhost.com",
+          "classification": "foreign",
+          "dns_answers": {
+            "system": [
+              "51.89.30.80"
+            ],
+            "google": [
+              "51.89.30.80"
+            ],
+            "cloudflare": [
+              "51.89.30.80"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        },
+        {
+          "hostname": "netafraz.com",
+          "classification": "foreign",
+          "dns_answers": {
+            "system": [
+              "149.202.28.105"
+            ],
+            "google": [
+              "149.202.28.105"
+            ],
+            "cloudflare": [
+              "149.202.28.105"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        },
+        {
+          "hostname": "respina.net",
+          "classification": "iran",
+          "dns_answers": {
+            "system": [
+              "77.104.74.208"
+            ],
+            "google": [
+              "77.104.74.208"
+            ],
+            "cloudflare": [
+              "77.104.74.208"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        },
+        {
+          "hostname": "sotoon.ir",
+          "classification": "iran",
+          "dns_answers": {
+            "system": [
+              "185.166.104.3",
+              "185.166.104.4"
+            ],
+            "google": [
+              "185.166.104.3",
+              "185.166.104.4"
+            ],
+            "cloudflare": [
+              "185.166.104.3",
+              "185.166.104.4"
+            ]
+          },
+          "checked_at": "2026-12-09T04:54:21.135614+00:00"
+        }
+      ],
+      "changed_dns_address_observations": [],
+      "asns_added": [
+        "AS35372",
+        "AS57497",
+        "AS58262",
+        "AS59431",
+        "AS60014",
+        "AS60423",
+        "AS61055",
+        "AS62442",
+        "AS204544",
+        "AS211325",
+        "AS212296",
+        "AS212607",
+        "AS213852",
+        "AS214735",
+        "AS216344",
+        "AS219142"
+      ],
+      "operator_asns_checked_separately": {
+        "AS219142": {
+          "registry_name": "MizbanOnline",
+          "registry": "https://rest.db.ripe.net/ripe/aut-num/AS219142.json",
+          "official_site": "https://mizbanonline.com/",
+          "current_announcements": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS219142&min_peers_seeing=5",
+          "accepted_prefixes": 2
+        },
+        "AS214735": {
+          "registry_name": "HAMRAVESH",
+          "registry": "https://rest.db.ripe.net/ripe/aut-num/AS214735.json",
+          "official_site": "https://hamravesh.com/",
+          "current_announcements": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS214735&min_peers_seeing=5",
+          "accepted_prefixes": 1
+        },
+        "AS212607": {
+          "registry_name": "POUYANIT-AS",
+          "registry": "https://rest.db.ripe.net/ripe/aut-num/AS212607.json",
+          "official_site": "https://pouyanit.com/",
+          "current_announcements": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS212607&min_peers_seeing=5",
+          "accepted_prefixes": 3
+        },
+        "AS211325": {
+          "registry_name": "ABRAMAD",
+          "registry": "https://rest.db.ripe.net/ripe/aut-num/AS211325.json",
+          "official_site": "https://www.abramad.com/",
+          "current_announcements": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS211325&min_peers_seeing=5",
+          "accepted_prefixes": 2
+        }
+      },
+      "prefixes_added": 134,
+      "prefixes_added_by_asn": {
+        "AS204544": 4,
+        "AS211325": 2,
+        "AS212296": 1,
+        "AS212607": 3,
+        "AS213852": 9,
+        "AS214735": 1,
+        "AS219142": 2,
+        "AS57497": 27,
+        "AS58262": 13,
+        "AS59431": 11,
+        "AS60014": 6,
+        "AS60423": 15,
+        "AS61055": 8,
+        "AS62442": 32
+      },
+      "prefix_skip_counts_by_asn": {
+        "AS211325": {
+          "outside_supported_prefix_size": 1
+        },
+        "AS212607": {
+          "operator_assignment_not_confirmed": 1,
+          "iran_registration_and_geolocation_disagree": 1
+        },
+        "AS216344": {
+          "operator_assignment_not_confirmed": 1,
+          "already_covered_or_overlapping": 2
+        },
+        "AS219142": {
+          "operator_assignment_not_confirmed": 7
+        },
+        "AS35372": {
+          "operator_assignment_not_confirmed": 6
+        },
+        "AS57497": {
+          "iran_registration_and_geolocation_disagree": 4,
+          "operator_assignment_not_confirmed": 2
+        },
+        "AS60423": {
+          "operator_assignment_not_confirmed": 3,
+          "exact_origin_unconfirmed_or_mixed": 1
+        },
+        "AS62442": {
+          "exact_origin_unconfirmed_or_mixed": 1,
+          "operator_assignment_not_confirmed": 3,
+          "iran_registration_and_geolocation_disagree": 2,
+          "outside_supported_prefix_size": 1
+        }
+      }
     }
   ]
 }

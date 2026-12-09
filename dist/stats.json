@@ -1,12 +1,12 @@
 {
-  "total_entries": 1184,
+  "total_entries": 1382,
   "by_type": {
-    "domain": 474,
-    "wildcard": 37,
+    "domain": 537,
+    "wildcard": 38,
     "ipv4": 0,
-    "ipv4_cidr": 648,
+    "ipv4_cidr": 767,
     "ipv6": 0,
-    "ipv6_cidr": 25
+    "ipv6_cidr": 40
   },
   "by_category": {
     "banking": 64,
@@ -21,12 +21,12 @@
     "transportation": 16,
     "delivery": 10,
     "telecommunications": 9,
-    "isp": 8,
-    "cdn": 16,
-    "hosting": 588,
+    "isp": 9,
+    "cdn": 19,
+    "hosting": 775,
     "dns": 3,
     "media": 22,
-    "streaming": 13,
+    "streaming": 20,
     "news": 44,
     "social": 12,
     "utilities": 1,
@@ -35,7 +35,7 @@
   },
   "by_necessity": {
     "required": 5,
-    "recommended": 696,
-    "unknown": 483
+    "recommended": 836,
+    "unknown": 541
   }
 }
