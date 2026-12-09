@@ -11,6 +11,12 @@ const wildcardOption = form.querySelector('[name="type"] option[value="wildcard"
 const copyStatus = document.querySelector("#copy-status");
 const results = document.querySelector(".results");
 const resultHead = results.querySelector(".result-head");
+const pagination = results.querySelector(".pagination");
+const pageSize = pagination.querySelector("#page-size");
+const pageNavigation = pagination.querySelector(".page-navigation");
+const pageNumbers = pagination.querySelector(".page-numbers");
+const previousPage = pagination.querySelector('[data-page-step="previous"]');
+const nextPage = pagination.querySelector('[data-page-step="next"]');
 const downloads = document.querySelector(".downloads");
 const catalog = document.querySelector("#catalog");
 const fields = ["q", "category", "type", "necessity"].filter((name) => form.elements.namedItem(name));
@@ -69,6 +75,12 @@ function labelFor(field, value) {
     return Array.from(options ?? []).find((option) => option.value === value)?.text ?? "";
 }
 
+function pageNumbersToShow(current, total) {
+    if (total <= 5) return Array.from({ length: total }, (_, index) => index + 1);
+    const middle = Math.min(Math.max(current, 3), total - 2);
+    return [1, middle - 1, middle, middle + 1, total];
+}
+
 async function activateSearch() {
     const response = await fetch(document.body.dataset.dataset, { cache: "no-cache" });
     if (!response.ok) throw new Error("Dataset could not be loaded");
@@ -91,73 +103,178 @@ async function activateSearch() {
         throw new Error("The published dataset and catalog differ");
     }
 
-    const filterUrl = new URL(location.href);
-    wildcards.checked = filterUrl.searchParams.get("wildcards") !== "hide";
-    for (const name of fields) {
-        const field = form.elements.namedItem(name);
-        const value = filterUrl.searchParams.get(name);
-        if (value && (!field.options || Array.from(field.options).some((option) => option.value === value))) {
-            field.value = value;
+    const defaultPageSize = pageSize.value;
+    let page;
+    let values;
+    let matches;
+    let updateTimer;
+    let visibleRows = index.map(({ row }) => row);
+
+    function readLocation() {
+        const params = new URLSearchParams(location.search);
+        form.reset();
+        wildcards.checked = params.get("wildcards") !== "hide";
+        for (const name of fields) {
+            const field = form.elements.namedItem(name);
+            const value = params.get(name);
+            if (value && (!field.options || Array.from(field.options).some((option) => option.value === value))) {
+                field.value = value;
+            }
         }
+        const size = params.get("per-page");
+        pageSize.value = Array.from(pageSize.options).some((option) => option.value === size) ? size : defaultPageSize;
+        const requested = normalized(params.get("page") ?? "");
+        page = /^[1-9]\d*$/.test(requested) ? Number(requested) : 1;
     }
 
-    function render(updateUrl = false) {
+    function filterResults() {
         const type = form.elements.namedItem("type");
         if (wildcardOption) wildcardOption.disabled = !wildcards.checked;
         if (!wildcards.checked && type.value === "wildcard") type.value = "";
-        const values = Object.fromEntries(fields.map((name) => [name, form.elements.namedItem(name).value.trim()]));
+        values = Object.fromEntries(fields.map((name) => [name, form.elements.namedItem(name).value.trim()]));
         const terms = normalized(values.q).split(/\s+/).filter(Boolean)
             .map((text) => ({ text, address: parseAddress(text), hostname: hostnameTerm(text) }));
-        let shown = 0;
-        for (const { entry, row, text, range, suffix } of index) {
-            const matches = (!values.category || values.category === entry.category)
-                && (!values.type || values.type === entry.type)
-                && (wildcards.checked || entry.type !== "wildcard")
-                && (!values.necessity || values.necessity === entry.necessity)
-                && terms.every((term) => term.address
-                    ? range?.bits === term.address.bits && (term.address.number >> range.shift) === range.network
-                    : text.includes(term.text) || Boolean(suffix && term.hostname?.endsWith(suffix)));
-            row.hidden = !matches;
-            if (matches) shown += 1;
-        }
-        const shownCount = formatNumber.format(shown);
-        const totalCount = formatNumber.format(index.length);
-        const label = shown === index.length ? shownCount + " مقصد" : shownCount + " از " + totalCount + " مقصد";
-        if (count.textContent !== label) count.textContent = label;
-        resultHead.hidden = shown === 0;
-        empty.hidden = shown !== 0;
+        matches = index.filter(({ entry, text, range, suffix }) => (!values.category || values.category === entry.category)
+            && (!values.type || values.type === entry.type)
+            && (wildcards.checked || entry.type !== "wildcard")
+            && (!values.necessity || values.necessity === entry.necessity)
+            && terms.every((term) => term.address
+                ? range?.bits === term.address.bits && (term.address.number >> range.shift) === range.network
+                : text.includes(term.text) || Boolean(suffix && term.hostname?.endsWith(suffix))));
         const hasFilters = !wildcards.checked || Object.values(values).some(Boolean);
-        reset.hidden = !hasFilters || shown === 0;
+        reset.hidden = !hasFilters || matches.length === 0;
         emptyReset.hidden = !hasFilters;
-        if (updateUrl) {
-            for (const [name, value] of Object.entries(values)) {
-                if (value) filterUrl.searchParams.set(name, value);
-                else filterUrl.searchParams.delete(name);
-            }
-            if (wildcards.checked) filterUrl.searchParams.delete("wildcards");
-            else filterUrl.searchParams.set("wildcards", "hide");
-            filterUrl.hash = location.hash;
-            if (filterUrl.href !== location.href) history.replaceState(null, "", filterUrl);
-        }
     }
 
-    let updateTimer;
+    function urlForPage(number) {
+        const url = new URL(location.href);
+        const params = url.searchParams;
+        for (const [name, value] of Object.entries({
+            ...values,
+            wildcards: wildcards.checked ? "" : "hide",
+            page: number > 1 ? number : "",
+            "per-page": pageSize.value === defaultPageSize ? "" : pageSize.value,
+        })) {
+            if (value) params.set(name, value);
+            else params.delete(name);
+        }
+        return url;
+    }
+
+    function replaceLocation() {
+        const url = urlForPage(page);
+        if (url.href !== location.href) history.replaceState(null, "", url);
+    }
+
+    function renderPage() {
+        const size = Number(pageSize.value);
+        const total = matches.length;
+        const pages = Math.max(1, Math.ceil(total / size));
+        page = Math.min(page, pages);
+        const start = (page - 1) * size;
+        const end = Math.min(start + size, total);
+        const nextRows = new Set(matches.slice(start, end).map(({ row }) => row));
+        for (const row of visibleRows) {
+            if (!nextRows.has(row)) row.hidden = true;
+        }
+        for (const row of nextRows) row.hidden = false;
+        visibleRows = nextRows;
+
+        const filteredCount = formatNumber.format(total);
+        let label = `${filteredCount} مقصد`;
+        if (pages > 1) {
+            label = `نمایش ${formatNumber.format(start + 1)} تا ${formatNumber.format(end)} از ${filteredCount} مقصد`;
+        } else if (total !== index.length) {
+            label = `${filteredCount} از ${formatNumber.format(index.length)} مقصد`;
+        }
+        if (count.textContent !== label) count.textContent = label;
+        resultHead.hidden = total === 0;
+        empty.hidden = total !== 0;
+        pagination.hidden = total <= Number(defaultPageSize);
+        pageNavigation.hidden = pages === 1;
+        if (pages === 1) return;
+
+        for (const [link, number] of [[previousPage, page - 1], [nextPage, page + 1]]) {
+            if (number >= 1 && number <= pages) {
+                link.href = urlForPage(number).href;
+                link.removeAttribute("aria-disabled");
+            } else {
+                link.removeAttribute("href");
+                link.setAttribute("aria-disabled", "true");
+            }
+        }
+        const links = [];
+        let last = 0;
+        for (const number of pageNumbersToShow(page, pages)) {
+            if (number - last > 1) {
+                const gap = document.createElement("span");
+                gap.setAttribute("aria-hidden", "true");
+                gap.textContent = "…";
+                links.push(gap);
+            }
+            const link = document.createElement("a");
+            link.className = "page-link";
+            link.href = urlForPage(number).href;
+            link.textContent = formatNumber.format(number);
+            link.setAttribute("aria-label", `صفحهٔ ${link.textContent}`);
+            if (number === page) link.setAttribute("aria-current", "page");
+            links.push(link);
+            last = number;
+        }
+        pageNumbers.replaceChildren(...links);
+    }
+
+    function showFilters() {
+        filterResults();
+        renderPage();
+    }
+
+    function restoreLocation() {
+        window.clearTimeout(updateTimer);
+        readLocation();
+        showFilters();
+        replaceLocation();
+    }
+
+    restoreLocation();
     controls.disabled = false;
     wildcards.disabled = false;
     form.addEventListener("input", () => {
         window.clearTimeout(updateTimer);
-        render();
-        updateTimer = window.setTimeout(() => render(true), 250);
+        page = 1;
+        showFilters();
+        updateTimer = window.setTimeout(replaceLocation, 250);
     });
     function clearFilters() {
         window.clearTimeout(updateTimer);
         form.reset();
-        render(true);
+        page = 1;
+        showFilters();
+        replaceLocation();
         form.elements.namedItem("q").focus();
     }
     reset.addEventListener("click", clearFilters);
     emptyReset.addEventListener("click", clearFilters);
-    render(true);
+    pageSize.addEventListener("change", () => {
+        window.clearTimeout(updateTimer);
+        page = 1;
+        renderPage();
+        replaceLocation();
+    });
+    pageNavigation.addEventListener("click", (event) => {
+        const link = event.target.closest("a[href]");
+        if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        window.clearTimeout(updateTimer);
+        replaceLocation();
+        if (link.href === location.href) return;
+        history.pushState(null, "", link.href);
+        page = Number(new URL(location.href).searchParams.get("page") ?? 1);
+        renderPage();
+        count.focus({ preventScroll: true });
+        count.scrollIntoView({ block: "start" });
+    });
+    window.addEventListener("popstate", restoreLocation);
 }
 
 if (navigator.clipboard?.writeText) {

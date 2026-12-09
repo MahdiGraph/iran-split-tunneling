@@ -73,7 +73,7 @@ $header
                         نمایش وایلدکارت‌ها
                     </label>
                     <div class="result-actions">
-                        <p id="result-count" role="status">$count مقصد</p>
+                        <p id="result-count" role="status" tabindex="-1">$count مقصد</p>
                         <button type="button" id="reset-filters" hidden>پاک کردن فیلترها</button>
                     </div>
                 </div>
@@ -92,6 +92,21 @@ $header
                         <button class="catalog-button" id="empty-reset" type="button" hidden>پاک کردن فیلترها</button>
                         <a href="#contribute">پیشنهاد افزودن سایت</a>
                     </div>
+                </div>
+                <div class="pagination" hidden>
+                    <nav class="page-navigation" aria-label="صفحه‌بندی نتایج">
+                        <a class="page-link page-step" data-page-step="previous" aria-label="صفحهٔ قبل"><span>قبلی</span></a>
+                        <div class="page-numbers"></div>
+                        <a class="page-link page-step" data-page-step="next" aria-label="صفحهٔ بعد"><span>بعدی</span></a>
+                    </nav>
+                    <label class="page-size">
+                        تعداد در صفحه
+                        <select id="page-size">
+                            <option value="25">۲۵</option>
+                            <option value="50">۵۰</option>
+                            <option value="100">۱۰۰</option>
+                        </select>
+                    </label>
                 </div>
             </div>
             <noscript><p class="notice">برای جست‌وجوی تعاملی جاوااسکریپت را فعال کنید. فهرست و پیوندهای دانلود در دسترس‌اند.</p></noscript>
