@@ -123,6 +123,17 @@ GUIDE = (
     "راهنمای فارسی اسپلیت تانل برای وایرگارد، میکروتیک RouterOS 7، ویندوز، لینوکس، اندروید، آیفون، OpenVPN و OpenWrt با نمونه تنظیمات و روش آزمون.",
 )
 SCRIPTS_AND_STYLES = ("site.css", "theme.js", "search.js", "guide.js")
+CATALOG_FILES = (
+    ("all.txt", "همهٔ قواعد", "TXT"),
+    ("iran.json", "دادهٔ کامل", "JSON"),
+    ("domains.txt", "دامنه‌ها", "TXT"),
+    ("wildcards.txt", "وایلدکارت‌ها", "TXT"),
+    ("ipv4-cidrs.txt", "بازه‌های IPv4", "TXT"),
+    ("ipv6-cidrs.txt", "بازه‌های IPv6", "TXT"),
+    ("ip-ranges.txt", "بازه‌های هر دو خانواده", "TXT"),
+    ("asns.txt", "فهرست ASN", "TXT"),
+    ("network-audit.json", "گزارش بررسی شبکه", "JSON"),
+)
 
 
 def persian_number(count):
@@ -176,6 +187,17 @@ def category_links(prefix, category, entries):
     return "".join(markup)
 
 
+def render_catalog_files(prefix):
+    return "".join(
+        f'<div class="download-row">'
+        f'<a href="{prefix}{filename}">{escape(label)} <bdi>{format_name}</bdi></a>'
+        f'<button type="button" class="catalog-button" data-copy-link="{prefix}{filename}" '
+        f'aria-label="کپی لینک {escape(label)}" hidden>کپی لینک</button>'
+        f'</div>'
+        for filename, label, format_name in CATALOG_FILES
+    )
+
+
 def dataset_jsonld(description, stats):
     text_lists = {
         "domain": "domains.txt", "wildcard": "wildcards.txt",
@@ -188,7 +210,7 @@ def dataset_jsonld(description, stats):
     }]
     distributions.extend(
         {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": RAW + name}
-        for kind, name in text_lists.items() if stats["by_type"][kind]
+        for name in ["all.txt", "ip-ranges.txt", *(name for kind, name in text_lists.items() if stats["by_type"][kind])]
     )
     dataset = {
         "@context": "https://schema.org",
@@ -273,6 +295,7 @@ def render_page(template, head, header, data, asset_version, category=None):
             if category else '<a href="./" aria-current="page">همهٔ مقصدها</a>'
         ),
         category_links=category_links(prefix, category, entries),
+        catalog_files=render_catalog_files(prefix),
         count=persian_number(len(shown)),
         exact=persian_number(exact),
         wild=persian_number(wild),
@@ -323,7 +346,7 @@ def main():
     locations = "\n".join(f"  <url><loc>{escape(link)}</loc></url>" for link in links)
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
-    for filename in ("iran.json", "domains.txt", "wildcards.txt", "ip-ranges.txt", "ipv4-cidrs.txt", "ipv6-cidrs.txt"):
+    for filename, _, _ in CATALOG_FILES:
         shutil.copyfile(dataset_path.with_name(filename), OUTPUT / filename)
     (OUTPUT / "fonts").mkdir(exist_ok=True)
     for asset in (*SCRIPTS_AND_STYLES, "fonts/Vazirmatn.woff2", "fonts/OFL.txt"):

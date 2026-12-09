@@ -16,6 +16,12 @@
 
 این بررسی نام میزبان و کاربرد عمومی را پوشش می‌دهد. وضعیت ضرورت خروجی ایران برای هر قاعده با شواهد مخصوص همان مسیر تعیین می‌شود.
 
+### بررسی IP و ASN
+
+[گزارش بررسی شبکه](network-audit.json) پاسخ‌های عمومی A و AAAA دریافت‌شده از Google Public DNS، Cloudflare و حل‌کنندهٔ سیستم را ثبت می‌کند. برای قواعد وایلدکارت، دامنهٔ پایه و میزبان‌های دقیقِ موجود بررسی می‌شوند. ثبت IP از آمار واگذاری RIRها و برای موارد اختلاف از RDAP گرفته می‌شود. موقعیت گزارش‌شده از [IP Geolocation by DB-IP](https://db-ip.com/db/lite.php)، نسخهٔ Country Lite تحت CC BY 4.0، و نگاشت اولیهٔ IP به ASN از [IPtoASN](https://iptoasn.com/) است. اعلان‌های بازه‌های افزوده‌شده با [RIPEstat](https://stat.ripe.net/docs/data-api/api-endpoints/routing-status) تطبیق داده می‌شوند.
+
+گزارش میان پاسخ ایرانی، پاسخ خارجی، ترکیب هر دو و اختلاف شواهد فرق می‌گذارد. برای مقصدهای پشت CDN، بررسی به لبهٔ عمومی‌ای مربوط است که DNS برمی‌گرداند. فایل ASN فقط مبدأهای یکتای پاسخ‌های دارای شواهد ایرانی را دارد. حدود بازه و کاربرد سازمانی یا میزبانی پیش از افزودن هر CIDR بررسی می‌شوند.
+
 ### Upstream MIT notices
 
 The following copyright notices apply to material adapted from the respective upstream sources.

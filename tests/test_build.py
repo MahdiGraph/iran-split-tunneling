@@ -202,12 +202,23 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual(json.loads(outputs["iran.json"])["stats"], json.loads(outputs["stats.json"]))
         self.assertEqual(outputs["required/ipv4.txt"], b"192.0.2.1\n")
         self.assertEqual(outputs["ip-ranges.txt"], b"192.0.2.0/24\n2001:db8:1::/48\n")
+        self.assertEqual(outputs["all.txt"], b"*.example.com\n192.0.2.0/24\n192.0.2.1\n2001:db8:1::/48\n2001:db8::2\nexample.com\n")
+        self.assertEqual(outputs["required/all.txt"], b"192.0.2.0/24\n192.0.2.1\n")
         self.assertEqual(outputs["unknown/ipv4.txt"], b"")
         self.assertEqual(outputs, build.distribution(self.load(list(reversed(fixture))), SCHEMA)[0])
         hashes = dict(line.split("  ", 1)[::-1] for line in outputs["SHA256SUMS"].decode("ascii").splitlines())
         self.assertEqual(set(hashes), outputs.keys() - {"SHA256SUMS"})
         for path, digest in hashes.items():
             self.assertEqual(digest, hashlib.sha256(outputs[path]).hexdigest())
+
+    def test_network_audit_exports_sorted_distinct_asns(self):
+        entries = self.load([entry()])
+        audit = {"schema_version": 1, "asns": ["AS202319", "AS48434"]}
+        outputs, _ = build.distribution(entries, SCHEMA, audit)
+        self.assertEqual(outputs["asns.txt"], b"AS48434\nAS202319\n")
+        self.assertEqual(json.loads(outputs["network-audit.json"]), audit)
+        with self.assertRaisesRegex(ValueError, "duplicate ASNs"):
+            build.distribution(entries, SCHEMA, {**audit, "asns": ["AS48434", "AS48434"]})
 
     def test_check_mode_detects_stale_files_without_writing(self):
         dist = self.root / "dist"

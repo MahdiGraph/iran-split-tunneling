@@ -1,7 +1,6 @@
 3click.com
 7sobh.com
 abantether.ir
-abrha.com
 achareh.co
 adiban.ac.ir
 adliran.ir
@@ -51,16 +50,13 @@ bazresi.ir
 behdasht.gov.ir
 behpardakht.com
 bertina.ir
-beytoote.com
 bim.ir
 bimeh.com
 bimehasia.com
-bimeonline.com
 birjand.ac.ir
 bit24.cash
 bitpin.ir
 bki.ir
-blogfa.com
 blogsky.com
 blubank.com
 bmi.ir
@@ -114,7 +110,6 @@ eservices.ihio.gov.ir
 eservices.ito.gov.ir
 eservices.tamin.ir
 ettelaat.com
-excoino.com
 faradars.org
 fararu.com
 farsnews.ir
@@ -127,7 +122,6 @@ fums.ac.ir
 gap.im
 gaplication.com
 gau.ac.ir
-ghabzino.com
 git.ir
 gmu.ac.ir
 goums.ac.ir
@@ -166,9 +160,7 @@ imamreza.ac.ir
 ime.co.ir
 imna.ir
 intamedia.ir
-ipna.ir
 iqna.ir
-iran-newspaper.com
 irancell.ir
 iranicard.ir
 iraninsurance.ir
@@ -241,7 +233,6 @@ mihanwebhost.com
 mikhak.mfa.gov.ir
 mimt.gov.ir
 miu.ac.ir
-mobinhost.com
 mobinnet.ir
 mobit.ir
 modares.ac.ir
@@ -264,9 +255,9 @@ myket.ir
 namava.ir
 ncr.ir
 neshan.org
-netafraz.com
 netmihan.com
 nic.ir
+nikanhc.ir
 ninisite.com
 nit.ac.ir
 nobitex.ir
@@ -302,7 +293,6 @@ president.ir
 put.ac.ir
 qiau.ac.ir
 qmehr724.com
-qom-iau.ac.ir
 qom.ac.ir
 quera.org
 qut.ac.ir
@@ -399,7 +389,6 @@ tehrantimes.com
 tejaratbank.ir
 tejaratnews.com
 telewebion.ir
-tgju.org
 thums.ac.ir
 time.ir
 tipaxco.com

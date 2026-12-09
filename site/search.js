@@ -12,6 +12,7 @@ const copyStatus = document.querySelector("#copy-status");
 const results = document.querySelector(".results");
 const resultHead = results.querySelector(".result-head");
 const downloads = document.querySelector(".downloads");
+const catalog = document.querySelector("#catalog");
 const fields = ["q", "category", "type", "necessity"].filter((name) => form.elements.namedItem(name));
 const formatNumber = new Intl.NumberFormat("fa-IR");
 
@@ -155,25 +156,29 @@ async function activateSearch() {
 
 if (navigator.clipboard?.writeText) {
     results.setAttribute("data-copy-ready", "");
-    for (const button of results.querySelectorAll("[data-copy]")) button.hidden = false;
-    let copiedButton;
+    const copySelector = "[data-copy], [data-copy-link]";
+    for (const button of catalog.querySelectorAll(copySelector)) button.hidden = false;
+    let copyFeedback;
     let copyTimer;
     function clearCopyFeedback() {
-        if (!copiedButton) return;
-        copiedButton.textContent = "کپی";
-        copiedButton.removeAttribute("data-copied");
+        if (!copyFeedback) return;
+        copyFeedback.button.textContent = copyFeedback.label;
+        copyFeedback.button.removeAttribute("data-copied");
+        copyFeedback = null;
     }
-    results.addEventListener("click", async (event) => {
-        const button = event.target.closest("[data-copy]");
+    catalog.addEventListener("click", async (event) => {
+        const button = event.target.closest(copySelector);
         if (!button) return;
+        const isFile = button.hasAttribute("data-copy-link");
+        const value = isFile ? new URL(button.dataset.copyLink, document.baseURI).href : button.dataset.copy;
         try {
-            await navigator.clipboard.writeText(button.dataset.copy);
+            await navigator.clipboard.writeText(value);
             window.clearTimeout(copyTimer);
             clearCopyFeedback();
-            copiedButton = button;
+            copyFeedback = { button, label: button.textContent };
             button.textContent = "کپی شد";
             button.setAttribute("data-copied", "");
-            copyStatus.textContent = "قاعده کپی شد.";
+            copyStatus.textContent = isFile ? "لینک فایل کپی شد." : "قاعده کپی شد.";
             copyTimer = window.setTimeout(() => {
                 clearCopyFeedback();
                 copyStatus.textContent = "";

@@ -305,7 +305,6 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     border: 1px solid var(--line);
     border-radius: 1.15rem;
     box-shadow: 0 12px 32px var(--shadow);
-    overflow: clip;
 }
 .catalog-heading {
     padding: 1.15rem 1.4rem .95rem;
@@ -348,18 +347,30 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     z-index: 1;
     inset-block-start: calc(100% + .35rem);
     inset-inline-end: 0;
-    min-width: 13rem;
+    inline-size: min(19rem, calc(100vw - 3.4rem));
+    max-block-size: min(26rem, 52vh);
+    overflow: auto;
     padding: .3rem;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: .65rem;
     box-shadow: 0 12px 28px var(--shadow);
 }
+.download-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .25rem;
+}
+.download-row + .download-row { border-block-start: 1px solid var(--line); }
+.download-row button { padding: .28rem .46rem; font-size: .76rem; white-space: nowrap; }
+.download-row button[data-copied] { background: var(--selected); }
 .download-panel a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: .75rem;
+    gap: .35rem;
+    min-height: 2.35rem;
     padding: .45rem .55rem;
     border-radius: .35rem;
     color: var(--text);
@@ -368,6 +379,7 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
 }
 .download-panel a:hover, .download-panel a:focus-visible { background: var(--subtle); }
 .download-panel bdi { color: var(--muted); font-size: .76rem; font-weight: 750; }
+.results { border-end-start-radius: 1.05rem; border-end-end-radius: 1.05rem; overflow: clip; }
 
 .filters { padding: 0 1.4rem; }
 .filters fieldset {

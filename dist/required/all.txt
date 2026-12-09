@@ -1,0 +1,5 @@
+*.shaparak.ir
+bpm.shaparak.ir
+pec.shaparak.ir
+pep.shaparak.ir
+sadad.shaparak.ir

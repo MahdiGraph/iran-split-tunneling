@@ -26,6 +26,7 @@ TYPES_TO_MATCH = {
     "ipv6_cidr": "cidr",
 }
 TEXT_LISTS = {
+    "all.txt": set(TYPES_TO_MATCH),
     "domains.txt": {"domain"},
     "wildcards.txt": {"wildcard"},
     "ipv4.txt": {"ipv4"},
@@ -293,7 +294,7 @@ def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
-def distribution(entries, schema):
+def distribution(entries, schema, network_audit=None):
     properties = schema["$defs"]["entry"]["properties"]
     stats = {"total_entries": len(entries)}
     for field in ("type", "category", "necessity"):
@@ -311,6 +312,20 @@ def distribution(entries, schema):
         }),
         "stats.json": json_bytes(stats),
     }
+    if network_audit is not None:
+        if not isinstance(network_audit, dict) or network_audit.get("schema_version") != 1:
+            raise ValueError("expected a version 1 network audit")
+        asns = network_audit.get("asns")
+        if not isinstance(asns, list) or any(
+            not isinstance(asn, str) or not re.fullmatch(r"AS[1-9][0-9]{0,9}", asn)
+            or int(asn[2:]) > 4_294_967_295
+            for asn in asns
+        ):
+            raise ValueError("network audit ASNs must use the AS123 format")
+        if len(asns) != len(set(asns)):
+            raise ValueError("network audit contains duplicate ASNs")
+        outputs["asns.txt"] = "".join(f"{asn}\n" for asn in sorted(asns, key=lambda asn: int(asn[2:]))).encode("ascii")
+        outputs["network-audit.json"] = json_bytes(network_audit)
     for scope in (None, *stats["by_necessity"]):
         for name, types in TEXT_LISTS.items():
             path = f"{scope}/{name}" if scope else name
@@ -372,7 +387,8 @@ def main():
     try:
         schema = read_json(ROOT / "schema/entries.schema.json")
         entries = load_entries(ROOT / "data/entries.json", schema)
-        outputs, stats = distribution(entries, schema)
+        network_audit = read_json(ROOT / "data/network-audit.json")
+        outputs, stats = distribution(entries, schema, network_audit)
         update_distribution(ROOT / "dist", outputs, args.check)
     except (OSError, ValueError, RecursionError) as exc:
         print(f"Build error: {exc}", file=sys.stderr)

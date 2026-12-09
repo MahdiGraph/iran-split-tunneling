@@ -8,6 +8,7 @@
 *.mci.ir
 *.mrud.ir
 *.mydigipay.com
+*.nikanhc.ir
 *.nobitex.ir
 *.post.ir
 *.shatel.ir

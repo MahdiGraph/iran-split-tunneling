@@ -19,6 +19,7 @@
 *.mrud.ir
 *.my.gov.ir
 *.mydigipay.com
+*.nikanhc.ir
 *.nobitex.ir
 *.post.ir
 *.rb24.ir

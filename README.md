@@ -15,9 +15,11 @@
 | فایل | محتوا |
 | --- | --- |
 | [JSON کامل](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/iran.json) | قواعد، نام و دلیل فارسی و انگلیسی، منابع و طبقه‌بندی |
+| [همهٔ قواعد TXT](https://mahdigraph.github.io/iran-split-tunneling/all.txt) | دامنه‌ها، وایلدکارت‌ها، آدرس‌های منفرد و بازه‌های هر دو خانواده در یک فایل |
 | [دامنه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/domains.txt) · [زیردامنه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/wildcards.txt) | قواعد دقیق و قواعد wildcard در فایل‌های جدا |
 | [IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4.txt) · [IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6.txt) | آدرس‌های منفرد |
 | [بازه‌های IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv4-cidrs.txt) · [بازه‌های IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ipv6-cidrs.txt) · [همهٔ بازه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/ip-ranges.txt) | بازه‌های CIDR تأییدشده |
+| [ASNها](https://mahdigraph.github.io/iran-split-tunneling/asns.txt) · [گزارش شبکه](https://mahdigraph.github.io/iran-split-tunneling/network-audit.json) | ASNهای یکتای پاسخ‌های ایرانی و دادهٔ تاریخ‌دار DNS، ثبت IP و مبنای تصمیم |
 | [آمار](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [SHA-256](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/SHA256SUMS) | تعداد قواعد بر اساس نوع، دسته و ضرورت، و جمع‌های کنترلی |
 
 فایل‌های متنی در پوشه‌های [ضروری](dist/required)، [توصیه‌شده](dist/recommended) و [نامشخص](dist/unknown) نیز در دسترس‌اند. هر فایل متنی یک مقصد در هر خط دارد. فایل خالی یعنی هیچ مقصد تأییدشده‌ای در آن گروه وجود ندارد. [بازه‌های عمومی میزبانی](https://mahdigraph.github.io/iran-split-tunneling/hosting/) بر اساس ثبت عمومی اپراتور و اعلان BGP بررسی می‌شوند. [فایل دادهٔ اصلی](data/entries.json) قابل ویرایش است و فایل‌های انتشار از روی آن تولید می‌شوند.
