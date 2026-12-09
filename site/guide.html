@@ -47,11 +47,11 @@ $header
                 </div>
                 <h3>فایل مناسب را بردارید</h3>
                 <ul class="guide-downloads" aria-label="فایل‌های مقصد">
-                    <li><a href="../curated/ipv4-cidrs.txt" download>بازه‌های منتخب IPv4</a></li>
-                    <li><a href="../curated/ipv6-cidrs.txt" download>بازه‌های منتخب IPv6</a></li>
-                    <li><a href="../curated/domains.txt" download>دامنه‌های دقیق</a></li>
-                    <li><a href="../curated/wildcards.txt" download>وایلدکارت‌ها</a></li>
-                    <li><a href="../curated/iran.json" download>قواعد گزینش‌شدهٔ ایران در JSON</a></li>
+                    <li><a href="${curated_download_root}ipv4-cidrs.txt" download>بازه‌های منتخب IPv4</a></li>
+                    <li><a href="${curated_download_root}ipv6-cidrs.txt" download>بازه‌های منتخب IPv6</a></li>
+                    <li><a href="${curated_download_root}domains.txt" download>دامنه‌های دقیق</a></li>
+                    <li><a href="${curated_download_root}wildcards.txt" download>وایلدکارت‌ها</a></li>
+                    <li><a href="${curated_download_root}iran.json" download>قواعد گزینش‌شدهٔ ایران در JSON</a></li>
                 </ul>
                 <ul>
                     <li><strong>مسیریابی سیستم‌عامل و روتر</strong> با آی‌پی و پیشوند CIDR کار می‌کند. برای یک نشانی منفرد، <bdi><code>/32</code></bdi> در IPv4 یا <bdi><code>/128</code></bdi> در IPv6 بنویسید.</li>
@@ -187,9 +187,9 @@ route 203.0.113.0 255.255.255.0 vpn_gateway</code></pre>
                 <h2 id="v2ray-title">V2Ray و Xray</h2>
                 <p>فایل‌های دامنه و آی‌پی این پروژه را در پوشهٔ فایل‌های دادهٔ کلاینت قرار دهید. در نمونهٔ زیر، <bdi><code>direct</code></bdi> باید تگ خروجی فعال شما برای مسیر ایران باشد. قواعد دامنه و آی‌پی را جداگانه و بالاتر از قاعدهٔ عمومی در <bdi><code>routing.rules</code></bdi> بگذارید.</p>
                 <ul class="guide-downloads" aria-label="فایل‌های V2Ray و Xray">
-                    <li><a href="../v2ray/$geosite" download>دانلود GeoSite</a></li>
-                    <li><a href="../v2ray/$geoip" download>دانلود GeoIP</a></li>
-                    <li><a href="../v2ray/upstream.json">فهرست گروه‌ها و نسخهٔ Chocolate4U</a></li>
+                    <li><a href="${v2ray_download_root}$geosite" download>دانلود GeoSite</a></li>
+                    <li><a href="${v2ray_download_root}$geoip" download>دانلود GeoIP</a></li>
+                    <li><a href="${v2ray_download_root}upstream.json">فهرست گروه‌ها و نسخهٔ Chocolate4U</a></li>
                     <li><a href="../?group=upstream#catalog">جست‌وجوی قواعد Chocolate4U در فهرست اصلی</a></li>
                 </ul>
                 <div class="guide-example">

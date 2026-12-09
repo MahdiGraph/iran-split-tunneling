@@ -17,7 +17,9 @@ SOURCE = ROOT / "site"
 OUTPUT = ROOT / "_site"
 REPO = "https://github.com/MahdiGraph/iran-split-tunneling"
 SITE = "https://mahdigraph.github.io/iran-split-tunneling/"
-RAW = "https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/"
+RAW_REPO = "https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/"
+RAW = RAW_REPO + "main/dist/"
+RAW_DOWNLOADS = RAW_REPO + "refs/heads/codex/downloads/"
 CATEGORIES = {
     "banking": "بانکداری",
     "payment": "درگاه پرداخت",
@@ -205,14 +207,26 @@ def category_links(prefix, category, entries):
     return "".join(markup)
 
 
-def render_catalog_files(prefix, full):
+def download_url(filename, prefix, raw_downloads):
+    if not raw_downloads:
+        return prefix + filename
+    if filename.startswith("curated/"):
+        return RAW + filename.removeprefix("curated/")
+    return RAW_DOWNLOADS + filename
+
+
+def render_catalog_files(prefix, full, raw_downloads):
+    files = FULL_FILES if full else LOCAL_V2RAY_FILES
     return "".join(
         f'<div class="download-row">'
-        f'<a href="{prefix}{filename}" download>{escape(label)} <bdi>{format_name}</bdi></a>'
-        f'<button type="button" class="catalog-button" data-copy-link="{prefix}{filename}" '
+        f'<a href="{url}" download>{escape(label)} <bdi>{format_name}</bdi></a>'
+        f'<button type="button" class="catalog-button" data-copy-link="{url}" '
         f'aria-label="کپی لینک {escape(label)}" hidden>کپی لینک</button>'
         f'</div>'
-        for filename, label, format_name in (*CATALOG_FILES, *(FULL_FILES if full else LOCAL_V2RAY_FILES))
+        for url, label, format_name in (
+            (download_url(filename, prefix, raw_downloads), label, format_name)
+            for filename, label, format_name in (*CATALOG_FILES, *files)
+        )
     )
 
 
@@ -224,14 +238,14 @@ def dataset_jsonld(description, stats):
     distributions = [{
         "@type": "DataDownload",
         "encodingFormat": "application/json",
-        "contentUrl": SITE + "curated/iran.json",
+        "contentUrl": RAW + "iran.json",
     }]
     distributions.extend(
         {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": RAW + name}
         for name in ["all.txt", "ip-ranges.txt", *(name for kind, name in text_lists.items() if stats["by_type"][kind])]
     )
     distributions.extend(
-        {"@type": "DataDownload", "encodingFormat": "application/octet-stream", "contentUrl": SITE + "v2ray/" + name}
+        {"@type": "DataDownload", "encodingFormat": "application/octet-stream", "contentUrl": RAW + "v2ray/" + name}
         for name in ("ir-geosite.dat", "ir-geoip.dat")
     )
     dataset = {
@@ -280,7 +294,7 @@ def render_header(template, prefix, guide=False):
     )
 
 
-def render_page(template, head, header, data, asset_version, upstream_counts, full, category=None):
+def render_page(template, head, header, data, asset_version, upstream_counts, full, raw_downloads, category=None):
     entries = data["entries"]
     if category:
         label, title, description, intro = PAGES[category]
@@ -339,7 +353,7 @@ def render_page(template, head, header, data, asset_version, upstream_counts, fu
             if category else '<a href="./" aria-current="page">همهٔ مقصدها</a>'
         ),
         category_links=category_links(prefix, category, entries),
-        catalog_files=render_catalog_files(prefix, full),
+        catalog_files=render_catalog_files(prefix, full, raw_downloads),
         downloads_note=(
             '<p>TXT فهرست یکتای نشانی‌هاست. برای انتخاب گروه‌های ایران، کشورهای دیگر یا مسدودسازی، از JSON یا DAT استفاده کنید.</p>'
             if full else ""
@@ -361,6 +375,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true", help="build combined downloads from the pinned snapshot")
     parser.add_argument("--upstream-dir", type=Path, help="build combined downloads from verified local snapshot files")
+    parser.add_argument("--raw-downloads", action="store_true", help="link to the published Raw GitHub downloads")
     args = parser.parse_args()
     full = args.full or args.upstream_dir is not None
     template = Template((SOURCE / "index.html").read_text(encoding="utf-8"))
@@ -376,13 +391,15 @@ def main():
     upstream_counts = (source_counts["geosite.dat"], source_counts["geoip.dat"])
     OUTPUT.mkdir(exist_ok=True)
     (OUTPUT / "index.html").write_text(
-        render_page(template, head, header, data, asset_version, upstream_counts, full), encoding="utf-8", newline="\n"
+        render_page(template, head, header, data, asset_version, upstream_counts, full, args.raw_downloads),
+        encoding="utf-8", newline="\n",
     )
     for category in PAGES:
         directory = OUTPUT / category
         directory.mkdir(exist_ok=True)
         (directory / "index.html").write_text(
-            render_page(template, head, header, data, asset_version, upstream_counts, full, category), encoding="utf-8", newline="\n"
+            render_page(template, head, header, data, asset_version, upstream_counts, full, args.raw_downloads, category),
+            encoding="utf-8", newline="\n",
         )
 
     guide_url = SITE + "guide/"
@@ -394,6 +411,8 @@ def main():
             header=render_header(header, "../", guide=True),
             geosite="geosite.dat" if full else "ir-geosite.dat",
             geoip="geoip.dat" if full else "ir-geoip.dat",
+            curated_download_root=RAW if args.raw_downloads else "../curated/",
+            v2ray_download_root=download_url("v2ray/", "../", args.raw_downloads),
         ),
         encoding="utf-8",
         newline="\n",

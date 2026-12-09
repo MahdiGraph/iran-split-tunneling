@@ -1,6 +1,6 @@
 # Iran Split Tunneling
 
-[Search the Persian catalog](https://mahdigraph.github.io/iran-split-tunneling/) · [فارسی](README.md) · [Dataset statistics](dist/stats.json) · [Contribute](CONTRIBUTING.md)
+[Search the Persian catalog](https://mahdigraph.github.io/iran-split-tunneling/) · [فارسی](README.md) · [Dataset statistics](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [Contribute](CONTRIBUTING.md)
 
 A curated list of Iranian service domains, wildcard rules, IP addresses, and CIDRs for **routing selected public services through Iranian egress**. The dataset is vendor-neutral and can be used to build routing policies for VPN clients, MikroTik RouterOS, and other routers.
 
@@ -12,13 +12,13 @@ Conventional Iran GeoIP datasets organize address space by geography. This proje
 
 | File | Contents |
 | --- | --- |
-| [Full JSON](https://mahdigraph.github.io/iran-split-tunneling/iran.json) · [Full TXT](https://mahdigraph.github.io/iran-split-tunneling/all.txt) | The combined catalog with group tags in JSON and a unique inventory in TXT |
-| [Exact domains](https://mahdigraph.github.io/iran-split-tunneling/domains.txt) · [Wildcards](https://mahdigraph.github.io/iran-split-tunneling/wildcards.txt) | Separate hostname and subdomain rules |
-| [IPv4](https://mahdigraph.github.io/iran-split-tunneling/ipv4.txt) · [IPv6](https://mahdigraph.github.io/iran-split-tunneling/ipv6.txt) | Individual IP addresses |
-| [IPv4 CIDRs](https://mahdigraph.github.io/iran-split-tunneling/ipv4-cidrs.txt) · [IPv6 CIDRs](https://mahdigraph.github.io/iran-split-tunneling/ipv6-cidrs.txt) · [All CIDRs](https://mahdigraph.github.io/iran-split-tunneling/ip-ranges.txt) | CIDR prefixes from both sources |
-| [GeoSite](https://mahdigraph.github.io/iran-split-tunneling/v2ray/geosite.dat) · [GeoIP](https://mahdigraph.github.io/iran-split-tunneling/v2ray/geoip.dat) | Combined V2Ray and Xray domain and IP assets |
-| [Curated Iran JSON](https://mahdigraph.github.io/iran-split-tunneling/curated/iran.json) · [TXT](https://mahdigraph.github.io/iran-split-tunneling/curated/all.txt) | Reviewed rules with bilingual descriptions, sources, and routing necessity |
-| [Statistics](dist/stats.json) · [Published SHA-256](https://mahdigraph.github.io/iran-split-tunneling/SHA256SUMS) | Totals for the curated rules and checksums for the published files |
+| [Full JSON](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/iran.json) · [Full TXT](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/all.txt) | The combined catalog with group tags in JSON and a unique inventory in TXT |
+| [Exact domains](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/domains.txt) · [Wildcards](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/wildcards.txt) | Separate hostname and subdomain rules |
+| [IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/ipv4.txt) · [IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/ipv6.txt) | Individual IP addresses |
+| [IPv4 CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/ipv4-cidrs.txt) · [IPv6 CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/ipv6-cidrs.txt) · [All CIDRs](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/ip-ranges.txt) | CIDR prefixes from both sources |
+| [GeoSite](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/v2ray/geosite.dat) · [GeoIP](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/v2ray/geoip.dat) | Combined V2Ray and Xray domain and IP assets |
+| [Curated Iran JSON](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/iran.json) · [TXT](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/all.txt) | Reviewed rules with bilingual descriptions, sources, and routing necessity |
+| [Statistics](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/stats.json) · [Published SHA-256](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/refs/heads/codex/downloads/SHA256SUMS) | Totals for the curated rules and checksums for the published files |
 
 The combined JSON uses `entries[].group` for the original group tag. `IR-SPLIT-TUNNELING` identifies the curated rules. `catalog.upstream_matches` defines Chocolate4U rule types, and `catalog.sources` links to the respective licenses. The TXT inventory uses `keyword:` and `regexp:` for pattern rules. Select rules for Iranian egress or blocking by group in the JSON or DAT files.
 
@@ -49,7 +49,7 @@ jq -c '.entries[] | select(.necessity == "required" or .necessity == "recommende
 
 Place `ir-geosite.dat` and `ir-geoip.dat` in the client's asset directory. Use `ext:ir-geosite.dat:ir-split-tunneling` in a domain rule and `ext:ir-geoip.dat:ir-split-tunneling` in a separate IP rule. Choose the outbound tag for your Iranian route. [V2Ray routing documentation](https://www.v2fly.org/en_US/config/routing.html) · [Xray routing documentation](https://xtls.github.io/en/config/routing.html)
 
-Run `python3 build.py` followed by `python3 site/build.py --full` to generate the combined downloads in `_site/`. Pass `--upstream-dir` to use verified local copies of the pinned assets. To build the merged DAT files on their own, run `python3 v2ray_data.py`. [Unified catalog](https://mahdigraph.github.io/iran-split-tunneling/#catalog) · [Upstream groups and SHA-256 checksums](dist/v2ray/upstream.json)
+Run `python3 build.py` followed by `python3 site/build.py --full` to generate the combined downloads in `_site/`. GitHub Actions publishes them to the `codex/downloads` branch so the Raw links stay stable. Pass `--upstream-dir` to use verified local copies of the pinned assets. To build the merged DAT files on their own, run `python3 v2ray_data.py`. [Unified catalog](https://mahdigraph.github.io/iran-split-tunneling/#catalog) · [Upstream groups and SHA-256 checksums](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/v2ray/upstream.json)
 
 ## Contribute
 
