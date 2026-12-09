@@ -302,21 +302,28 @@ def distribution(entries, schema, network_audit=None, v2ray_upstream=None):
     for field in ("type", "category", "necessity"):
         counts = Counter(entry[field] for entry in entries)
         stats[f"by_{field}"] = {value: counts[value] for value in properties[field]["enum"]}
-    outputs = {
-        "iran.json": json_bytes({
-            "schema_version": SCHEMA_VERSION,
-            "name": "Iran Split Tunneling",
-            "country": {"code": "IR", "name": "Iran", "name_fa": "ایران"},
-            "description": "Curated destination rules for routing selected public services through Iranian egress.",
-            "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
-            "stats": stats,
-            "entries": entries,
-        }),
-        "stats.json": json_bytes(stats),
+    dataset = {
+        "schema_version": SCHEMA_VERSION,
+        "name": "Iran Split Tunneling",
+        "country": {"code": "IR", "name": "Iran", "name_fa": "ایران"},
+        "description": "Curated destination rules for routing selected public services through Iranian egress.",
+        "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
+        "stats": stats,
+        "entries": entries,
     }
+    outputs = {"stats.json": json_bytes(stats)}
     v2ray_assets = routing_assets(entries)
     outputs.update(v2ray_assets)
     if v2ray_upstream is not None:
+        source = v2ray_upstream["source"]
+        counts = {file: v2ray_upstream["files"][file]["rule_count"] for file in ("geosite.dat", "geoip.dat")}
+        dataset["catalog"] = {
+            "total_rules": len(entries) + sum(counts.values()),
+            "sources": {
+                "curated": {"entry_count": len(entries)},
+                "chocolate4u": {"release": source["release"], "manifest": "v2ray/upstream.json", "rule_counts": counts},
+            },
+        }
         outputs["v2ray/upstream.json"] = json_bytes({
             **v2ray_upstream,
             "local_files": {
@@ -328,6 +335,7 @@ def distribution(entries, schema, network_audit=None, v2ray_upstream=None):
                 for name, contents in v2ray_assets.items()
             },
         })
+    outputs["iran.json"] = json_bytes(dataset)
     if network_audit is not None:
         if not isinstance(network_audit, dict) or network_audit.get("schema_version") != 1:
             raise ValueError("expected a version 1 network audit")

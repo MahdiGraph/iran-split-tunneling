@@ -220,6 +220,18 @@ class DatasetTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate ASNs"):
             build.distribution(entries, SCHEMA, {**audit, "asns": ["AS48434", "AS48434"]})
 
+    def test_catalog_index_includes_upstream_counts(self):
+        entries = self.load([entry()])
+        snapshot = {
+            "source": {"release": "snapshot"},
+            "files": {"geosite.dat": {"rule_count": 3}, "geoip.dat": {"rule_count": 4}},
+        }
+        outputs, _ = build.distribution(entries, SCHEMA, v2ray_upstream=snapshot)
+        dataset = json.loads(outputs["iran.json"])
+        self.assertEqual(dataset["entries"], entries)
+        self.assertEqual(dataset["catalog"]["total_rules"], 8)
+        self.assertEqual(dataset["catalog"]["sources"]["chocolate4u"]["manifest"], "v2ray/upstream.json")
+
     def test_check_mode_detects_stale_files_without_writing(self):
         dist = self.root / "dist"
         outputs, _ = build.distribution(self.load([entry()]), SCHEMA)

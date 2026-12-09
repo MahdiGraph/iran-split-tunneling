@@ -122,7 +122,7 @@ GUIDE = (
     "آموزش اسپلیت تانل در WireGuard، MikroTik و سایر ابزارها",
     "راهنمای فارسی اسپلیت تانل برای وایرگارد، میکروتیک RouterOS 7، ویندوز، لینوکس، اندروید، آیفون، OpenVPN و OpenWrt با نمونه تنظیمات و روش آزمون.",
 )
-SCRIPTS_AND_STYLES = ("site.css", "theme.js", "search.js", "guide.js", "catalog-utils.js", "upstream.js", "upstream-worker.js")
+SCRIPTS_AND_STYLES = ("site.css", "theme.js", "search.js", "guide.js", "catalog-utils.js", "upstream-worker.js")
 CATALOG_FILES = (
     ("all.txt", "همهٔ قواعد", "TXT"),
     ("iran.json", "دادهٔ کامل", "JSON"),
@@ -240,7 +240,7 @@ def dataset_jsonld(description, stats):
 
 
 def render_head(template, prefix, title, description, canonical, crawl, asset_version, script, structured=""):
-    script_type = 'type="module"' if script in {"search.js", "upstream.js"} else "defer"
+    script_type = 'type="module"' if script == "search.js" else "defer"
     page_script = f'<script {script_type} src="{prefix}{script}?v={asset_version}"></script>'
     return template.substitute(
         prefix=prefix,
@@ -254,18 +254,18 @@ def render_head(template, prefix, title, description, canonical, crawl, asset_ve
     )
 
 
-def render_header(template, prefix, guide=False, catalog=True):
+def render_header(template, prefix, guide=False):
     return template.substitute(
         prefix=prefix,
         repo=REPO,
-        catalog_link=prefix + "#catalog" if guide or not catalog else "#catalog",
-        contribute_link=prefix + "#contribute" if guide or not catalog else "#contribute",
+        catalog_link=prefix + "#catalog" if guide else "#catalog",
+        contribute_link=prefix + "#contribute" if guide else "#contribute",
         guide_link="./" if guide else prefix + "guide/",
         guide_current=' aria-current="page"' if guide else "",
     )
 
 
-def render_page(template, head, header, data, asset_version, upstream_count, category=None):
+def render_page(template, head, header, data, asset_version, upstream_counts, category=None):
     entries = data["entries"]
     if category:
         label, title, description, intro = PAGES[category]
@@ -289,7 +289,26 @@ def render_page(template, head, header, data, asset_version, upstream_count, cat
     )
     exact = sum(entry["type"] == "domain" for entry in shown)
     wild = sum(entry["type"] == "wildcard" for entry in shown)
-    addresses = len(shown) - exact - wild
+    if category:
+        overview_label = "قواعد گزینش‌شدهٔ ایران"
+        overview_count = len(shown)
+        breakdown = (("دامنهٔ دقیق", exact), ("قاعدهٔ زیردامنه", wild), ("آدرس یا بازهٔ IP", len(shown) - exact - wild))
+        group_filter = ""
+        type_labels = TYPES
+        type_keys = {entry["type"] for entry in shown}
+    else:
+        domains, addresses = upstream_counts
+        overview_label = "همهٔ قواعد فهرست"
+        overview_count = len(shown) + domains + addresses
+        breakdown = (("قواعد گزینش‌شدهٔ ایران", len(shown)), ("قواعد دامنهٔ Chocolate4U", domains), ("قواعد IP در Chocolate4U", addresses))
+        group_filter = (
+            '<label class="filter catalog-group">منبع یا گروه <select name="group">'
+            '<option value="">همهٔ قواعد</option>'
+            '<option value="local">گزینش‌شدهٔ ایران</option>'
+            '<option value="upstream">همهٔ گروه‌های Chocolate4U</option></select></label>'
+        )
+        type_labels = {"site": "همهٔ قواعد دامنه", "ip": "همهٔ قواعد IP", **TYPES, "pattern": "الگوی دامنه"}
+        type_keys = type_labels
     return template.substitute(
         prefix=prefix,
         head=render_head(head, prefix, title, description, canonical, crawl, asset_version, "search.js", structured),
@@ -298,6 +317,8 @@ def render_page(template, head, header, data, asset_version, upstream_count, cat
         intro=escape(intro),
         repo=REPO,
         current_category=category or "",
+        manifest_url="" if category else "./v2ray/upstream.json",
+        worker_url="" if category else f"./upstream-worker.js?v={asset_version}",
         all_link=(
             f'<a href="{prefix}" class="all-link">همهٔ مقصدها</a>'
             if category else '<a href="./" aria-current="page">همهٔ مقصدها</a>'
@@ -305,12 +326,12 @@ def render_page(template, head, header, data, asset_version, upstream_count, cat
         category_links=category_links(prefix, category, entries),
         catalog_files=render_catalog_files(prefix),
         count=persian_number(len(shown)),
-        exact=persian_number(exact),
-        wild=persian_number(wild),
-        addresses=persian_number(addresses),
-        upstream_count=persian_number(upstream_count),
+        overview_label=overview_label,
+        overview_count=persian_number(overview_count),
+        overview_breakdown="".join(f"<div><dt>{escape(label)}</dt><dd>{persian_number(value)}</dd></div>" for label, value in breakdown),
         category_filter=category_filter,
-        type_options=options(TYPES, {entry["type"] for entry in shown}),
+        group_filter=group_filter,
+        type_options=options(type_labels, type_keys),
         necessity_options=options(NECESSITY, {entry["necessity"] for entry in shown}),
         rows="".join(map(render_row, shown)),
         empty="hidden" if shown else "",
@@ -322,24 +343,22 @@ def main():
     head = Template((SOURCE / "head.html").read_text(encoding="utf-8"))
     header = Template((SOURCE / "header.html").read_text(encoding="utf-8"))
     guide = Template((SOURCE / "guide.html").read_text(encoding="utf-8"))
-    upstream = Template((SOURCE / "upstream.html").read_text(encoding="utf-8"))
     asset_version = hashlib.sha256(
         b"".join((SOURCE / path).read_bytes() for path in SCRIPTS_AND_STYLES)
     ).hexdigest()[:12]
     dataset_path = ROOT / "dist/iran.json"
     data = json.loads(dataset_path.read_text(encoding="utf-8"))
-    manifest = json.loads((dataset_path.parent / "v2ray/upstream.json").read_text(encoding="utf-8"))
-    domains, addresses = (manifest["files"][filename] for filename in ("geosite.dat", "geoip.dat"))
-    upstream_count = domains["rule_count"] + addresses["rule_count"]
+    source_counts = data["catalog"]["sources"]["chocolate4u"]["rule_counts"]
+    upstream_counts = (source_counts["geosite.dat"], source_counts["geoip.dat"])
     OUTPUT.mkdir(exist_ok=True)
     (OUTPUT / "index.html").write_text(
-        render_page(template, head, header, data, asset_version, upstream_count), encoding="utf-8", newline="\n"
+        render_page(template, head, header, data, asset_version, upstream_counts), encoding="utf-8", newline="\n"
     )
     for category in PAGES:
         directory = OUTPUT / category
         directory.mkdir(exist_ok=True)
         (directory / "index.html").write_text(
-            render_page(template, head, header, data, asset_version, upstream_count, category), encoding="utf-8", newline="\n"
+            render_page(template, head, header, data, asset_version, upstream_counts, category), encoding="utf-8", newline="\n"
         )
 
     guide_url = SITE + "guide/"
@@ -354,26 +373,12 @@ def main():
         newline="\n",
     )
 
-    upstream_url = SITE + "upstream/"
     upstream_dir = OUTPUT / "upstream"
     upstream_dir.mkdir(exist_ok=True)
-    (upstream_dir / "index.html").write_text(upstream.substitute(
-        head=render_head(head, "../", "فهرست کامل Chocolate4U", "مرور و جست‌وجوی گروه‌های GeoSite و GeoIP منبع Chocolate4U برای V2Ray و Xray.",
-                         upstream_url, "index,follow", asset_version, "upstream.js"),
-        header=render_header(header, "../", catalog=False),
-        asset_version=asset_version,
-        repo=REPO,
-        release=escape(manifest["source"]["release_url"]),
-        version=escape(manifest["source"]["release"]),
-        licenses=escape(manifest["source"]["source_licenses"]),
-        upstream_count=persian_number(upstream_count),
-        domains=persian_number(domains["rule_count"]),
-        addresses=persian_number(addresses["rule_count"]),
-        groups=persian_number(domains["group_count"] + addresses["group_count"]),
-    ), encoding="utf-8", newline="\n")
+    shutil.copyfile(SOURCE / "upstream.html", upstream_dir / "index.html")
 
     found = {entry["category"] for entry in data["entries"]}
-    links = [SITE, guide_url, upstream_url] + [f"{SITE}{category}/" for category in PAGES if category in found]
+    links = [SITE, guide_url] + [f"{SITE}{category}/" for category in PAGES if category in found]
     locations = "\n".join(f"  <url><loc>{escape(link)}</loc></url>" for link in links)
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}\n</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")

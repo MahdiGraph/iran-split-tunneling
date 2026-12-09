@@ -46,7 +46,7 @@ jq -c '.entries[] | select(.necessity == "required" or .necessity == "recommende
 
 Place `ir-geosite.dat` and `ir-geoip.dat` in the client's asset directory. Use `ext:ir-geosite.dat:ir-split-tunneling` in a domain rule and `ext:ir-geoip.dat:ir-split-tunneling` in a separate IP rule. Choose the outbound tag for your Iranian route. [V2Ray routing documentation](https://www.v2fly.org/en_US/config/routing.html) · [Xray routing documentation](https://xtls.github.io/en/config/routing.html)
 
-Build `geosite.dat` and `geoip.dat` with the pinned Chocolate4U snapshot in the browser or with `python3 build.py` followed by `python3 v2ray_data.py`. The full files retain every upstream group and add the curated groups under `ir-split-tunneling`. Local output goes to `v2ray-full/`. Pass `--upstream-dir` to read a verified copy of the pinned upstream inputs from disk. [Browse and search upstream rules](https://mahdigraph.github.io/iran-split-tunneling/upstream/) · [Browser downloads](https://mahdigraph.github.io/iran-split-tunneling/guide/#v2ray) · [Upstream groups and SHA-256 checksums](dist/v2ray/upstream.json)
+The website searches and paginates the curated rules and all pinned Chocolate4U groups together. Each imported rule displays its source and tag. Build the same collections into `geosite.dat` and `geoip.dat` in the browser or run `python3 build.py` followed by `python3 v2ray_data.py`. Local output goes to `v2ray-full/`. Pass `--upstream-dir` to read a verified copy of the pinned upstream inputs from disk. [Unified catalog](https://mahdigraph.github.io/iran-split-tunneling/#catalog) · [Browser downloads](https://mahdigraph.github.io/iran-split-tunneling/guide/#v2ray) · [Upstream groups and SHA-256 checksums](dist/v2ray/upstream.json)
 
 ## Contribute
 

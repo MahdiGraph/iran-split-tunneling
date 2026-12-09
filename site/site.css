@@ -279,19 +279,6 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
 .overview dl div { display: flex; justify-content: space-between; gap: 1rem; }
 .overview dt { color: #d5e7de; font-size: .92rem; }
 .overview dd { font-variant-numeric: tabular-nums; font-weight: 740; }
-.overview-source {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: .1rem .55rem;
-    margin-block-start: .55rem;
-    padding-block-start: .5rem;
-    border-block-start: 1px solid #b2e2c434;
-    color: var(--bright);
-    font-size: .83rem;
-    text-decoration: none;
-}
-.overview-source:hover span { text-decoration: underline; }
 
 .categories {
     display: flex;
@@ -634,30 +621,18 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     background: var(--surface);
     color: var(--text);
 }
-.upstream-page main { padding-block-end: 2.8rem; }
-.upstream-page .overview-top strong { font-size: clamp(1.55rem, 4vw, 2.6rem); }
-.upstream-release { text-decoration: none; }
-.upstream-filters .upstream-group { flex-grow: 2; }
-.upstream-filters select { text-overflow: ellipsis; }
-.upstream-results { list-style: none; padding: 0; margin: 0; }
-.upstream-results li {
+.catalog-group { flex-grow: 1.4; }
+.catalog-group select { text-overflow: ellipsis; }
+.catalog-source-notice {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: .1rem .75rem;
-    border-block-start: 1px solid var(--line);
-    padding: .58rem var(--result-inset);
+    gap: .3rem .65rem;
+    padding-block-end: .55rem;
+    font-size: .86rem;
+    color: var(--muted);
 }
-.upstream-results li:nth-child(even) { background: var(--row); }
-.upstream-results code {
-    max-width: 100%;
-    color: var(--selected-text);
-    font: .88rem ui-monospace, Menlo, Consolas, monospace;
-    overflow-wrap: anywhere;
-}
-.upstream-results .entry-meta { overflow-wrap: anywhere; }
-#upstream-error button { margin-block-start: .55rem; }
 
 .contribute { margin-block-start: 2.8rem; }
 .contribute h2 { margin-block-end: .75rem; }

@@ -50685,5 +50685,21 @@
       ],
       "last_verified": "2026-12-09"
     }
-  ]
+  ],
+  "catalog": {
+    "total_rules": 1424600,
+    "sources": {
+      "curated": {
+        "entry_count": 2982
+      },
+      "chocolate4u": {
+        "release": "202612081552",
+        "manifest": "v2ray/upstream.json",
+        "rule_counts": {
+          "geosite.dat": 375837,
+          "geoip.dat": 1045781
+        }
+      }
+    }
+  }
 }

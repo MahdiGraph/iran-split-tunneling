@@ -1,29 +1,42 @@
-import { normalized, parseAddress } from "./catalog-utils.js";
+import { catalogPage } from "./catalog-utils.js";
 
 const decoder = new TextDecoder();
 const assets = new Map();
-let activeGroup;
+let profiles;
+let cachedSearch;
+let latestRequest = 0;
 
-function* protobuf(bytes) {
+function* protobuf(bytes, wide = false) {
     let position = 0;
     function readInteger() {
+        let value = 0;
+        let multiplier = 1;
+        while (position < bytes.length && multiplier <= 2 ** 49) {
+            const byte = bytes[position++];
+            value += (byte & 127) * multiplier;
+            if (byte < 128) return value;
+            multiplier *= 128;
+        }
+        throw new Error("Invalid protobuf integer");
+    }
+    function readWideInteger() {
         let value = 0n;
         for (let shift = 0n; position < bytes.length && shift < 70n; shift += 7n) {
             const byte = bytes[position++];
             value |= BigInt(byte & 127) << shift;
             if (byte < 128) return value;
         }
-        throw new Error("Invalid protobuf integer");
+        throw new Error("Invalid protobuf attribute");
     }
     while (position < bytes.length) {
-        const key = Number(readInteger());
+        const key = readInteger();
         const field = key >>> 3;
         switch (key & 7) {
             case 0:
-                yield [field, readInteger()];
+                yield [field, wide ? readWideInteger() : readInteger()];
                 break;
             case 2: {
-                const length = Number(readInteger());
+                const length = readInteger();
                 const end = position + length;
                 if (!Number.isSafeInteger(end) || end > bytes.length) throw new Error("Truncated protobuf field");
                 yield [field, bytes.subarray(position, end)];
@@ -62,83 +75,198 @@ async function indexAsset(url, profile) {
 }
 
 function attribute(bytes) {
-    const fields = new Map(protobuf(bytes));
+    const fields = new Map(protobuf(bytes, true));
     const name = decoder.decode(fields.get(1));
     if (fields.has(2)) return fields.get(2) ? name : `${name}=false`;
     if (fields.has(3)) return `${name}=${BigInt.asIntN(64, fields.get(3))}`;
     return name;
 }
 
-function domainRow(bytes) {
-    const row = { kind: 0, value: "", attributes: [] };
+const domainTypes = ["pattern", "pattern", "wildcard", "domain"];
+
+function domainRow(bytes, includeAttributes = false) {
+    const row = { type: "pattern", domainType: 0, value: "", attributes: [] };
     for (const [field, data] of protobuf(bytes)) {
-        if (field === 1) row.kind = Number(data);
+        if (field === 1) {
+            row.domainType = data;
+            row.type = domainTypes[data];
+        }
         if (field === 2) row.value = decoder.decode(data);
-        if (field === 3) row.attributes.push(attribute(data));
+        if (field === 3 && includeAttributes) row.attributes.push(attribute(data));
     }
     return row;
 }
 
-function prefixRow(bytes) {
-    const fields = new Map(protobuf(bytes));
-    const ip = fields.get(1);
-    const bits = ip.length * 8;
-    const prefix = Number(fields.get(2) ?? 0n);
-    let hostname;
-    if (bits === 32) {
-        hostname = ip.join(".");
-    } else {
-        const segments = [];
-        for (let index = 0; index < ip.length; index += 2) {
-            segments.push(((ip[index] << 8) | ip[index + 1]).toString(16));
-        }
-        hostname = new URL(`http://[${segments.join(":")}]/`).hostname.slice(1, -1);
+function prefixParts(bytes) {
+    let ip;
+    let prefix = 0;
+    for (const [field, value] of protobuf(bytes)) {
+        if (field === 1) ip = value;
+        if (field === 2) prefix = value;
     }
-    const shift = BigInt(bits - prefix);
-    const number = ip.reduce((value, byte) => (value << 8n) | BigInt(byte), 0n);
-    return { kind: bits === 32 ? "ipv4" : "ipv6", value: `${hostname}/${prefix}`, bits, shift, network: number >> shift };
+    const type = ip.length === 4 ? "ipv4_cidr" : "ipv6_cidr";
+    return { ip, type, prefix };
 }
 
-function readRows(group, type, expectedCount) {
-    const rows = [];
-    const decode = type === "ip" ? prefixRow : domainRow;
-    let inverse = false;
-    for (const [field, data] of protobuf(group)) {
-        if (field === 2) rows.push(decode(data));
-        if (type === "ip" && field === 3) inverse = data !== 0n;
+function prefixValue({ ip, prefix }) {
+    if (ip.length === 4) return `${ip.join(".")}/${prefix}`;
+    const segments = [];
+    for (let index = 0; index < ip.length; index += 2) {
+        segments.push(((ip[index] << 8) | ip[index + 1]).toString(16));
     }
-    if (rows.length !== expectedCount) throw new Error("Group count mismatch");
-    return { rows, inverse };
+    const host = new URL(`http://[${segments.join(":")}]/`).hostname.slice(1, -1);
+    return `${host}/${prefix}`;
+}
+
+function containsAddress({ ip, prefix }, address) {
+    if (ip.length !== address.octets.length) return false;
+    const bytes = prefix >> 3;
+    for (let index = 0; index < bytes; index += 1) {
+        if (ip[index] !== address.octets[index]) return false;
+    }
+    const tail = prefix & 7;
+    return !tail || (ip[bytes] >> (8 - tail)) === (address.octets[bytes] >> (8 - tail));
+}
+
+function matchesRule(bytes, kind, filters) {
+    const { terms, wildcards, type } = filters;
+    if (kind === "site") {
+        const rule = domainRow(bytes);
+        if (type !== "site" && type && rule.type !== type) return false;
+        const value = rule.value.toLowerCase();
+        return (wildcards || rule.type !== "wildcard") && terms.every(term =>
+            value.includes(term.text) || (rule.type === "wildcard" && term.hostname?.endsWith(`.${value}`)));
+    }
+    const rule = prefixParts(bytes);
+    if (type !== "ip" && type && rule.type !== type) return false;
+    let value;
+    return terms.every(term => {
+        if (term.address) return containsAddress(rule, term.address);
+        value ??= prefixValue(rule);
+        return value.includes(term.text);
+    });
+}
+
+function selectedProfiles({ type, terms }) {
+    const hasAddress = terms.some(term => term.address);
+    const canMatchIP = terms.every(term => /^[a-f0-9:./]+$/.test(term.text));
+    return profiles.filter(({ kind }) => kind === "site"
+        ? !hasAddress && (!type || ["site", "domain", "wildcard", "pattern"].includes(type))
+        : canMatchIP && (!type || ["ip", "ipv4_cidr", "ipv6_cidr"].includes(type)));
+}
+
+function getAsset(profile) {
+    if (!assets.has(profile.url)) {
+        assets.set(profile.url, indexAsset(profile.url, profile).catch(error => {
+            assets.delete(profile.url);
+            throw error;
+        }));
+    }
+    return assets.get(profile.url);
+}
+
+function sortedGroups(profile, tag) {
+    if (tag) return Object.hasOwn(profile.groups, tag) ? [tag] : [];
+    const keys = Object.keys(profile.groups);
+    const preferred = ["IR", "CATEGORY-IR"].filter(key => Object.hasOwn(profile.groups, key));
+    return [...preferred, ...keys.filter(key => !preferred.includes(key))];
+}
+
+async function searchGroups(filters, request) {
+    const key = JSON.stringify(filters, (name, value) => typeof value === "bigint" ? value.toString() : value);
+    if (cachedSearch?.key === key) return cachedSearch;
+    for (const { address } of filters.terms) {
+        if (address) {
+            address.octets = Uint8Array.from({ length: address.bits / 8 }, (_, index) =>
+                Number((address.number >> BigInt(address.bits - 8 * (index + 1))) & 255n));
+        }
+    }
+    const groups = [];
+    let total = 0;
+    for (const profile of selectedProfiles(filters)) {
+        const tags = sortedGroups(profile, filters.group);
+        const unfiltered = !filters.terms.length && (!filters.type || filters.type === profile.kind)
+            && (filters.wildcards || profile.kind === "ip");
+        const index = unfiltered || !tags.length ? null : await getAsset(profile);
+        if (request !== latestRequest) return null;
+        for (const tag of tags) {
+            let count = profile.groups[tag];
+            let indices;
+            if (index) {
+                const group = index.get(tag);
+                if (!group) throw new Error("Missing group");
+                indices = [];
+                let ordinal = 0;
+                for (const [field, member] of protobuf(group)) {
+                    if (field !== 2) continue;
+                    if (matchesRule(member, profile.kind, filters)) indices.push(ordinal);
+                    ordinal += 1;
+                }
+                count = indices.length;
+            }
+            if (count) groups.push({ profile, tag, indices, count });
+            total += count;
+        }
+    }
+    cachedSearch = { key, groups, total };
+    return cachedSearch;
+}
+
+async function groupSlice(segment, offset, limit) {
+    const { profile, tag, indices } = segment;
+    const group = (await getAsset(profile)).get(tag);
+    if (!group) throw new Error("Missing group");
+    const rows = [];
+    let ordinal = 0;
+    let inverse = false;
+    for (const [field, member] of protobuf(group)) {
+        if (field === 3 && profile.kind === "ip") inverse = member !== 0;
+        if (field !== 2) continue;
+        const selected = indices ? indices[offset + rows.length] : offset + rows.length;
+        if (rows.length < limit && ordinal === selected) {
+            const rule = profile.kind === "site" ? domainRow(member, true) : prefixParts(member);
+            rows.push({
+                tag, type: rule.type, domainType: rule.domainType, attributes: rule.attributes,
+                value: rule.value ?? prefixValue(rule),
+            });
+        }
+        ordinal += 1;
+    }
+    if (rows.length !== limit) throw new Error("Group count mismatch");
+    return rows.map(rule => ({ ...rule, inverse }));
+}
+
+async function loadPage(groups, offset, limit) {
+    const slices = [];
+    for (const group of groups) {
+        if (offset >= group.count) {
+            offset -= group.count;
+            continue;
+        }
+        const take = Math.min(group.count - offset, limit);
+        slices.push(groupSlice(group, offset, take));
+        limit -= take;
+        if (!limit) break;
+        offset = 0;
+    }
+    return (await Promise.all(slices)).flat();
 }
 
 self.addEventListener("message", async ({ data }) => {
-    const { id, url, profile, tag, expectedCount, type, q, page, size } = data;
+    if (data.profiles) {
+        profiles = data.profiles;
+        return;
+    }
+    const { id, filters, localCount, page, size } = data;
+    latestRequest = id;
     try {
-        if (!assets.has(url)) {
-            assets.set(url, indexAsset(url, profile).catch(error => {
-                assets.delete(url);
-                throw error;
-            }));
-        }
-        const index = await assets.get(url);
-        if (activeGroup?.url !== url || activeGroup.tag !== tag) {
-            const group = index.get(tag);
-            if (!group) throw new Error("Group missing");
-            activeGroup = { url, tag, group: readRows(group, type, expectedCount) };
-        }
-        const { rows, inverse } = activeGroup.group;
-        const text = normalized(q);
-        const address = type === "ip" ? parseAddress(text) : null;
-        const matches = !text ? rows : rows.filter(row => {
-            if (address) return row.bits === address.bits && (address.number >> row.shift) === row.network;
-            const value = row.value.toLowerCase();
-            return value.includes(text) || (row.kind === 2 && text.endsWith(`.${value}`));
-        });
-        const pages = Math.max(1, Math.ceil(matches.length / size));
-        const current = Math.min(page, pages);
-        const items = matches.slice((current - 1) * size, current * size).map(({ value, kind, attributes }) => ({ value, kind, attributes }));
-        self.postMessage({ id, page: current, pages, total: matches.length, items, inverse });
+        const matches = await searchGroups(filters, id);
+        if (!matches || id !== latestRequest) return;
+        const window = catalogPage(localCount, matches.total, page, size);
+        const wanted = window.order.filter(item => !item.local);
+        const rows = wanted.length ? await loadPage(matches.groups, wanted[0].index, wanted.length) : [];
+        if (id === latestRequest) self.postMessage({ id, total: matches.total, rows });
     } catch {
-        self.postMessage({ id, error: true });
+        if (id === latestRequest) self.postMessage({ id, error: true });
     }
 });

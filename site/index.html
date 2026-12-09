@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 $head
-<body data-category="$current_category" data-dataset="${prefix}iran.json">
+<body data-category="$current_category" data-dataset="${prefix}iran.json" data-manifest="$manifest_url" data-worker="$worker_url">
     <a class="skip-link" href="#catalog">رفتن به فهرست</a>
     <div class="masthead">
 $header
@@ -15,15 +15,12 @@ $header
             </div>
             <aside class="overview" aria-label="آمار فهرست">
                 <div class="overview-top">
-                    <span>قواعد گزینش‌شدهٔ ایران</span>
-                    <strong>$count</strong>
+                    <span>$overview_label</span>
+                    <strong>$overview_count</strong>
                 </div>
                 <dl>
-                    <div><dt>دامنهٔ دقیق</dt><dd>$exact</dd></div>
-                    <div><dt>قاعدهٔ زیردامنه</dt><dd>$wild</dd></div>
-                    <div><dt>آدرس یا بازهٔ IP</dt><dd>$addresses</dd></div>
+                    $overview_breakdown
                 </dl>
-                <a class="overview-source" href="${prefix}upstream/"><span>فهرست کامل Chocolate4U</span><strong>$upstream_count قاعده</strong></a>
             </aside>
         </section>
     </div>
@@ -54,6 +51,7 @@ $header
                         </span>
                     </label>
                     $category_filter
+                    $group_filter
                     <label class="filter">
                         نوع قاعده
                         <select name="type">
@@ -75,18 +73,23 @@ $header
                         نمایش وایلدکارت‌ها
                     </label>
                     <div class="result-actions">
-                        <p id="result-count" role="status" tabindex="-1">$count مقصد</p>
+                        <p id="result-count" role="status" tabindex="-1">$count قاعده</p>
                         <button type="button" id="reset-filters" hidden>پاک کردن فیلترها</button>
                     </div>
+                </div>
+                <div class="catalog-source-notice" id="source-notice" hidden>
+                    <p id="source-status" role="status"></p>
+                    <button class="catalog-button" id="source-retry" type="button" hidden>تلاش دوباره</button>
                 </div>
             </form>
             <div class="results">
                 <div class="result-head" aria-hidden="true">
                     <span>سرویس</span>
                     <span>دامنه یا آدرس</span>
-                    <span>ضرورت خروجی ایران</span>
+                    <span>وضعیت یا منبع</span>
                 </div>
-                $rows
+                <div id="static-rows">$rows</div>
+                <div id="result-page" hidden></div>
                 <div class="empty" id="empty-results" $empty>
                     <p><strong>مقصدی پیدا نشد</strong></p>
                     <p>نام سرویس، دامنه یا آی‌پی دیگری را امتحان کنید.</p>
@@ -111,7 +114,7 @@ $header
                     </label>
                 </div>
             </div>
-            <noscript><p class="notice">برای جست‌وجوی تعاملی جاوااسکریپت را فعال کنید. فهرست و پیوندهای دانلود در دسترس‌اند.</p></noscript>
+            <noscript><p class="notice">برای جست‌وجو و نمایش قواعد Chocolate4U در فهرست، جاوااسکریپت را فعال کنید.</p></noscript>
             <p class="notice" id="search-error" hidden>جست‌وجوی تعاملی در دسترس نیست. می‌توانید فهرست را در همین صفحه مرور کنید.</p>
             <p id="copy-status" class="sr-only" role="status"></p>
         </section>

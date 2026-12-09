@@ -38,3 +38,19 @@ export function pageNumbersToShow(current, total) {
     const middle = Math.min(Math.max(current, 3), total - 2);
     return [1, middle - 1, middle, middle + 1, total];
 }
+
+export function catalogPage(localCount, upstreamCount, requested, size) {
+    const total = localCount + upstreamCount;
+    const pages = Math.max(1, Math.ceil(total / size));
+    const page = Math.min(requested, pages);
+    const start = (page - 1) * size;
+    const end = Math.min(start + size, total);
+    const shared = Math.min(localCount, upstreamCount);
+    const order = [];
+    for (let offset = start; offset < end; offset += 1) {
+        const local = offset < shared * 2 ? offset % 2 === 0 : localCount > upstreamCount;
+        const index = offset < shared * 2 ? Math.floor(offset / 2) : offset - shared;
+        order.push({ local, index });
+    }
+    return { page, pages, start, end, total, order };
+}
