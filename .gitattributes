@@ -1,4 +1,5 @@
 * text=auto eol=lf
+dist/v2ray/*.dat binary
 # Preserve the whitespace in upstream licenses verbatim.
 vendor/publicsuffix/LICENSE whitespace=-blank-at-eol
 site/fonts/OFL.txt whitespace=-blank-at-eol
