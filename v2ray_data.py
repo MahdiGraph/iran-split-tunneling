@@ -12,6 +12,7 @@ from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent
 TAG = "IR-SPLIT-TUNNELING"
+UPSTREAM_TAG = "CATEGORY-IR"
 FILES = {"geosite.dat": "ir-geosite.dat", "geoip.dat": "ir-geoip.dat"}
 
 # V2Fly routercommon/common.proto defines these message and enum fields.
@@ -184,17 +185,26 @@ def verified_assets(local_dir, source_dir=None):
     manifest_file = local_dir / "upstream.json"
     manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
     for filename, local_filename in FILES.items():
-        upstream = load_snapshot(filename, manifest, source_dir)
+        profile = manifest["files"].get(filename)
+        upstream = b""
+        if profile:
+            if set(profile["groups"]) != {UPSTREAM_TAG}:
+                raise ValueError(f"only {UPSTREAM_TAG} may be imported from {filename}")
+            original = load_snapshot(filename, manifest, source_dir)
+            selected = []
+            for field, group in fields(memoryview(original)):
+                if field != 1 or not isinstance(group, memoryview):
+                    raise ValueError(f"invalid group in {filename}")
+                tag = next((bytes(value).decode("ascii").upper() for key, value in fields(group) if key == 1), "")
+                if tag == UPSTREAM_TAG:
+                    selected.append(blob(1, group))
+            upstream = b"".join(selected)
+            if group_sizes(upstream) != profile["groups"]:
+                raise ValueError(f"upstream group index differs for {filename}")
         local = (local_dir / local_filename).read_bytes()
         check_asset(local, manifest["local_files"][local_filename], local_filename)
-        upstream_groups = group_sizes(upstream)
-        local_groups = group_sizes(local)
-        if upstream_groups != manifest["files"][filename]["groups"]:
-            raise ValueError(f"upstream group index differs for {filename}")
-        if upstream_groups.keys() & local_groups.keys():
+        if upstream and UPSTREAM_TAG in group_sizes(local):
             raise ValueError(f"duplicate group between upstream and local {filename}")
-        # Both protobuf messages consist of repeated field 1. Concatenation
-        # preserves every original group, including rule types and attributes.
         yield filename, upstream, local
 
 
@@ -210,9 +220,9 @@ def merge_snapshot(local_dir, output, source_dir=None):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Merge the pinned Chocolate4U snapshot with the curated V2Ray assets.")
+    parser = argparse.ArgumentParser(description="Merge the pinned Chocolate4U CATEGORY-IR group with the curated V2Ray assets.")
     parser.add_argument("--output", type=Path, default=ROOT / "v2ray-full", help="directory for the merged .dat files")
-    parser.add_argument("--upstream-dir", type=Path, help="read the two pinned .dat files from disk")
+    parser.add_argument("--upstream-dir", type=Path, help="read the pinned geosite.dat from disk")
     args = parser.parse_args()
     try:
         merge_snapshot(ROOT / "dist" / "v2ray", args.output, args.upstream_dir)

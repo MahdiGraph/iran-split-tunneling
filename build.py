@@ -15,7 +15,7 @@ from tempfile import NamedTemporaryFile
 import unicodedata
 from urllib.parse import urlsplit
 
-from v2ray_data import group_sizes, routing_assets
+from v2ray_data import FILES, UPSTREAM_TAG, group_sizes, routing_assets
 
 ROOT = Path(__file__).resolve().parent
 SCHEMA_VERSION = 1
@@ -316,12 +316,15 @@ def distribution(entries, schema, network_audit=None, v2ray_upstream=None):
     outputs.update(v2ray_assets)
     if v2ray_upstream is not None:
         source = v2ray_upstream["source"]
-        counts = {file: v2ray_upstream["files"][file]["rule_count"] for file in ("geosite.dat", "geoip.dat")}
+        counts = {file: v2ray_upstream["files"].get(file, {}).get("rule_count", 0) for file in FILES}
         dataset["catalog"] = {
             "source_rule_count": len(entries) + sum(counts.values()),
             "sources": {
                 "curated": {"entry_count": len(entries)},
-                "chocolate4u": {"release": source["release"], "manifest": "v2ray/upstream.json", "rule_counts": counts},
+                "chocolate4u": {
+                    "release": source["release"], "manifest": "v2ray/upstream.json",
+                    "group": UPSTREAM_TAG, "rule_counts": counts,
+                },
             },
         }
         outputs["v2ray/upstream.json"] = json_bytes({

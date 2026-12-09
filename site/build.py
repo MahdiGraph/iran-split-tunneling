@@ -329,12 +329,11 @@ def render_page(template, head, header, data, asset_version, catalog_index, upst
         domains, addresses = upstream_counts
         overview_label = "قواعد یکتای فهرست"
         overview_count = len(shown) + domains + addresses
-        breakdown = (("قواعد گزینش‌شدهٔ ایران", len(shown)), ("قواعد دامنهٔ افزوده‌شده", domains), ("قواعد IP افزوده‌شده", addresses))
+        breakdown = (("قواعد گزینش‌شدهٔ ایران", len(shown)), ("قواعد افزوده‌شدهٔ CATEGORY-IR", domains + addresses))
         group_filter = (
             '<label class="filter catalog-group">منبع یا گروه <select name="group">'
             '<option value="">همهٔ قواعد</option>'
-            '<option value="local">گزینش‌شدهٔ ایران</option>'
-            '<option value="upstream">همهٔ گروه‌های Chocolate4U</option></select></label>'
+            '<option value="local">گزینش‌شدهٔ ایران</option></select></label>'
         )
         type_labels = {"site": "همهٔ قواعد دامنه", "ip": "همهٔ قواعد IP", **TYPES, "pattern": "الگوی دامنه"}
         type_keys = type_labels
@@ -355,7 +354,7 @@ def render_page(template, head, header, data, asset_version, catalog_index, upst
         category_links=category_links(prefix, category, entries),
         catalog_files=render_catalog_files(prefix, bool(catalog_index), raw_downloads),
         downloads_note=(
-            '<p>TXT فهرست یکتای نشانی‌هاست. برای انتخاب گروه‌های ایران، کشورهای دیگر یا مسدودسازی، از JSON یا DAT استفاده کنید.</p>'
+            '<p>فایل کامل شامل قواعد این پروژه و گروه CATEGORY-IR از Chocolate4U است.</p>'
             if catalog_index else ""
         ),
         count=persian_number(len(shown)),

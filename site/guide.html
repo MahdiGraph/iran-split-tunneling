@@ -189,8 +189,8 @@ route 203.0.113.0 255.255.255.0 vpn_gateway</code></pre>
                 <ul class="guide-downloads" aria-label="فایل‌های V2Ray و Xray">
                     <li><a href="${v2ray_download_root}$geosite" download>دانلود GeoSite</a></li>
                     <li><a href="${v2ray_download_root}$geoip" download>دانلود GeoIP</a></li>
-                    <li><a href="${v2ray_download_root}upstream.json">فهرست گروه‌ها و نسخهٔ Chocolate4U</a></li>
-                    <li><a href="../?group=upstream#catalog">جست‌وجوی قواعد Chocolate4U در فهرست اصلی</a></li>
+                    <li><a href="${v2ray_download_root}upstream.json">نسخه و جمع کنترلی منبع</a></li>
+                    <li><a href="../?group=CATEGORY-IR#catalog">قواعد CATEGORY-IR در فهرست</a></li>
                 </ul>
                 <div class="guide-example">
                     <div><span>دو قاعده برای بخش routing.rules</span><button class="catalog-button" type="button" hidden>کپی</button></div>
@@ -199,7 +199,7 @@ route 203.0.113.0 255.255.255.0 vpn_gateway</code></pre>
   { "type": "field", "ip": ["ext:${geoip}:ir-split-tunneling"], "outboundTag": "direct" }
 ]</code></pre>
                 </div>
-                <p>نسخهٔ کامل شامل قواعد این پروژه و گروه‌های نسخهٔ ثبت‌شدهٔ Chocolate4U است. تگ <bdi><code>ir-split-tunneling</code></bdi> قواعد گزینش‌شدهٔ پروژه را انتخاب می‌کند. گروه‌های Chocolate4U مثل <bdi><code>ir</code></bdi> و گروه‌های مسدودسازی را با تگ اصلی خودشان انتخاب کنید.</p>
+                <p>در GeoSite کامل، <bdi><code>geosite:category-ir</code></bdi> گروه دامنه‌های ایرانی Chocolate4U را انتخاب می‌کند. برای افزودنش به نمونه، <bdi><code>ext:geosite.dat:category-ir</code></bdi> را به آرایهٔ <bdi><code>domain</code></bdi> اضافه کنید. GeoIP شامل آدرس‌ها و بازه‌های گزینش‌شدهٔ خود پروژه است.</p>
                 <p class="guide-sources"><a href="https://github.com/MahdiGraph/iran-split-tunneling#v2ray-و-xray">ساخت از خط فرمان</a><a href="https://www.v2fly.org/en_US/config/routing.html">قواعد V2Ray</a><a href="https://xtls.github.io/en/config/routing.html">قواعد Xray</a></p>
             </section>
             <section id="verify" class="guide-section" aria-labelledby="verify-title">

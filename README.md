@@ -14,11 +14,11 @@
 
 | فایل | محتوا |
 | --- | --- |
-| [JSON کامل](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/iran.json) | همهٔ قواعد پروژه و Chocolate4U در یک آرایه، همراه تگ گروه، نوع تطبیق و ویژگی‌ها |
+| [JSON کامل](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/iran.json) | قواعد پروژه و گروه CATEGORY-IR از Chocolate4U، همراه تگ و نوع تطبیق |
 | [TXT کامل](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/all.txt) | فهرست یکتای دامنه‌ها، وایلدکارت‌ها، الگوها، آدرس‌ها و بازه‌ها در یک فایل |
 | [دامنه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/domains.txt) · [زیردامنه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/wildcards.txt) | قواعد دقیق و وایلدکارت در فایل‌های جدا |
 | [IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ipv4.txt) · [IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ipv6.txt) | آدرس‌های منفرد |
-| [بازه‌های IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ipv4-cidrs.txt) · [بازه‌های IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ipv6-cidrs.txt) · [همهٔ بازه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ip-ranges.txt) | بازه‌های CIDR هر دو منبع |
+| [بازه‌های IPv4](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ipv4-cidrs.txt) · [بازه‌های IPv6](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ipv6-cidrs.txt) · [همهٔ بازه‌ها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/ip-ranges.txt) | بازه‌های CIDR گزینش‌شدهٔ ایران |
 | [ASNها](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/asns.txt) · [گزارش شبکه](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/network-audit.json) | ASNهای یکتای پاسخ‌های ایرانی و اپراتورهای تأییدشده، همراه با شواهد تاریخ‌دار DNS، ثبت IP و اعلان BGP |
 | [GeoSite کامل](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/v2ray/geosite.dat) · [GeoIP کامل](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/codex%2Fdownloads/v2ray/geoip.dat) | دانلود مستقیم فایل‌های ادغام‌شده برای V2Ray و Xray |
 | [قواعد منتخب ایران در JSON](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/iran.json) · [TXT](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/all.txt) | قواعد بررسی‌شده برای خروجی ایران و طبقه‌بندی ضرورت |
@@ -53,14 +53,14 @@ jq -c '.entries[] | select(.necessity == "required" or .necessity == "recommende
 
 فایل‌های `ir-geosite.dat` و `ir-geoip.dat` را در پوشهٔ فایل‌های دادهٔ کلاینت قرار دهید. برای دامنه‌ها از `ext:ir-geosite.dat:ir-split-tunneling` و برای IP از `ext:ir-geoip.dat:ir-split-tunneling` استفاده کنید. قاعدهٔ دامنه و IP را جداگانه در `routing.rules` قرار دهید و تگ خروجی مسیر ایران را انتخاب کنید. [راهنمای فارسی و نمونهٔ قابل کپی](https://mahdigraph.github.io/iran-split-tunneling/guide/#v2ray)
 
-بیلد سایت فایل‌های JSON، TXT و DAT را در پوشهٔ `_site/` می‌سازد. GitHub Actions هنگام انتشار، فایل‌های کامل را در شاخهٔ `codex/downloads` به‌روز می‌کند تا لینک‌های Raw ثابت بمانند. برای ساخت آفلاین، مسیر فایل‌های اصلی همان نسخه را با `--upstream-dir` بدهید. [فهرست یکپارچه](https://mahdigraph.github.io/iran-split-tunneling/#catalog) · [گروه‌ها، نسخه و SHA-256 بالادست](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/v2ray/upstream.json) · [آرشیو Chocolate4U](https://github.com/Chocolate4U/Iran-v2ray-rules/archive/40bb165ca3a830f7f3fc7b6eeb2703a1b613ce5b.zip)
+بیلد سایت فایل‌های JSON، TXT و DAT را در پوشهٔ `_site/` می‌سازد. GitHub Actions هنگام انتشار، فایل‌های کامل را در شاخهٔ `codex/downloads` به‌روز می‌کند تا لینک‌های Raw ثابت بمانند. برای ساخت آفلاین، پوشهٔ حاوی فایل اصلی `geosite.dat` نسخهٔ ثبت‌شده را با `--upstream-dir` بدهید. [فهرست یکپارچه](https://mahdigraph.github.io/iran-split-tunneling/#catalog) · [نسخه و SHA-256 منبع](https://raw.githubusercontent.com/MahdiGraph/iran-split-tunneling/main/dist/v2ray/upstream.json)
 
 ```sh
 python3 build.py
 python3 site/build.py --full
 ```
 
-برای ساخت فقط دو فایل DAT، `python3 v2ray_data.py` را اجرا کنید. در فایل‌های کامل تگ `ir-split-tunneling` قواعد این پروژه و تگ‌هایی مثل `ir` و `category-ir` گروه‌های بالادستی را انتخاب می‌کنند.
+برای ساخت فقط دو فایل DAT، `python3 v2ray_data.py` را اجرا کنید. در GeoSite کامل، `ir-split-tunneling` قواعد پروژه و `category-ir` دامنه‌های ایرانی Chocolate4U را انتخاب می‌کند. GeoIP کامل حاوی بازه‌ها و آدرس‌های گزینش‌شدهٔ خود پروژه است.
 
 ## مشارکت و مجوز
 

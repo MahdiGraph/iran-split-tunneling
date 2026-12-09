@@ -50687,7 +50687,7 @@
     }
   ],
   "catalog": {
-    "source_rule_count": 1424600,
+    "source_rule_count": 44341,
     "sources": {
       "curated": {
         "entry_count": 2982
@@ -50695,9 +50695,10 @@
       "chocolate4u": {
         "release": "202612081552",
         "manifest": "v2ray/upstream.json",
+        "group": "CATEGORY-IR",
         "rule_counts": {
-          "geosite.dat": 375837,
-          "geoip.dat": 1045781
+          "geosite.dat": 41359,
+          "geoip.dat": 0
         }
       }
     }

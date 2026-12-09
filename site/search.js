@@ -112,10 +112,8 @@ async function loadUpstream() {
     const response = await fetch(document.body.dataset.manifest, { cache: "no-cache" });
     if (!response.ok) throw new Error("Upstream index could not be loaded");
     const { groups: tags, shards, shared } = await response.json();
-    const pinned = ["IR", "CATEGORY-IR"].filter(tag => tags.includes(tag));
-    for (const tag of [...pinned, ...tags.filter(tag => !pinned.includes(tag))]) {
-        const label = tag === "IR" ? "ایران · IR" : tag === "CATEGORY-IR" ? "دستهٔ ایران · CATEGORY-IR" : tag;
-        group.add(new Option(label, tag));
+    for (const tag of tags) {
+        group.add(new Option(`Chocolate4U · ${tag}`, tag));
     }
     const worker = new Worker(document.body.dataset.worker, { type: "module" });
     worker.postMessage({ shards: shards.map(shard => ({ ...shard, url: new URL(shard.url, response.url).href })) });
@@ -168,7 +166,10 @@ async function activateSearch() {
         for (const name of fields) {
             const field = form.elements.namedItem(name);
             let value = params.get(name);
-            if (name === "group" && value && !["local", "upstream"].includes(value)) value = value.toUpperCase();
+            if (name === "group" && value) {
+                if (value === "upstream") value = "CATEGORY-IR";
+                else if (value !== "local") value = value.toUpperCase();
+            }
             if (value && (!field.options || Array.from(field.options).some((option) => option.value === value))) {
                 field.value = value;
             }
@@ -187,8 +188,7 @@ async function activateSearch() {
         terms = normalized(values.q).split(/\s+/).filter(Boolean)
             .map((text) => ({ text, address: parseAddress(text), hostname: hostnameTerm(text) }));
         matches = index.filter(({ entry, text, range, suffix, memberships }) =>
-            (!values.group || values.group === "local" || (values.group === "upstream"
-                ? Boolean(memberships) : memberships?.groups.includes(values.group)))
+            (!values.group || values.group === "local" || memberships?.groups.includes(values.group))
             && (!values.category || values.category === entry.category)
             && (!values.type || values.type === entry.type || (values.type === "ip" && range) || (values.type === "site" && !range))
             && (wildcards.checked || entry.type !== "wildcard")
@@ -301,7 +301,7 @@ async function activateSearch() {
         const send = () => worker.postMessage({
             id, localCount: matches.length, page, size: Number(pageSize.value),
             filters: {
-                group: ["", "upstream"].includes(values.group) ? "" : values.group,
+                group: values.group,
                 type: values.type, wildcards: wildcards.checked, terms,
             },
         });

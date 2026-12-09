@@ -824,7 +824,7 @@ h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); line-height: 1.4; }
     .overview-top { padding-bottom: .27rem; }
     .overview-top span { font-size: .81rem; }
     .overview-top strong { font-size: 1.65rem; }
-    .overview dl { grid-template-columns: repeat(3, 1fr); margin-top: .27rem; gap: .4rem; }
+    .overview dl { grid-auto-flow: column; grid-auto-columns: 1fr; margin-top: .27rem; gap: .4rem; }
     .overview dl div { display: grid; gap: 0; }
     .overview dt { font-size: .75rem; }
     .categories {

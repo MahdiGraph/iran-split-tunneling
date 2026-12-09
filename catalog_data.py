@@ -31,11 +31,7 @@ def attribute_data(raw):
 
 
 def upstream_entries(filename, contents):
-    def priority(group):
-        tag = bytes(next(fields(group))[1]).decode("ascii").upper()
-        return tag not in {"IR", "CATEGORY-IR"}
-
-    for group in sorted((group for _, group in fields(memoryview(contents))), key=priority):
+    for _, group in fields(memoryview(contents)):
         metadata = dict((field, value) for field, value in fields(group) if field != 2)
         tag = bytes(metadata[1]).decode("ascii").upper()
         for field, member in fields(group):

@@ -224,12 +224,13 @@ class DatasetTests(unittest.TestCase):
         entries = self.load([entry()])
         snapshot = {
             "source": {"release": "snapshot"},
-            "files": {"geosite.dat": {"rule_count": 3}, "geoip.dat": {"rule_count": 4}},
+            "files": {"geosite.dat": {"rule_count": 3}},
         }
         outputs, _ = build.distribution(entries, SCHEMA, v2ray_upstream=snapshot)
         dataset = json.loads(outputs["iran.json"])
         self.assertEqual(dataset["entries"], entries)
-        self.assertEqual(dataset["catalog"]["source_rule_count"], 8)
+        self.assertEqual(dataset["catalog"]["source_rule_count"], 4)
+        self.assertEqual(dataset["catalog"]["sources"]["chocolate4u"]["rule_counts"]["geoip.dat"], 0)
         self.assertEqual(dataset["catalog"]["sources"]["chocolate4u"]["manifest"], "v2ray/upstream.json")
 
     def test_check_mode_detects_stale_files_without_writing(self):
