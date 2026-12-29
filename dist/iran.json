@@ -9,12 +9,12 @@
   "description": "Curated destination rules for routing selected public services through Iranian egress.",
   "description_fa": "فهرست گزینش‌شدهٔ مقصدها برای مسیریابی سرویس‌های عمومی منتخب از مسیر خروجی ایران.",
   "stats": {
-    "total_entries": 2982,
+    "total_entries": 2997,
     "by_type": {
       "domain": 1215,
       "wildcard": 907,
       "ipv4": 0,
-      "ipv4_cidr": 818,
+      "ipv4_cidr": 833,
       "ipv6": 0,
       "ipv6_cidr": 42
     },
@@ -33,7 +33,7 @@
       "telecommunications": 12,
       "isp": 15,
       "cdn": 20,
-      "hosting": 880,
+      "hosting": 895,
       "dns": 5,
       "media": 102,
       "streaming": 34,
@@ -45,7 +45,7 @@
     },
     "by_necessity": {
       "required": 5,
-      "recommended": 901,
+      "recommended": 916,
       "unknown": 2076
     }
   },
@@ -35828,6 +35828,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "103.215.222.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range registered in Iran and announced by Sindad as AS48551, as observed by RIPE RIS.",
+      "reason_fa": "بازهٔ عمومی ثبت‌شده در ایران که سینداد آن را با مبدأ AS48551 در BGP اعلان می‌کند.",
+      "references": [
+        "https://rdap.apnic.net/ip/103.215.222.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=103.215.222.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
       "value": "103.216.60.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -36137,6 +36154,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "146.19.104.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS203162 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS203162 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/146.19.104.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=146.19.104.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
       "value": "146.19.217.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -36185,6 +36219,24 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=157.119.188.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
+    },
+    {
+      "value": "157.119.189.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS213682 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS213682 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/157.119.188.0/22",
+        "https://rdap.db.ripe.net/ip/157.119.189.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=157.119.189.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "157.119.190.0/24",
@@ -38212,6 +38264,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "185.161.121.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range registered in Iran and announced by Sindad as AS48551, as observed by RIPE RIS.",
+      "reason_fa": "بازهٔ عمومی ثبت‌شده در ایران که سینداد آن را با مبدأ AS48551 در BGP اعلان می‌کند.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.161.121.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.161.121.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
       "value": "185.164.72.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -39320,6 +39389,44 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "185.229.134.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network (Aranik)",
+      "name_fa": "بازهٔ عمومی سینداد (آرانیک)",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS210288 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS210288 است.",
+      "references": [
+        "https://rdap.db.ripe.net/autnum/210288",
+        "https://rdap.db.ripe.net/ip/185.229.134.0/23",
+        "https://rdap.db.ripe.net/ip/185.229.134.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.229.134.0%2F24&min_peers_seeing=5",
+        "https://stat.ripe.net/data/rpki-validation/data.json?resource=AS210288&prefix=185.229.134.0%2F24"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
+      "value": "185.229.135.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS203162 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS203162 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.229.134.0/23",
+        "https://rdap.db.ripe.net/ip/185.229.135.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.229.135.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
       "value": "185.231.112.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -39387,6 +39494,24 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "185.236.37.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS48551 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS48551 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.236.36.0/22",
+        "https://rdap.db.ripe.net/ip/185.236.37.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.236.37.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
       "value": "185.236.38.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -39402,6 +39527,24 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.236.38.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.236.39.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS219060 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS219060 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.236.36.0/22",
+        "https://rdap.db.ripe.net/ip/185.236.39.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.236.39.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "185.236.90.0/23",
@@ -39693,6 +39836,42 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.248.32.0%2F24"
       ],
       "last_verified": "2026-12-08"
+    },
+    {
+      "value": "185.252.84.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS218724 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS218724 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.252.84.0/23",
+        "https://rdap.db.ripe.net/ip/185.252.84.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.252.84.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
+      "value": "185.252.85.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS211021 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS211021 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.252.84.0/23",
+        "https://rdap.db.ripe.net/ip/185.252.85.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.252.85.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "185.255.88.0/24",
@@ -40721,6 +40900,24 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=185.86.181.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
+    },
+    {
+      "value": "185.86.182.0/23",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS47376 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS47376 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/185.86.180.0/22",
+        "https://rdap.db.ripe.net/ip/185.86.182.0/23",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=185.86.182.0%2F23&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "185.86.36.0/24",
@@ -42218,6 +42415,23 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=195.114.9.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
+    },
+    {
+      "value": "195.214.235.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS59623 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS59623 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/195.214.235.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=195.214.235.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "195.225.232.0/24",
@@ -44093,14 +44307,14 @@
       "name_fa": "بازهٔ عمومی سینداد",
       "category": "hosting",
       "necessity": "recommended",
-      "reason": "Public hosting or CDN range registered in Iran for Sindad, with AS48551 observed as the BGP origin. Shared services in the same range follow the selected route.",
-      "reason_fa": "بازهٔ عمومی میزبانی یا CDN سینداد با ثبت ایران و مبدأ مشاهده‌شدهٔ AS48551 در BGP. سرویس‌های اشتراکی این بازه از مسیر انتخاب‌شده عبور می‌کنند.",
+      "reason": "Public hosting or CDN range registered in Iran for Sindad, with AS39454 observed as the BGP origin. Shared services in the same range follow the selected route.",
+      "reason_fa": "بازهٔ عمومی میزبانی یا CDN سینداد با ثبت ایران و مبدأ مشاهده‌شدهٔ AS39454 در BGP. سرویس‌های اشتراکی این بازه از مسیر انتخاب‌شده عبور می‌کنند.",
       "references": [
         "https://rdap.db.ripe.net/ip/45.159.198.0/24",
         "https://sindad.com/",
         "https://stat.ripe.net/data/routing-status/data.json?resource=45.159.198.0%2F24&min_peers_seeing=5"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-29"
     },
     {
       "value": "45.159.199.0/24",
@@ -44431,6 +44645,24 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=45.94.252.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
+    },
+    {
+      "value": "45.94.253.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS211903 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS211903 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/45.94.252.0/22",
+        "https://rdap.db.ripe.net/ip/45.94.253.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=45.94.253.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "45.94.254.0/24",
@@ -45057,14 +45289,14 @@
       "name_fa": "بازهٔ عمومی سینداد",
       "category": "hosting",
       "necessity": "recommended",
-      "reason": "Public hosting or CDN range registered in Iran for Sindad, with AS48551 observed as the BGP origin. Shared services in the same range follow the selected route.",
-      "reason_fa": "بازهٔ عمومی میزبانی یا CDN سینداد با ثبت ایران و مبدأ مشاهده‌شدهٔ AS48551 در BGP. سرویس‌های اشتراکی این بازه از مسیر انتخاب‌شده عبور می‌کنند.",
+      "reason": "Public hosting or CDN range registered in Iran for Sindad, with AS39454 observed as the BGP origin. Shared services in the same range follow the selected route.",
+      "reason_fa": "بازهٔ عمومی میزبانی یا CDN سینداد با ثبت ایران و مبدأ مشاهده‌شدهٔ AS39454 در BGP. سرویس‌های اشتراکی این بازه از مسیر انتخاب‌شده عبور می‌کنند.",
       "references": [
         "https://rdap.db.ripe.net/ip/5.253.225.0/24",
         "https://sindad.com/",
         "https://stat.ripe.net/data/routing-status/data.json?resource=5.253.225.0%2F24&min_peers_seeing=5"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-29"
     },
     {
       "value": "5.253.24.0/23",
@@ -49362,6 +49594,23 @@
       "last_verified": "2026-12-09"
     },
     {
+      "value": "91.234.52.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS51431 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS51431 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/91.234.52.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=91.234.52.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
+    },
+    {
       "value": "91.236.169.0/24",
       "type": "ipv4_cidr",
       "match": "cidr",
@@ -49395,6 +49644,23 @@
         "https://stat.ripe.net/data/routing-status/data.json?resource=91.240.180.0%2F24&min_peers_seeing=5"
       ],
       "last_verified": "2026-12-09"
+    },
+    {
+      "value": "91.246.31.0/24",
+      "type": "ipv4_cidr",
+      "match": "cidr",
+      "name": "Sindad public network",
+      "name_fa": "بازهٔ عمومی سینداد",
+      "category": "hosting",
+      "necessity": "recommended",
+      "reason": "Public range within a Sindad allocation registered in Iran. RIPE RIS observes AS51431 as the BGP origin for this prefix.",
+      "reason_fa": "بازهٔ عمومی در محدودهٔ واگذارشده به سینداد و ثبت‌شده در ایران. مبدأ اعلان این پیشوند در RIPE RIS برابر AS51431 است.",
+      "references": [
+        "https://rdap.db.ripe.net/ip/91.246.31.0/24",
+        "https://sindad.com/",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=91.246.31.0%2F24&min_peers_seeing=5"
+      ],
+      "last_verified": "2026-12-29"
     },
     {
       "value": "91.246.44.0/24",
@@ -50687,10 +50953,10 @@
     }
   ],
   "catalog": {
-    "source_rule_count": 44341,
+    "source_rule_count": 44356,
     "sources": {
       "curated": {
-        "entry_count": 2982
+        "entry_count": 2997
       },
       "chocolate4u": {
         "release": "202612081552",

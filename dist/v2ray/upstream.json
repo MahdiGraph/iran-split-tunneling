@@ -33,11 +33,11 @@
       }
     },
     "ir-geoip.dat": {
-      "bytes": 18266,
-      "sha256": "38d3de0bcf9bafebf119aee9c81f1085bb6bbf4ed50fb54a49a9baf261239951",
+      "bytes": 18566,
+      "sha256": "5179e81724396bb0bd55d12452f4102431e8bac175e05d946daec37a542d31bc",
       "groups": {
-        "IR-SPLIT-TUNNELING": 860,
-        "IR-SPLIT-TUNNELING-RECOMMENDED": 860
+        "IR-SPLIT-TUNNELING": 875,
+        "IR-SPLIT-TUNNELING-RECOMMENDED": 875
       }
     }
   }
